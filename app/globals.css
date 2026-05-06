@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-nunito), 'Nunito', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-fredoka {
+    font-family: var(--font-fredoka), 'Fredoka One', cursive;
+  }
+  .text-shadow-lg {
+    text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+}
