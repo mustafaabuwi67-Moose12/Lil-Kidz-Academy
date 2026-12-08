@@ -101,8 +101,8 @@ export default function PrivacyPage() {
             <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">
               Vercel&rsquo;s Privacy Notice
             </a>
-            . We do not use this information to identify individual visitors, and we have not
-            enabled any additional Vercel analytics or visitor-tracking products on this website.
+            . We do not use this information to identify individual visitors, and no Vercel
+            analytics, performance-monitoring or visitor-tracking tools run on this website.
           </p>
           <h3>Information we do not ask for</h3>
           <ul>
