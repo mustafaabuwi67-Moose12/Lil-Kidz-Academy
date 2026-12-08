@@ -1,44 +1,76 @@
-export default function Footer() {
+import Link from 'next/link'
+import Icon from '@/components/Icon'
+import Logo from '@/components/Logo'
+import { SocialFooter } from '@/components/SocialLinks'
+import { legalNav, mailto, nav, partnerNav, site, visibleSocialLinks } from '@/lib/site'
+
+function FooterLinks({ title, links }) {
   return (
-    <footer className="bg-gray-950 py-12">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div>
+      <h2 className="text-xs font-extrabold uppercase tracking-[0.18em] text-sunshine">{title}</h2>
+      <ul className="mt-3 space-y-2">
+        {links.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href} className="text-sm font-semibold text-slate-300 transition-colors hover:text-white">
+              {item.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
 
-        <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
+export default function Footer() {
+  const year = new Date().getFullYear()
 
-          {/* Logo */}
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 to-pink-500 text-xl shadow-md">
-              🎵
-            </div>
-            <div>
-              <p className="font-fredoka text-xl text-white">Little Kidz Academy</p>
-              <p className="text-xs text-gray-500">Where Learning Meets Music</p>
-            </div>
-          </div>
-
-          {/* Nav */}
-          <nav className="flex gap-6 text-sm font-semibold text-gray-500">
-            <a href="#songs"     className="transition-colors hover:text-white">Songs</a>
-            <a href="#licensing" className="transition-colors hover:text-white">Licensing</a>
-            <a href="mailto:licensing@littlekidzacademy.com" className="transition-colors hover:text-white">
-              Contact
-            </a>
-          </nav>
-
-          {/* Email */}
+  return (
+    <footer className="bg-ink text-slate-300">
+      <div className="shell grid gap-8 py-10 lg:grid-cols-12 lg:gap-8">
+        <div className="lg:col-span-4">
+          <Link href="/" className="inline-block rounded-2xl" aria-label="Little Kidz Academy home">
+            <Logo tone="light" />
+          </Link>
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-300">
+            A children&rsquo;s educational entertainment brand making early learning fun, one
+            adventure at a time.
+          </p>
           <a
-            href="mailto:licensing@littlekidzacademy.com"
-            className="text-sm font-semibold text-violet-400 transition-colors hover:text-violet-300"
+            href={mailto()}
+            className="mt-4 inline-flex items-center gap-2 break-all text-sm font-bold text-white underline decoration-white/30 underline-offset-4 hover:decoration-white"
           >
-            licensing@littlekidzacademy.com
+            <Icon name="mail" className="h-4 w-4 shrink-0 text-sunshine" />
+            {site.email}
           </a>
-
         </div>
 
-        <div className="mt-8 border-t border-gray-800 pt-8 text-center text-xs text-gray-600">
-          © 2025 Little Kidz Academy. All rights reserved. All songs are original productions.
+        <div className="grid gap-8 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-3">
+          <FooterLinks title="Explore" links={nav} />
+          <FooterLinks title="Work With Us" links={partnerNav} />
+          {visibleSocialLinks.length > 0 && (
+            <div>
+              <h2 className="text-xs font-extrabold uppercase tracking-[0.18em] text-sunshine">Follow Along</h2>
+              <div className="mt-3">
+                <SocialFooter />
+              </div>
+            </div>
+          )}
         </div>
+      </div>
 
+      <div className="border-t border-white/10">
+        <div className="shell flex flex-col gap-3 py-4 text-xs sm:text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+          <p>&copy; {year} Little Kidz Academy. All rights reserved.</p>
+          <ul className="flex gap-6">
+            {legalNav.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="font-semibold text-slate-300 hover:text-white">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </footer>
   )

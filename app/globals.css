@@ -4,18 +4,128 @@
 
 @layer base {
   html {
-    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
   }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   body {
-    font-family: var(--font-nunito), 'Nunito', sans-serif;
+    font-family: var(--font-nunito), 'Nunito', system-ui, sans-serif;
+  }
+
+  /* Keep anchored sections clear of the sticky header. */
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  :focus-visible {
+    outline: 3px solid #2b7fe0;
+    outline-offset: 3px;
+    border-radius: 0.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-6 lg:px-8;
+  }
+
+  .section {
+    @apply py-12 sm:py-14 lg:py-16;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.18em];
+  }
+
+  .heading-1 {
+    @apply font-fredoka text-[32px] font-semibold leading-[1.12] text-ink sm:text-[40px] lg:text-[46px];
+  }
+
+  .heading-2 {
+    @apply font-fredoka text-[26px] font-semibold leading-tight text-ink sm:text-[28px] lg:text-[32px];
+  }
+
+  .heading-3 {
+    @apply font-fredoka text-lg font-semibold leading-snug text-ink;
+  }
+
+  .lead {
+    @apply text-base leading-relaxed text-slate-600 sm:text-[17px];
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[15px] font-extrabold transition-colors duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-rose-600 text-white shadow-sm hover:bg-rose-700;
+  }
+
+  .btn-secondary {
+    @apply btn border-2 border-slate-200 bg-white text-ink hover:border-ink/30;
+  }
+
+  .btn-light {
+    @apply btn bg-white text-ink hover:bg-sunshine;
+  }
+
+  .btn-outline-light {
+    @apply btn border-2 border-white/40 text-white hover:border-white hover:bg-white/10;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-100 bg-white p-5 shadow-soft sm:p-6;
+  }
+
+  .text-link {
+    @apply font-bold text-brand-blue-dark underline decoration-2 underline-offset-4 hover:text-ink;
+  }
+
+  /* Long-form legal content */
+  .legal h2 {
+    @apply mt-10 font-fredoka text-[22px] font-semibold text-ink;
+  }
+  .legal > section:first-child h2 {
+    @apply mt-0;
+  }
+  .legal h3 {
+    @apply mt-6 text-[17px] font-extrabold text-ink;
+  }
+  .legal p {
+    @apply mt-4 leading-relaxed text-slate-600;
+  }
+  .legal ul {
+    @apply mt-4 list-disc space-y-2 pl-6 leading-relaxed text-slate-600 marker:text-slate-400;
+  }
+  .legal a {
+    @apply font-bold text-brand-blue-dark underline decoration-2 underline-offset-4 hover:text-ink;
+  }
+  .legal strong {
+    @apply font-extrabold text-ink;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:font-bold focus:text-white;
   }
 }
 
 @layer utilities {
   .font-fredoka {
-    font-family: var(--font-fredoka), 'Fredoka One', cursive;
-  }
-  .text-shadow-lg {
-    text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    font-family: var(--font-fredoka), 'Fredoka', ui-rounded, system-ui, sans-serif;
   }
 }

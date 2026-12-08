@@ -1,0 +1,30 @@
+import { publishedGames } from '@/lib/gameCatalog'
+import { site } from '@/lib/site'
+
+const routes = [
+  { path: '', priority: 1, changeFrequency: 'monthly' },
+  { path: '/about', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/learning-resources', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/games', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/parents', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/contact', priority: 0.7, changeFrequency: 'yearly' },
+  { path: '/privacy', priority: 0.3, changeFrequency: 'yearly' },
+  { path: '/terms', priority: 0.3, changeFrequency: 'yearly' },
+]
+
+export default function sitemap() {
+  const pages = routes.map(({ path, priority, changeFrequency }) => ({
+    url: `${site.domain}${path}`,
+    lastModified: site.updated,
+    changeFrequency,
+    priority,
+  }))
+  // Published games only: drafts are never listed.
+  const gamePages = publishedGames.map((game) => ({
+    url: `${site.domain}/games/${game.slug}`,
+    lastModified: game.publishedDate || site.updated,
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }))
+  return [...pages, ...gamePages]
+}

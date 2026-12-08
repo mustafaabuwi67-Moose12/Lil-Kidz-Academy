@@ -3,4 +3,14 @@ node_modules/
 dist/
 build/
 .next/
+.next-dev/
 coverage/
+.env*.local
+
+# Kept on this computer only (never committed: the GitHub repository is public)
+docs/legal-review-notes.md
+.claude/
+songs/
+# Draft game builds stay private until the game is approved for publishing.
+# When publishing Rainbow Balloon Pop, delete this line so its files are deployed.
+public/games/rainbow-balloon-pop/
