@@ -199,8 +199,9 @@ export default function PrivacyPage() {
           <h2>6. Teacher Tools</h2>
           <p>
             Our Teacher Tools let parents, caregivers and teachers make printable worksheets, such
-            as alphabet tracing pages. They are designed for adults to use, and they work without
-            collecting any personal information:
+            as alphabet tracing pages. They are designed for parents, caregivers and educators to
+            use. The worksheet generation process does not collect or transmit personal
+            information entered into the tools.
           </p>
           <ul>
             <li>
