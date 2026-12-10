@@ -81,7 +81,7 @@ export default function WorksheetPage({ params }) {
       typicalAgeRange: typicalAgeRange(w),
       teaches: w.objectives.map((o) => label('objective', o)),
       about: label('subject', w.subject),
-      isAccessibleForFree: true,
+      isAccessibleForFree: w.access === 'free',
       inLanguage: 'en-US',
       datePublished: w.published,
       audience: { '@type': 'EducationalAudience', educationalRole: ['teacher', 'parent'] },

@@ -33,13 +33,13 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
-      <div className="shell flex h-[72px] items-center justify-between gap-6">
+      <div className="shell flex h-[72px] items-center justify-between gap-3 xl:gap-6">
         <Link href="/" className="rounded-2xl" aria-label="Little Kidz Academy home">
           <Logo />
         </Link>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-1">
+          <ul className="flex items-center gap-0.5 xl:gap-1">
             {primary.map((item) => {
               const active = isActive(pathname, item.href)
               return (
@@ -47,7 +47,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     aria-current={active ? 'page' : undefined}
-                    className={`rounded-full px-3.5 py-2 text-sm font-bold transition-colors ${
+                    className={`whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-bold transition-colors xl:px-3.5 ${
                       active
                         ? 'bg-sky-50 text-brand-blue-dark'
                         : 'text-slate-600 hover:bg-slate-50 hover:text-ink'

@@ -71,6 +71,8 @@ export function validate(library) {
     if (w.tool === 'name-tracing') err('name worksheets are made by families in the Name Tracing tool; the library never contains names')
     if (!w.options || typeof w.options !== 'object') err('options missing')
     if (w.options && JSON.stringify(w.options).match(/"names"\s*:\s*"[^"]/)) err('options must not contain names')
+    if (!TAXONOMY.access[w.access]) err(`access must be one of ${Object.keys(TAXONOMY.access).join(', ')}`)
+    else if (!TAXONOMY.access[w.access].public) err(`${w.access} worksheets need sign-in and private file storage, which do not exist yet; only free worksheets can be published`)
     if (!TAXONOMY.subject[w.subject]) err(`unknown subject ${w.subject}`)
     const objs = w.objectives || []
     if (!objs.length) err('at least one learning objective')

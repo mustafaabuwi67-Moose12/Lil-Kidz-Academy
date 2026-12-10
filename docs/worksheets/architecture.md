@@ -58,3 +58,17 @@ without force; on rejection it repeats (up to 3 times) and otherwise stops and
 reports. The worksheet factory only touches `content/worksheets/`,
 `lib/worksheets/outputs.generated.json` and `public/worksheets/files/`, which the
 Game Factory never changes, so the two cannot conflict on files.
+
+## Memberships (metadata only)
+
+Every recipe has `access`: `free`, `teacher-pro` or `school-pro`
+(`ACCESS_TIERS` in `lib/worksheets/taxonomy.js`). Today only `free` can be
+published, and validation refuses the others. Files in `public/` can be
+downloaded by anyone, so a paid tier needs, before its first worksheet:
+
+1. Sign-in and membership checks (no accounts exist today), plus Privacy Policy and Terms updates approved by the owner.
+2. Private file storage. Paid PDFs are built into a private bucket, not `public/`, and served through short-lived signed links after the membership check.
+3. Page rules. Paid worksheet pages can stay public (preview image, objectives, guidance) with a "members" download button; `isAccessibleForFree` already follows `access`.
+4. A factory change: the registry already stores `access`, so the factory can propose a tier, and the owner decides it at approval.
+
+All 11 launch worksheets are `free` and stay free.
