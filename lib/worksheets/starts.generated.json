@@ -432,5 +432,92 @@
       "theme": "christmas",
       "assets": "0.3.0"
     }
+  },
+  "LKW-000022": {
+    "tool": "phonics",
+    "title": "Write the First Sound: D, F, J, P",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "D",
+        "F",
+        "J",
+        "P"
+      ],
+      "letterCase": "upper",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 347,
+      "theme": "christmas",
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000023": {
+    "tool": "phonics",
+    "title": "CVC Words: Sun, Jet, Cup and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 353,
+      "theme": "space",
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000024": {
+    "tool": "alphabet-tracing",
+    "title": "Letter I Tracing: Igloo",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "letterCase": "both",
+      "difficulty": "fade",
+      "size": "lg",
+      "wordRow": true,
+      "letters": [
+        "I"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "christmas",
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000025": {
+    "tool": "counting",
+    "title": "Transportation Count and Circle: 11 to 20",
+    "version": 1,
+    "options": {
+      "activity": "count-circle",
+      "range": "11-20",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 349,
+      "perPage": "more",
+      "theme": "transportation",
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000026": {
+    "tool": "flashcards",
+    "title": "Winter Picture Word Flashcards",
+    "version": 1,
+    "options": {
+      "set": "pictures",
+      "perPage": 8,
+      "backs": true,
+      "theme": "christmas",
+      "assets": "0.4.0"
+    }
   }
 }

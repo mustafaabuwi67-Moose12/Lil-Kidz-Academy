@@ -544,5 +544,135 @@
       "height": 932,
       "bytes": 43592
     }
+  },
+  "LKW-000022": {
+    "recipeHash": "6dfce75e0adb8c25",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "9169e4c92164fe71",
+      "bw": "7922a824006d596e"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-first-sound-d-f-j-p.pdf",
+        "bytes": 42810
+      },
+      "bw": {
+        "file": "write-the-first-sound-d-f-j-p-black-and-white.pdf",
+        "bytes": 40491
+      }
+    },
+    "preview": {
+      "file": "write-the-first-sound-d-f-j-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 33752
+    }
+  },
+  "LKW-000023": {
+    "recipeHash": "fbd87f54c86d7a6c",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "a21e9daaa1f1b4b1",
+      "bw": "f6ddd2c467075ad8"
+    },
+    "files": {
+      "color": {
+        "file": "cvc-words-sun-jet-cup-and-more.pdf",
+        "bytes": 42661
+      },
+      "bw": {
+        "file": "cvc-words-sun-jet-cup-and-more-black-and-white.pdf",
+        "bytes": 39985
+      }
+    },
+    "preview": {
+      "file": "cvc-words-sun-jet-cup-and-more.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29702
+    }
+  },
+  "LKW-000024": {
+    "recipeHash": "c065ef48873bd341",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "3ebc4e8c00c941da",
+      "bw": "7b1c0d3388e77b13"
+    },
+    "files": {
+      "color": {
+        "file": "letter-i-tracing-igloo.pdf",
+        "bytes": 26846
+      },
+      "bw": {
+        "file": "letter-i-tracing-igloo-black-and-white.pdf",
+        "bytes": 26560
+      }
+    },
+    "preview": {
+      "file": "letter-i-tracing-igloo.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 35112
+    }
+  },
+  "LKW-000025": {
+    "recipeHash": "e30e03218cb9185d",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "834fa061c0e3e5e7",
+      "bw": "d7c01d7289c66b4e"
+    },
+    "files": {
+      "color": {
+        "file": "transportation-count-and-circle-11-to-20.pdf",
+        "bytes": 54984
+      },
+      "bw": {
+        "file": "transportation-count-and-circle-11-to-20-black-and-white.pdf",
+        "bytes": 49957
+      }
+    },
+    "preview": {
+      "file": "transportation-count-and-circle-11-to-20.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 56344
+    }
+  },
+  "LKW-000026": {
+    "recipeHash": "d858436965b162f7",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "b7c65085f078b44f",
+      "bw": "ac242a023683b2e8"
+    },
+    "files": {
+      "color": {
+        "file": "winter-picture-word-flashcards.pdf",
+        "bytes": 28114
+      },
+      "bw": {
+        "file": "winter-picture-word-flashcards-black-and-white.pdf",
+        "bytes": 26358
+      }
+    },
+    "preview": {
+      "file": "winter-picture-word-flashcards.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 37112
+    }
   }
 }

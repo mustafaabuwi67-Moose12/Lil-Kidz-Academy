@@ -1324,6 +1324,299 @@
       "created": "2026-12-12",
       "published": "2026-12-10",
       "status": "published"
+    },
+    {
+      "id": "LKW-000022",
+      "slug": "write-the-first-sound-d-f-j-p",
+      "title": "Write the First Sound: D, F, J, P",
+      "summary": "Six big pictures are each missing their first letter: fan, jellyfish, pen, dog, pumpkin and pan. Children say the word, listen for the first sound and write D, F, J or P. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "D",
+          "F",
+          "J",
+          "P"
+        ],
+        "letterCase": "upper",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 347,
+        "theme": "christmas",
+        "assets": "0.4.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "christmas",
+      "seasons": [
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children isolate the first sound of a spoken word and write the uppercase letter for it, practicing /d/, /f/, /dʒ/ and /p/ with three words that start with P.",
+        "instructions": [
+          "Name each picture together and tap the table once for the very first sound.",
+          "Say which letter makes that sound: D, F, J or P.",
+          "Write the letter in the empty box to finish the word, then read the whole word aloud.",
+          "Use the answer key page to compare each finished word."
+        ],
+        "tips": [
+          "Pen, pumpkin and pan all start with P. Ask your child to say them in a row and feel their lips pop.",
+          "Jellyfish starts with the J sound, as in jump; say both words and listen to the match."
+        ]
+      },
+      "seoTitle": "Write the First Sound Worksheet: D, F, J, P (Free PDF)",
+      "seoDescription": "Free beginning sounds worksheet for pre-K: say fan, jellyfish, pen, dog, pumpkin and pan, then write the first letter. Six big pictures with an answer key.",
+      "created": "2026-12-13",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000023",
+      "slug": "cvc-words-sun-jet-cup-and-more",
+      "title": "CVC Words: Sun, Jet, Cup and More",
+      "summary": "Write the missing short vowel in six CVC words: sun, jet, pig, cap, cup and nut. Big pictures, one vowel box per word and a vowel strip at the top, plus an answer key page.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 353,
+        "theme": "space",
+        "assets": "0.4.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "developing",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders blend consonant, short vowel and consonant, choosing between short u, e, i and a in three-sound words such as sun, jet and cap.",
+        "instructions": [
+          "Point to the vowel strip and say each short vowel sound together.",
+          "Say the picture word slowly and listen for the sound in the middle.",
+          "Write that vowel in the box, then blend all three sounds to read the word.",
+          "When the page is done, check every word against the key."
+        ],
+        "tips": [
+          "Cap and cup differ only in the middle sound. Say them together and ask which one you drink from.",
+          "Three of the words use short u (sun, cup, nut). Have your child find them all."
+        ]
+      },
+      "seoTitle": "CVC Words Worksheet: Sun, Jet, Cup and More (Free PDF)",
+      "seoDescription": "Free CVC words worksheet: write the missing short vowel in sun, jet, pig, cap, cup and nut. Six big pictures and an answer key for 1st grade.",
+      "created": "2026-12-13",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000024",
+      "slug": "letter-i-tracing-igloo",
+      "title": "Letter I Tracing: Igloo",
+      "summary": "Trace uppercase I and lowercase i with numbered stroke arrows, then write them with fading guides and trace the word igloo. One winter page with an I is for igloo picture.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-4-5",
+        "letterCase": "both",
+        "difficulty": "fade",
+        "size": "lg",
+        "wordRow": true,
+        "letters": [
+          "I"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "christmas",
+        "assets": "0.4.0"
+      },
+      "subject": "alphabet",
+      "objectives": [
+        "letter-recognition",
+        "letter-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "christmas",
+      "seasons": [
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children learn the stroke order for uppercase I with its top and bottom lines and lowercase i with its dot, and hear the short i sound at the start of igloo.",
+        "instructions": [
+          "Look at the large I and i at the top and follow the numbered arrows with a finger.",
+          "Start each letter at its green dot; the dotted guides get lighter along every row.",
+          "Finish each row by writing a few I and i letters with no guides at all.",
+          "Trace the word igloo in the bottom row and say its first sound."
+        ],
+        "tips": [
+          "Uppercase I is a line down with a short line across the top and the bottom.",
+          "For lowercase i, draw the line first and add the dot last, like a snowflake on top."
+        ]
+      },
+      "seoTitle": "Letter I Tracing Worksheet with an Igloo (Free PDF)",
+      "seoDescription": "Free letter I tracing worksheet for pre-K: uppercase and lowercase I with stroke arrows, fading guides and the word igloo to trace. Winter theme.",
+      "created": "2026-12-13",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000025",
+      "slug": "transportation-count-and-circle-11-to-20",
+      "title": "Transportation Count and Circle: 11 to 20",
+      "summary": "Count the buses, jets, cars, rockets and boats in each row, then circle the matching number from 11 to 20. Five rows with close number choices, plus an answer key page.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-circle",
+        "range": "11-20",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 349,
+        "perPage": "more",
+        "theme": "transportation",
+        "assets": "0.4.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children count groups of 11 to 20 vehicles in two lines and choose the matching teen number, practicing numbers such as 13, 14, 16 and 18.",
+        "instructions": [
+          "Count the vehicles in one row, touching each one as you say the number.",
+          "Find your number in the three choices and draw a circle around it.",
+          "Finish all five rows of vehicles.",
+          "Look over the key page together to confirm each circle."
+        ],
+        "tips": [
+          "Count the top line to 10 first, then keep going on the bottom line: 11, 12, 13.",
+          "Teen numbers start with 1 for one ten; point to the 1 and the extra ones."
+        ]
+      },
+      "seoTitle": "Transportation Counting Worksheet: 11 to 20 (Free PDF)",
+      "seoDescription": "Free transportation counting worksheet for kindergarten: count buses, jets, cars, rockets and boats, then circle the number from 11 to 20. Answer key included.",
+      "created": "2026-12-13",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000026",
+      "slug": "winter-picture-word-flashcards",
+      "title": "Winter Picture Word Flashcards",
+      "summary": "Seven two-sided winter cards: star, gift, igloo, mitten, mouse, snowman and mug. The front shows the picture and the back shows the word, all on one sheet printed two-sided.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "pictures",
+        "perPage": 8,
+        "backs": true,
+        "theme": "christmas",
+        "assets": "0.4.0"
+      },
+      "subject": "reading",
+      "objectives": [
+        "beginning-sounds"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "christmas",
+      "seasons": [
+        "winter",
+        "christmas"
+      ],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children name winter pictures, hear the first sound of each word and find the letter that spells it on the word side of the card.",
+        "instructions": [
+          "Print the two pages two-sided, flipping on the long edge.",
+          "Cut along the dashed lines to make seven cards.",
+          "Show a picture, say its name together, then flip the card to see the word.",
+          "Lay out the cards word side up and find the one that matches a picture you name."
+        ],
+        "tips": [
+          "Flip a card and point to the first letter of the word. Say its sound, then say the whole word.",
+          "Find the three cards whose words start with the m sound: mitten, mouse and mug. Hum mmm together before each one."
+        ]
+      },
+      "seoTitle": "Winter Picture Word Flashcards (Free Printable PDF)",
+      "seoDescription": "Free printable winter picture word flashcards: star, gift, igloo, mitten, mouse, snowman and mug, with the word on the back. One sheet, two-sided.",
+      "created": "2026-12-13",
+      "published": "2026-12-10",
+      "status": "published"
     }
   ]
 }
