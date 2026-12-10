@@ -106,6 +106,8 @@ const nextConfig = {
       // Worksheet fonts rarely change: let browsers and Vercel's CDN keep them for 30 days
       // (fewer requests and less bandwidth). Rename a font file if it is ever replaced.
       { source: '/teacher-tools/fonts/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }] },
+      // Worksheet files are rebuilt under the same name only when a worksheet is corrected, so a week of caching is safe.
+      { source: '/worksheets/files/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
       {
         source: '/games/:slug/:file+',
         headers: [

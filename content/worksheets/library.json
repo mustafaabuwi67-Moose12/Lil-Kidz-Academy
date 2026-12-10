@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "worksheets": [
+    {
+      "id": "LKW-000001",
+      "slug": "letter-b-tracing-transportation",
+      "title": "Letter B Tracing: Transportation",
+      "summary": "Trace big uppercase B and lowercase b with a start dot and numbered strokes, then write the letter on your own. A school bus picture and the word bus to trace make it a hit with young vehicle fans.",
+      "tool": "alphabet-tracing",
+      "options": { "age": "age-4-5", "letters": ["B"], "letterCase": "both", "difficulty": "fade", "size": "lg", "rows": "auto", "theme": "transportation", "paper": "letter", "showArrows": true, "showPicture": true, "wordRow": true, "nameLine": true },
+      "subject": "alphabet",
+      "objectives": ["letter-recognition", "letter-formation"],
+      "ages": ["4-5"],
+      "grades": ["pre-k"],
+      "difficulty": "developing",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Children practice forming capital B as one straight line and two bumps, and lowercase b as a tall line with one round belly, so the two shapes stop getting mixed up with d.",
+        "instructions": [
+          "Point to the B in the picture word and say its sound, /b/, together.",
+          "Start each letter at the green dot and follow the numbered strokes: line down first, then the bumps.",
+          "Trace the faded rows, then write a few on your own in the empty spaces.",
+          "Finish by tracing the word at the bottom and finding something nearby that starts with B."
+        ],
+        "tips": [
+          "If lowercase b turns into d, say 'bat, then ball': the line comes first, then the ball.",
+          "Talk about other things on the road or water that start with B, like bike and boat, while your child works."
+        ]
+      },
+      "seoTitle": "Letter B Tracing Worksheet: Transportation Theme (Free PDF)",
+      "seoDescription": "Free printable letter B tracing worksheet with uppercase and lowercase B, stroke order arrows and a transportation theme. Color and black & white PDF.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000002",
+      "slug": "uppercase-alphabet-tracing-pack-a-z",
+      "title": "Uppercase Alphabet Tracing Pack A–Z",
+      "summary": "Twenty-six pages of extra-large dotted capitals, one letter per page, each with a green start dot. Made for little hands that are just learning to hold a crayon and copy simple lines.",
+      "tool": "alphabet-tracing",
+      "options": { "age": "age-3-4", "letters": ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"], "letterCase": "upper", "difficulty": "trace", "size": "xl", "rows": "auto", "theme": "classic", "paper": "letter", "showArrows": true, "showPicture": true, "wordRow": false, "nameLine": true },
+      "subject": "handwriting",
+      "objectives": ["letter-formation", "fine-motor"],
+      "ages": ["3-4"],
+      "grades": ["preschool"],
+      "difficulty": "beginner",
+      "theme": "classic",
+      "seasons": [],
+      "format": "practice-pack",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Preschoolers build pencil control by tracing one-inch capital letters made from the straight lines, slants and curves they will use for every letter later on.",
+        "instructions": [
+          "Print one page at a time, starting with letters that use only straight lines, such as L, T, E, F, H and I.",
+          "Have your child put their finger on the green dot and trace the letter in the air before using a crayon.",
+          "Trace each dotted capital slowly, following the numbered arrows, and say the letter name out loud.",
+          "Leave curvy letters such as S, G and Q until straight and slanted lines feel easy."
+        ],
+        "tips": [
+          "Chunky crayons or short pencils are easier for three-year-olds to grip than long pencils.",
+          "Two or three letters a day is plenty; stop while it is still fun."
+        ]
+      },
+      "seoTitle": "Uppercase Alphabet Tracing Worksheets A–Z for Preschool (PDF)",
+      "seoDescription": "Free 26-page uppercase alphabet tracing pack for ages 3–4: extra-large dotted capitals with start dots and stroke arrows. Color and black & white.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000003",
+      "slug": "farm-beginning-sounds-c-d-g-h-p",
+      "title": "Farm Beginning Sounds: C, D, G, H, P",
+      "summary": "Say the name of each farm picture, listen for the first sound and circle the capital letter it starts with. Practices C, D, G, H and P, and includes an answer key page.",
+      "tool": "phonics",
+      "options": { "age": "age-4-5", "activity": "circle-beginning", "letters": ["C","D","G","H","P"], "letterCase": "upper", "perPage": "fewer", "pages": 1, "theme": "farm", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "phonics",
+      "objectives": ["beginning-sounds", "letter-sound-match"],
+      "ages": ["4-5"],
+      "grades": ["pre-k"],
+      "difficulty": "beginner",
+      "theme": "farm",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Children isolate the first sound in a spoken word and connect it to its letter, focusing on five consonants with clear, easy-to-hear sounds: /k/, /d/, /g/, /h/ and /p/.",
+        "instructions": [
+          "Name every picture together first, so your child knows which word each picture shows.",
+          "Stretch out the first sound of the word, such as 'p-p-pig', and ask which letter makes that sound.",
+          "Circle the matching letter in the row of choices next to the picture.",
+          "Check the answers together using the answer key on the last page."
+        ],
+        "tips": [
+          "C and K make the same sound in cow and kite; on this page every /k/ picture starts with C.",
+          "If a picture name is unclear, tell your child the word: the goal is listening, not guessing the picture."
+        ]
+      },
+      "seoTitle": "Farm Beginning Sounds Worksheet: C, D, G, H, P (Free PDF)",
+      "seoDescription": "Free farm-themed beginning sounds worksheet for pre-K. Say each picture, then circle its first letter: C, D, G, H or P. Includes an answer key.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000004",
+      "slug": "short-vowel-cvc-missing-vowel-worksheets",
+      "title": "Short Vowel CVC Words: Missing Vowels",
+      "summary": "Two pages of three-letter words with the middle vowel missing. Children say the picture word, hear the short vowel and write a, e, i, o or u. An answer key is included.",
+      "tool": "phonics",
+      "options": { "age": "age-6-7", "activity": "cvc-vowel", "letterCase": "lower", "perPage": "more", "pages": 2, "theme": "classic", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "phonics",
+      "objectives": ["short-vowels", "read-cvc-words"],
+      "ages": ["5-6", "6-7"],
+      "grades": ["kindergarten", "grade-1"],
+      "difficulty": "confident",
+      "theme": "classic",
+      "seasons": [],
+      "format": "practice-pack",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Readers hear and spell the middle sound in consonant-vowel-consonant words, the step that turns letter sounds into decoding real words like cat, bed, pig, dog and sun.",
+        "instructions": [
+          "Say the picture word slowly, one sound at a time: /c/ /a/ /t/.",
+          "Listen for the sound in the middle and write that vowel on the blank line.",
+          "Read the finished word aloud, blending the three sounds together.",
+          "Use the answer key to check, then reread any word that was tricky."
+        ],
+        "tips": [
+          "Short e and short i are the hardest to tell apart; exaggerate them: 'b-eh-d' and 'p-ih-g'.",
+          "Make a vowel strip with a, e, i, o and u for children to point at while they listen."
+        ]
+      },
+      "seoTitle": "Short Vowel CVC Worksheets: Fill In the Missing Vowel (PDF)",
+      "seoDescription": "Free short vowel CVC worksheets for kindergarten and 1st grade. Children write the missing vowel in words like cat, bed and pig. Answer key included.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000005",
+      "slug": "ending-sounds-circle-the-last-letter",
+      "title": "Ending Sounds: Circle the Last Letter",
+      "summary": "A kindergarten page for hearing the final sound in a word. Children name each picture, listen to how the word ends and circle the last letter. Answer key included.",
+      "tool": "phonics",
+      "options": { "age": "age-5-6", "activity": "circle-ending", "letterCase": "lower", "perPage": "more", "pages": 1, "theme": "classic", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "phonics",
+      "objectives": ["ending-sounds", "letter-sound-match"],
+      "ages": ["5-6"],
+      "grades": ["kindergarten"],
+      "difficulty": "developing",
+      "theme": "classic",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Kindergartners learn to listen past the first sound and pick out the final consonant, which helps them spell whole words instead of writing only the first letter.",
+        "instructions": [
+          "Say each picture word and hold the last sound a little longer: 'bus-sss'.",
+          "Ask, 'What sound do you hear at the very end?' before looking at the letters.",
+          "Circle the letter that matches the ending sound.",
+          "Check the page together with the answer key and say any missed words again."
+        ],
+        "tips": [
+          "Ending sounds are harder than beginning sounds; it is normal for this to take a few tries.",
+          "Clap or tap the table on the last sound to make it easier to notice."
+        ]
+      },
+      "seoTitle": "Ending Sounds Worksheet for Kindergarten (Free PDF)",
+      "seoDescription": "Free ending sounds worksheet for kindergarten. Say each picture name, listen for the final sound and circle the last letter. Includes an answer key.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000006",
+      "slug": "ocean-count-and-circle-1-to-10",
+      "title": "Ocean Count and Circle: 1 to 10",
+      "summary": "Count the octopuses, crabs, turtles and sailboats in each box, then circle the correct number from three choices. Big pictures and numbers from 1 to 10 suit pre-K counters.",
+      "tool": "counting",
+      "options": { "age": "age-4-5", "activity": "count-circle", "range": "1-10", "perPage": "fewer", "pages": 1, "theme": "ocean", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "counting",
+      "objectives": ["count-objects", "number-recognition"],
+      "ages": ["4-5"],
+      "grades": ["pre-k"],
+      "difficulty": "beginner",
+      "theme": "ocean",
+      "seasons": ["summer"],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Children practice one-to-one counting, touching each sea creature once, and then match the total to its written numeral from 1 to 10.",
+        "instructions": [
+          "Touch each picture in the box with a finger as you count it out loud.",
+          "Say the last number counted: that is how many there are.",
+          "Find that number in the choices and circle it.",
+          "Turn to the answer key to check each box together."
+        ],
+        "tips": [
+          "Cross off or dot each creature as it is counted so none get counted twice.",
+          "For a challenge, ask which box has the most and which has the fewest."
+        ]
+      },
+      "seoTitle": "Ocean Count and Circle Worksheet 1–10 for Pre-K (Free PDF)",
+      "seoDescription": "Free ocean-themed counting worksheet: count the sea creatures and circle the number from 1 to 10. Great for pre-K, with an answer key.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000007",
+      "slug": "winter-ten-frames-to-20",
+      "title": "Winter Ten Frames: How Many to 20?",
+      "summary": "Snowflake-trimmed ten frame practice with numbers up to 20. Children count the dots in one or two ten frames and write how many, building quick number sense.",
+      "tool": "counting",
+      "options": { "age": "age-5-6", "activity": "ten-frames", "range": "1-20", "perPage": "more", "pages": 1, "theme": "christmas", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "early-math",
+      "objectives": ["ten-frames", "number-recognition"],
+      "ages": ["5-6"],
+      "grades": ["kindergarten"],
+      "difficulty": "developing",
+      "theme": "christmas",
+      "seasons": ["winter", "christmas"],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Kindergartners learn to see numbers as 'ten and some more' by reading full and partly filled ten frames, a foundation for teen numbers and adding within 20.",
+        "instructions": [
+          "Look at a full ten frame and remind your child that a full frame is always 10.",
+          "For two frames, start at 10 and count on the extra dots: 'ten, eleven, twelve'.",
+          "Write the total in the box next to the frames.",
+          "Check the answers with the answer key at the end."
+        ],
+        "tips": [
+          "Encourage seeing the empty squares too: 8 dots means 2 empty spaces to make 10.",
+          "Use real counters or cereal on a drawn ten frame if counting on is still new."
+        ]
+      },
+      "seoTitle": "Winter Ten Frames Worksheet to 20 for Kindergarten (PDF)",
+      "seoDescription": "Free winter ten frames worksheet for kindergarten. Count the dots in ten frames up to 20 and write the number. Color and black & white, answer key.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000008",
+      "slug": "number-5-practice-page-fall",
+      "title": "Number 5 Practice Page: Fall",
+      "summary": "Everything about the number 5 on one autumn page: trace the numeral and the word five, count a group of five pictures and color five squares in a ten frame.",
+      "tool": "counting",
+      "options": { "age": "age-4-5", "activity": "number-practice", "numbers": ["5"], "theme": "fall", "paper": "letter", "nameLine": true, "answerKey": false, "seed": 1 },
+      "subject": "counting",
+      "objectives": ["number-formation", "count-objects"],
+      "ages": ["3-4", "4-5"],
+      "grades": ["preschool", "pre-k"],
+      "difficulty": "beginner",
+      "theme": "fall",
+      "seasons": ["fall"],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Young learners connect three ways of showing five: the numeral 5, the word five and a set of five objects, while practicing the two-stroke way to write 5.",
+        "instructions": [
+          "Trace the large 5 starting at the green dot: down and around first, then add the flat top line.",
+          "Trace the word five underneath and read it together.",
+          "Count the fall pictures, touching each one, to confirm there are five.",
+          "Color exactly five squares in the ten frame, starting in the top row."
+        ],
+        "tips": [
+          "Hold up one hand: five fingers is the quickest real-world picture of 5.",
+          "If the 5 comes out backwards, say 'down, around, hat on top' while tracing."
+        ]
+      },
+      "seoTitle": "Number 5 Worksheet: Trace, Count and Color (Fall, Free PDF)",
+      "seoDescription": "Free fall-themed number 5 worksheet for preschool and pre-K: trace 5 and five, count five pictures and color a ten frame. Color and black & white.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000009",
+      "slug": "halloween-count-and-write-1-to-5",
+      "title": "Halloween Count and Write: 1 to 5",
+      "summary": "Friendly Halloween pictures to count in small groups of one to five. Children count each group and write the number, with large boxes for beginning writers.",
+      "tool": "counting",
+      "options": { "age": "age-3-4", "activity": "count-write", "range": "1-5", "perPage": "fewer", "pages": 1, "theme": "halloween", "paper": "letter", "nameLine": true, "answerKey": true, "seed": 1 },
+      "subject": "counting",
+      "objectives": ["count-objects", "number-formation"],
+      "ages": ["3-4", "4-5"],
+      "grades": ["preschool", "pre-k"],
+      "difficulty": "beginner",
+      "theme": "halloween",
+      "seasons": ["halloween", "fall"],
+      "format": "worksheet",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Preschoolers count small sets of up to five without losing track and begin writing the numerals 1 to 5 to record what they counted.",
+        "instructions": [
+          "Count each Halloween group aloud together, pointing to one picture per number word.",
+          "Ask, 'How many?' and let your child answer before writing.",
+          "Write the number in the box; it is fine to copy it from a number line.",
+          "Use the answer key to check, then count any mistakes again together."
+        ],
+        "tips": [
+          "Small groups of 1 to 3 can often be recognized without counting; praise that quick 'seeing'.",
+          "Write the numbers 1 to 5 at the top of the page as a model for children still learning to form them."
+        ]
+      },
+      "seoTitle": "Halloween Counting Worksheet: Count and Write 1–5 (Free PDF)",
+      "seoDescription": "Free Halloween counting worksheet for preschool: count the friendly pictures in groups of 1 to 5 and write the number. Includes an answer key.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000010",
+      "slug": "dolch-pre-primer-sight-word-flashcards",
+      "title": "Dolch Pre-Primer Sight Word Flashcards",
+      "summary": "All 40 Dolch pre-primer sight words on printable cards, eight to a page. Words like the, and, see and my appear in almost every early reader, so knowing them on sight helps reading flow.",
+      "tool": "flashcards",
+      "options": { "set": "sight-words", "wordList": "pre-primer", "perPage": 8, "theme": "classic", "paper": "letter" },
+      "subject": "sight-words",
+      "objectives": ["sight-word-recognition"],
+      "ages": ["4-5", "5-6"],
+      "grades": ["pre-k", "kindergarten"],
+      "difficulty": "developing",
+      "theme": "classic",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Beginning readers learn to recognize high-frequency words instantly, including irregular ones like said and the that cannot easily be sounded out.",
+        "instructions": [
+          "Print on card stock if you can, then cut along the dashed lines.",
+          "Start with five cards, read each word together and use it in a short sentence.",
+          "Add new cards a few at a time once the first ones are read quickly.",
+          "Play games: hide cards around the room, or lay two face down and find matching pairs."
+        ],
+        "tips": [
+          "Keep a 'know it' pile and a 'still learning' pile, and celebrate when cards move piles.",
+          "Point out the words in picture books after practicing them on cards."
+        ]
+      },
+      "seoTitle": "Dolch Pre-Primer Sight Word Flashcards: All 40 Words (PDF)",
+      "seoDescription": "Free printable Dolch pre-primer sight word flashcards: all 40 words, 8 cards per page, for pre-K and kindergarten. Color and black & white.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000011",
+      "slug": "number-flashcards-0-10-with-ten-frames",
+      "title": "Number Flashcards 0–10 with Ten Frames",
+      "summary": "Eleven number cards from 0 to 10 with a big numeral on the front. The matching back shows the number word and a ten frame, so two-sided cards work as a quiz.",
+      "tool": "flashcards",
+      "options": { "set": "numbers", "numbers": ["0","1","2","3","4","5","6","7","8","9","10"], "perPage": 6, "backs": true, "theme": "classic", "paper": "letter" },
+      "subject": "counting",
+      "objectives": ["number-recognition", "ten-frames"],
+      "ages": ["3-4", "4-5"],
+      "grades": ["preschool", "pre-k"],
+      "difficulty": "beginner",
+      "theme": "classic",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": ["color", "bw"],
+      "content": {
+        "objective": "Children link each numeral from 0 to 10 with its word and a ten frame picture of that amount, including zero as an empty frame.",
+        "instructions": [
+          "Print the card pages and their backs two-sided, flipping on the long edge, then cut them apart.",
+          "Show the ten frame side first and ask how many dots; flip to check the numeral.",
+          "Put the cards in order from 0 to 10 on the floor or table.",
+          "Pull out one card from the line and ask which number is missing."
+        ],
+        "tips": [
+          "Without a two-sided printer, print the backs separately and glue them on before cutting.",
+          "Pair two cards and ask which number is bigger to start comparing quantities."
+        ]
+      },
+      "seoTitle": "Number Flashcards 0–10 with Ten Frames (Free Printable)",
+      "seoDescription": "Free printable number flashcards from 0 to 10 with number words and ten frames, plus two-sided backs. For preschool and pre-K, in color or B&W.",
+      "created": "2026-12-10",
+      "published": "2026-12-10",
+      "status": "published"
+    }
+  ]
+}

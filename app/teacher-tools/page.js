@@ -6,6 +6,7 @@ import { pageMetadata } from '@/lib/seo'
 import { site } from '@/lib/site'
 import { toolCategories, tools } from '@/lib/teacher-tools/registry'
 import { jsonLd } from '@/lib/teacher-tools/seo-content'
+import { ageRangeLabel, fileUrl, publishedWorksheets } from '@/lib/worksheets/library'
 
 export const metadata = pageMetadata({
   title: 'Free Teacher Tools & Printable Worksheet Makers',
@@ -112,6 +113,42 @@ export default function TeacherToolsPage() {
           </ul>
         </div>
       </section>
+
+      {publishedWorksheets.length ? (
+        <section className="section !pt-0" aria-labelledby="ready-heading">
+          <div className="shell">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <SectionHeading id="ready-heading" eyebrow="No setup needed" title="Ready-to-print worksheets" color="rose" />
+              <Link href="/worksheets" className="inline-flex items-center gap-1.5 text-sm font-extrabold text-brand-blue-dark hover:underline">
+                See all {publishedWorksheets.length} worksheets
+                <Icon name="arrowRight" className="h-4 w-4" />
+              </Link>
+            </div>
+            <ul className="mt-8 grid gap-6 sm:grid-cols-3">
+              {publishedWorksheets.slice(0, 3).map((w) => (
+                <li key={w.id}>
+                  <Link href={`/worksheets/${w.slug}`} className="group card flex h-full gap-4 transition hover:-translate-y-0.5 hover:shadow-lift">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized WebP; avoids paid image optimization */}
+                    <img
+                      src={fileUrl(w.output.preview.file)}
+                      width={w.output.preview.width}
+                      height={w.output.preview.height}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-20 flex-none self-start rounded-md shadow-soft"
+                    />
+                    <span>
+                      <span className="block text-xs font-extrabold uppercase tracking-wider text-slate-400">{ageRangeLabel(w)}</span>
+                      <span className="mt-1 block font-extrabold text-ink group-hover:text-brand-blue-dark">{w.title}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       <section className="section border-t border-slate-100 bg-slate-50/60" aria-labelledby="how-heading">
         <div className="shell">

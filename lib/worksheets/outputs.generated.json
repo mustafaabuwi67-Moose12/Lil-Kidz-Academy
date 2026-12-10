@@ -1,0 +1,277 @@
+{
+  "LKW-000001": {
+    "recipeHash": "088ca3ef33a58243",
+    "renderVersion": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "2cd36447d5eb5444",
+      "bw": "577a1048df739cbf"
+    },
+    "files": {
+      "color": {
+        "file": "letter-b-tracing-transportation.pdf",
+        "bytes": 26614
+      },
+      "bw": {
+        "file": "letter-b-tracing-transportation-black-and-white.pdf",
+        "bytes": 26166
+      }
+    },
+    "preview": {
+      "file": "letter-b-tracing-transportation.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 38592
+    }
+  },
+  "LKW-000002": {
+    "recipeHash": "1075058a8d21efa3",
+    "renderVersion": 1,
+    "pages": 26,
+    "markupHash": {
+      "color": "5b2328b749640547",
+      "bw": "78bbdb1dbc436822"
+    },
+    "files": {
+      "color": {
+        "file": "uppercase-alphabet-tracing-pack-a-z.pdf",
+        "bytes": 143055
+      },
+      "bw": {
+        "file": "uppercase-alphabet-tracing-pack-a-z-black-and-white.pdf",
+        "bytes": 135960
+      }
+    },
+    "preview": {
+      "file": "uppercase-alphabet-tracing-pack-a-z.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36086
+    }
+  },
+  "LKW-000003": {
+    "recipeHash": "69a6666f391b4dbd",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "effe6e2c904cb3ca",
+      "bw": "b797d2262201bc8b"
+    },
+    "files": {
+      "color": {
+        "file": "farm-beginning-sounds-c-d-g-h-p.pdf",
+        "bytes": 45734
+      },
+      "bw": {
+        "file": "farm-beginning-sounds-c-d-g-h-p-black-and-white.pdf",
+        "bytes": 43010
+      }
+    },
+    "preview": {
+      "file": "farm-beginning-sounds-c-d-g-h-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36660
+    }
+  },
+  "LKW-000004": {
+    "recipeHash": "857ab8edb3021f3f",
+    "renderVersion": 1,
+    "pages": 4,
+    "markupHash": {
+      "color": "cebd3976f9041d30",
+      "bw": "3a030f4a4d18de78"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-cvc-missing-vowel-worksheets.pdf",
+        "bytes": 75473
+      },
+      "bw": {
+        "file": "short-vowel-cvc-missing-vowel-worksheets-black-and-white.pdf",
+        "bytes": 68138
+      }
+    },
+    "preview": {
+      "file": "short-vowel-cvc-missing-vowel-worksheets.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 31724
+    }
+  },
+  "LKW-000005": {
+    "recipeHash": "7cee0489c48fb1e1",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "0683545d4ec2bf00",
+      "bw": "9b00bd0baf8ce0b1"
+    },
+    "files": {
+      "color": {
+        "file": "ending-sounds-circle-the-last-letter.pdf",
+        "bytes": 50535
+      },
+      "bw": {
+        "file": "ending-sounds-circle-the-last-letter-black-and-white.pdf",
+        "bytes": 46488
+      }
+    },
+    "preview": {
+      "file": "ending-sounds-circle-the-last-letter.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 43082
+    }
+  },
+  "LKW-000006": {
+    "recipeHash": "12fb0cd4c19fe899",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "dfef444f6dc8dba2",
+      "bw": "1bea9ed0581da5a9"
+    },
+    "files": {
+      "color": {
+        "file": "ocean-count-and-circle-1-to-10.pdf",
+        "bytes": 37696
+      },
+      "bw": {
+        "file": "ocean-count-and-circle-1-to-10-black-and-white.pdf",
+        "bytes": 34968
+      }
+    },
+    "preview": {
+      "file": "ocean-count-and-circle-1-to-10.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 32152
+    }
+  },
+  "LKW-000007": {
+    "recipeHash": "4701c43a9079431e",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "99acb68bd6e0ed6e",
+      "bw": "4b480399266e584b"
+    },
+    "files": {
+      "color": {
+        "file": "winter-ten-frames-to-20.pdf",
+        "bytes": 43685
+      },
+      "bw": {
+        "file": "winter-ten-frames-to-20-black-and-white.pdf",
+        "bytes": 43454
+      }
+    },
+    "preview": {
+      "file": "winter-ten-frames-to-20.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 40214
+    }
+  },
+  "LKW-000008": {
+    "recipeHash": "70e8f241ba186f08",
+    "renderVersion": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "d367e4ff89a26d33",
+      "bw": "60ab2ce526bf2398"
+    },
+    "files": {
+      "color": {
+        "file": "number-5-practice-page-fall.pdf",
+        "bytes": 27378
+      },
+      "bw": {
+        "file": "number-5-practice-page-fall-black-and-white.pdf",
+        "bytes": 26963
+      }
+    },
+    "preview": {
+      "file": "number-5-practice-page-fall.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 32254
+    }
+  },
+  "LKW-000009": {
+    "recipeHash": "39d87433e68eb24f",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "74f5c8d68cf1acd6",
+      "bw": "6b23260c348d1de5"
+    },
+    "files": {
+      "color": {
+        "file": "halloween-count-and-write-1-to-5.pdf",
+        "bytes": 37217
+      },
+      "bw": {
+        "file": "halloween-count-and-write-1-to-5-black-and-white.pdf",
+        "bytes": 34606
+      }
+    },
+    "preview": {
+      "file": "halloween-count-and-write-1-to-5.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29198
+    }
+  },
+  "LKW-000010": {
+    "recipeHash": "61593b4a5b3143e8",
+    "renderVersion": 1,
+    "pages": 5,
+    "markupHash": {
+      "color": "f6c77c9fd9ea0ccc",
+      "bw": "26b052f141ffc957"
+    },
+    "files": {
+      "color": {
+        "file": "dolch-pre-primer-sight-word-flashcards.pdf",
+        "bytes": 35365
+      },
+      "bw": {
+        "file": "dolch-pre-primer-sight-word-flashcards-black-and-white.pdf",
+        "bytes": 34758
+      }
+    },
+    "preview": {
+      "file": "dolch-pre-primer-sight-word-flashcards.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 37996
+    }
+  },
+  "LKW-000011": {
+    "recipeHash": "6510d3cd9ee96a65",
+    "renderVersion": 1,
+    "pages": 4,
+    "markupHash": {
+      "color": "0afcb0b3c338897b",
+      "bw": "629f954f8e236b9d"
+    },
+    "files": {
+      "color": {
+        "file": "number-flashcards-0-10-with-ten-frames.pdf",
+        "bytes": 35947
+      },
+      "bw": {
+        "file": "number-flashcards-0-10-with-ten-frames-black-and-white.pdf",
+        "bytes": 35447
+      }
+    },
+    "preview": {
+      "file": "number-flashcards-0-10-with-ten-frames.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 28436
+    }
+  }
+}

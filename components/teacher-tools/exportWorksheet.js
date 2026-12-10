@@ -35,8 +35,12 @@ async function loadFonts() {
   return fontData
 }
 
-/** Build a PDF from the rendered page <svg> elements and save it. */
-export async function savePdf(svgs, paper, { fileName, title }) {
+/**
+ * Build a PDF document from rendered page <svg> elements. Shared by the
+ * "Download PDF" button and the Worksheet Library build (scripts/worksheets),
+ * so library PDFs are made by exactly the same code as on the website.
+ */
+export async function buildPdf(svgs, paper, { title }) {
   const [{ jsPDF }, fonts] = await Promise.all([import('jspdf'), loadFonts(), import('svg2pdf.js')])
   const doc = new jsPDF({ unit: 'pt', format: [paper.width, paper.height], orientation: 'portrait', compress: true, putOnlyUsedFonts: true })
   for (const f of fonts) {
@@ -49,6 +53,12 @@ export async function savePdf(svgs, paper, { fileName, title }) {
     if (i > 0) doc.addPage([paper.width, paper.height], 'portrait')
     await doc.svg(svgs[i], { x: 0, y: 0, width: paper.width, height: paper.height })
   }
+  return doc
+}
+
+/** Build a PDF from the rendered page <svg> elements and save it to the device. */
+export async function savePdf(svgs, paper, { fileName, title }) {
+  const doc = await buildPdf(svgs, paper, { title })
   doc.save(fileName)
 }
 

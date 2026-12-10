@@ -1,6 +1,7 @@
 import { publishedGames } from '@/lib/gameCatalog'
 import { site } from '@/lib/site'
 import { liveTools } from '@/lib/teacher-tools/registry'
+import { publishedWorksheets } from '@/lib/worksheets/library'
 
 const routes = [
   { path: '', priority: 1, changeFrequency: 'monthly' },
@@ -35,5 +36,17 @@ export default function sitemap() {
     changeFrequency: 'monthly',
     priority: 0.8,
   }))
-  return [...pages, ...gamePages, ...toolPages]
+  // Published worksheets only, and the library page only once one exists.
+  const worksheetPages = publishedWorksheets.length
+    ? [
+        { url: `${site.domain}/worksheets`, lastModified: publishedWorksheets[0].published, changeFrequency: 'weekly', priority: 0.9 },
+        ...publishedWorksheets.map((w) => ({
+          url: `${site.domain}/worksheets/${w.slug}`,
+          lastModified: w.published,
+          changeFrequency: 'monthly',
+          priority: 0.7,
+        })),
+      ]
+    : []
+  return [...pages, ...gamePages, ...toolPages, ...worksheetPages]
 }

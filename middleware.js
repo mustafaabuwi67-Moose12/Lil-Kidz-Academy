@@ -33,8 +33,9 @@ export function middleware(request) {
 }
 
 export const config = {
-  // Every request except Next.js's own build files and the Teacher Tools
-  // worksheet fonts (static files that can never be game files); the check above
+  // Every request except Next.js's own build files, the Teacher Tools worksheet
+  // fonts and the Worksheet Library's PDFs and previews (static files that can
+  // never be game files); the check above
   // returns early for anything that is not a file inside a game's folder.
-  matcher: '/((?!_next/|teacher-tools/fonts/).*)',
+  matcher: '/((?!_next/|teacher-tools/fonts/|worksheets/files/).*)',
 }
