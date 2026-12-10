@@ -1,0 +1,196 @@
+'use client'
+
+/**
+ * Worksheet options, built from a generator's OPTIONS list. Plain controls
+ * (radio buttons, checkboxes, selects) for keyboard and screen-reader use.
+ * Not a <form>: nothing is ever submitted anywhere.
+ */
+import { useId } from 'react'
+
+function Fieldset({ label, help, children }) {
+  return (
+    <fieldset className="border-t border-slate-100 pt-4 first:border-t-0 first:pt-0">
+      <legend className="mb-2 text-sm font-extrabold text-ink">{label}</legend>
+      {children}
+      {help ? <p className="mt-2 text-xs leading-relaxed text-slate-500">{help}</p> : null}
+    </fieldset>
+  )
+}
+
+function Choice({ option, value, onChange }) {
+  const name = useId()
+  const layout =
+    option.style === 'stack'
+      ? 'flex flex-col gap-2'
+      : option.style === 'chips'
+        ? 'grid grid-cols-2 gap-2'
+        : 'grid auto-cols-fr grid-flow-col gap-1 rounded-2xl bg-slate-100 p-1'
+  return (
+    <div className={layout}>
+      {option.choices.map((c) => {
+        const checked = value === c.value
+        const base =
+          option.style === 'segmented'
+            ? `rounded-xl px-2 py-2 text-center text-[13px] font-bold ${checked ? 'bg-white text-ink shadow-soft ring-1 ring-slate-200' : 'text-slate-600 hover:text-ink'}`
+            : `rounded-xl border-2 px-3 py-2 text-left text-sm ${checked ? 'border-brand-blue bg-sky-50 text-ink' : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'}`
+        return (
+          <label key={c.value} className={`relative cursor-pointer transition-colors focus-within:ring-2 focus-within:ring-brand-blue focus-within:ring-offset-1 ${base}`}>
+            <input type="radio" name={name} value={c.value} checked={checked} onChange={() => onChange(c.value)} className="sr-only" />
+            <span className="block font-bold">{c.label}</span>
+            {c.note && option.style !== 'segmented' ? <span className="mt-0.5 block text-xs font-semibold text-slate-500">{c.note}</span> : null}
+          </label>
+        )
+      })}
+    </div>
+  )
+}
+
+function Letters({ option, value, onChange }) {
+  const all = option.choices
+  const toggle = (l) => {
+    const next = value.includes(l) ? value.filter((x) => x !== l) : [...value, l]
+    if (next.length) onChange(all.filter((x) => next.includes(x)))
+  }
+  return (
+    <div>
+      <div className="grid grid-cols-7 gap-1.5 sm:grid-cols-9 lg:grid-cols-7" role="group" aria-label="Letters to include">
+        {all.map((l) => {
+          const on = value.includes(l)
+          return (
+            <button
+              key={l}
+              type="button"
+              aria-pressed={on}
+              aria-label={`Letter ${l}`}
+              onClick={() => toggle(l)}
+              className={`h-9 rounded-lg font-fredoka text-base font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue ${on ? 'bg-brand-blue text-white' : 'bg-slate-100 text-ink hover:bg-slate-200'}`}
+            >
+              {l}
+            </button>
+          )
+        })}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-2 text-xs font-bold">
+        <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange(all)}>
+          All 26 letters
+        </button>
+        <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange([value[0] || all[0]])}>
+          Just one letter
+        </button>
+      </div>
+      <p className="mt-2 text-xs text-slate-500" aria-live="polite">
+        {value.length === 1 ? '1 letter selected (1 page)' : `${value.length} letters selected (${value.length} pages)`}
+      </p>
+    </div>
+  )
+}
+
+function Toggle({ option, value, onChange }) {
+  return (
+    <label className="flex cursor-pointer items-center justify-between gap-3 rounded-xl py-1 text-sm font-bold text-ink">
+      <span>{option.label}</span>
+      <input type="checkbox" checked={!!value} onChange={(e) => onChange(e.target.checked)} className="peer sr-only" />
+      <span
+        aria-hidden="true"
+        className="relative h-6 w-11 flex-none rounded-full bg-slate-300 transition-colors after:absolute after:left-0.5 after:top-0.5 after:h-5 after:w-5 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:bg-brand-blue peer-checked:after:translate-x-5 peer-focus-visible:ring-2 peer-focus-visible:ring-brand-blue peer-focus-visible:ring-offset-2"
+      />
+    </label>
+  )
+}
+
+function SelectField({ label, value, onChange, children }) {
+  const id = useId()
+  return (
+    <div>
+      <label htmlFor={id} className="sr-only">
+        {label}
+      </label>
+      <select
+        id={id}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="w-full rounded-xl border-2 border-slate-200 bg-white px-3 py-2.5 text-sm font-bold text-ink focus:border-brand-blue focus:outline-none"
+      >
+        {children}
+      </select>
+    </div>
+  )
+}
+
+export default function OptionsPanel({ options, values, onChange, maxRows }) {
+  const toggles = options.filter((o) => o.type === 'toggle')
+  return (
+    <div className="space-y-4">
+      {options.map((option) => {
+        if (option.type === 'toggle') return null
+        if (option.hideIfSingle && option.choices.length < 2) return null
+        const value = values[option.id]
+        const set = (v) => onChange(option.id, v)
+        switch (option.type) {
+          case 'choice':
+            if (option.style === 'select') {
+              return (
+                <Fieldset key={option.id} label={option.label} help={option.help}>
+                  <SelectField label={option.label} value={value} onChange={set}>
+                    {option.choices.map((c) => <option key={c.value} value={c.value}>{c.label}</option>)}
+                  </SelectField>
+                </Fieldset>
+              )
+            }
+            return (
+              <Fieldset key={option.id} label={option.label} help={option.help}>
+                <Choice option={option} value={value} onChange={set} />
+              </Fieldset>
+            )
+          case 'letters':
+            return (
+              <Fieldset key={option.id} label={option.label} help={option.help}>
+                <Letters option={option} value={value} onChange={set} />
+              </Fieldset>
+            )
+          case 'theme': {
+            const groups = [...new Set(option.choices.map((c) => c.group))]
+            return (
+              <Fieldset key={option.id} label={option.label} help="Changes the decorations and, where available, the pictures. The learning stays the same.">
+                <SelectField label={option.label} value={value} onChange={set}>
+                  {groups.map((g) => (
+                    <optgroup key={g} label={g}>
+                      {option.choices.filter((c) => c.group === g).map((c) => <option key={c.value} value={c.value}>{c.label}</option>)}
+                    </optgroup>
+                  ))}
+                </SelectField>
+              </Fieldset>
+            )
+          }
+          case 'rows':
+            return (
+              <Fieldset key={option.id} label={option.label}>
+                <SelectField label={option.label} value={String(value)} onChange={(v) => set(v === 'auto' ? 'auto' : Number(v))}>
+                  <option value="auto">Fill the page{Number.isFinite(maxRows) ? ` (${maxRows} rows)` : ''}</option>
+                  {Array.from({ length: Number.isFinite(maxRows) ? maxRows : 6 }, (_, i) => i + 1).map((n) => (
+                    <option key={n} value={n}>
+                      {n} {n === 1 ? 'row' : 'rows'}
+                    </option>
+                  ))}
+                </SelectField>
+              </Fieldset>
+            )
+          default:
+            return null
+        }
+      })}
+      {toggles.length ? (
+        <fieldset className="border-t border-slate-100 pt-4">
+          <legend className="mb-1 text-sm font-extrabold text-ink">Include</legend>
+          <div className="divide-y divide-slate-100">
+            {toggles.map((option) => (
+              <div key={option.id} className="py-1.5">
+                <Toggle option={option} value={values[option.id]} onChange={(v) => onChange(option.id, v)} />
+              </div>
+            ))}
+          </div>
+        </fieldset>
+      ) : null}
+    </div>
+  )
+}

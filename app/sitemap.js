@@ -1,11 +1,13 @@
 import { publishedGames } from '@/lib/gameCatalog'
 import { site } from '@/lib/site'
+import { liveTools } from '@/lib/teacher-tools/registry'
 
 const routes = [
   { path: '', priority: 1, changeFrequency: 'monthly' },
   { path: '/about', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/learning-resources', priority: 0.9, changeFrequency: 'weekly' },
   { path: '/games', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/teacher-tools', priority: 0.9, changeFrequency: 'weekly' },
   { path: '/parents', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/contact', priority: 0.7, changeFrequency: 'yearly' },
   { path: '/privacy', priority: 0.3, changeFrequency: 'yearly' },
@@ -26,5 +28,12 @@ export default function sitemap() {
     changeFrequency: 'monthly',
     priority: 0.7,
   }))
-  return [...pages, ...gamePages]
+  // Live teacher tools only. Customized worksheets have no addresses and are never listed.
+  const toolPages = liveTools.map((tool) => ({
+    url: `${site.domain}/teacher-tools/${tool.slug}`,
+    lastModified: site.updated,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }))
+  return [...pages, ...gamePages, ...toolPages]
 }

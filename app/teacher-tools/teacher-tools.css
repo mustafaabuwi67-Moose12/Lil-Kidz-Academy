@@ -1,0 +1,56 @@
+/* Teacher Tools: worksheet fonts (self-hosted, SIL Open Font License) and printing. */
+@font-face {
+  font-family: 'Fredoka';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('/teacher-tools/fonts/Fredoka-SemiBold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'LKA Classroom';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('/teacher-tools/fonts/LKAClassroom-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'LKA Classroom';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('/teacher-tools/fonts/LKAClassroom-Bold.woff2') format('woff2');
+}
+
+/* Full-size pages used for PDF and printing, kept off screen. */
+.tt-print-root {
+  position: fixed;
+  left: -12000px;
+  top: 0;
+  width: 900px;
+  pointer-events: none;
+}
+.tt-print-root svg {
+  display: block;
+}
+
+@media print {
+  body.tt-printing > *:not(.tt-print-root) {
+    display: none !important;
+  }
+  body.tt-printing {
+    background: #fff !important;
+  }
+  body.tt-printing .tt-print-root {
+    position: static;
+    left: auto;
+    width: auto;
+  }
+  body.tt-printing .tt-print-page {
+    break-after: page;
+    page-break-after: always;
+  }
+  body.tt-printing .tt-print-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}

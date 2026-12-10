@@ -10,9 +10,11 @@
     "check:game": "node scripts/check-game.mjs"
   },
   "dependencies": {
+    "jspdf": "^3.0.4",
     "next": "^14.2.5",
     "react": "^18",
-    "react-dom": "^18"
+    "react-dom": "^18",
+    "svg2pdf.js": "^2.9.0"
   },
   "devDependencies": {
     "autoprefixer": "^10",

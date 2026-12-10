@@ -128,6 +128,22 @@ const paths = {
       <path d="M12 7.5V12l3 2" />
     </>
   ),
+  download: <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" />,
+  printer: (
+    <>
+      <path d="M7 9V4h10v5" />
+      <rect x="3.5" y="9" width="17" height="8" rx="2" />
+      <path d="M7 14h10v6H7z" />
+    </>
+  ),
+  lock: (
+    <>
+      <rect x="5" y="10.5" width="14" height="10" rx="2" />
+      <path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" />
+    </>
+  ),
+  chevronLeft: <path d="M15 5l-7 7 7 7" />,
+  chevronRight: <path d="M9 5l7 7-7 7" />,
 }
 
 /**

@@ -56,6 +56,27 @@ const gameFileCsp = [
   "frame-ancestors 'self'",
 ].join('; ')
 
+/**
+ * Teacher Tools: the same browser-enforced rule. Worksheets are made in the
+ * browser; these pages may only load files from this website and may only
+ * send requests to it, so nothing a parent or teacher types (for example a
+ * child's name) can be sent to any other service.
+ */
+const teacherToolsCsp = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self' data:",
+  `connect-src 'self'${isDev ? ' ws:' : ''}`,
+  "worker-src 'self' blob:",
+  "frame-src 'none'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'none'",
+  "frame-ancestors 'self'",
+].join('; ')
+
 /** Slugs of published games, read from the catalog (lib/games.js). */
 async function publishedGameSlugs() {
   const source = fs.readFileSync(path.join(__dirname, 'lib', 'games.js'), 'utf8')
@@ -80,6 +101,8 @@ const nextConfig = {
       { source: '/:path*', headers: securityHeaders },
       { source: '/games', headers: [{ key: 'Content-Security-Policy', value: gamePageCsp }] },
       { source: '/games/:slug', headers: [{ key: 'Content-Security-Policy', value: gamePageCsp }] },
+      { source: '/teacher-tools', headers: [{ key: 'Content-Security-Policy', value: teacherToolsCsp }] },
+      { source: '/teacher-tools/:path*', headers: [{ key: 'Content-Security-Policy', value: teacherToolsCsp }] },
       {
         source: '/games/:slug/:file+',
         headers: [
