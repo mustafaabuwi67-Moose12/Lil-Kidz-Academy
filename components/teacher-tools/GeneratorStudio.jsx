@@ -5,10 +5,17 @@
  * Download PDF and Print. Everything happens on this device: settings live in
  * memory only (no URL parameters, no cookies, no storage), and nothing is sent
  * to a server. Generators are loaded on demand from components/teacher-tools/generators.js.
+ *
+ * A published library worksheet links here as #worksheet=LKW-000123 (a public id
+ * in the link fragment, which browsers never send to the server). The maker then
+ * opens with that worksheet's exact settings and pinned picture library, so it
+ * matches the printable; the fragment is removed from the address bar at once.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import Icon from '@/components/Icon'
+import starts from '@/lib/worksheets/starts.generated.json'
+import { ASSET_LIBRARY_VERSION } from '@/lib/learning-assets/illustrations.generated'
 import { generatorLoaders } from './generators'
 import OptionsPanel from './OptionsPanel'
 
@@ -17,10 +24,34 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
   const [failed, setFailed] = useState(false)
   const [options, setOptions] = useState(null)
   const [pageIndex, setPageIndex] = useState(0)
+  const [origin, setOrigin] = useState(null) // the published worksheet this maker was opened from
   const [job, setJob] = useState(null) // { type: 'pdf' | 'print' }
   const [status, setStatus] = useState('')
   const exportRoot = useRef(null)
   const studioRef = useRef(null)
+
+  // Open a published worksheet named in the link (#worksheet=LKW-000123), then clear the fragment.
+  const openFromLink = useCallback(
+    (g) => {
+      const id = (window.location.hash.match(/^#worksheet=(LKW-\d{6})$/) || [])[1]
+      if (!id) return false
+      window.history.replaceState(window.history.state, '', window.location.pathname)
+      const start = starts[id]
+      if (!start || start.tool !== toolId) return false
+      setOptions(g.normalize({ ...g.defaults, ...start.options }))
+      setOrigin({ id, title: start.title, version: start.version })
+      setPageIndex(0)
+      return true
+    },
+    [toolId],
+  )
+
+  useEffect(() => {
+    if (!gen) return undefined
+    const onHash = () => openFromLink(gen)
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [gen, openFromLink])
 
   useEffect(() => {
     let alive = true
@@ -28,13 +59,13 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
       .then((g) => {
         if (!alive) return
         setGen(g)
-        setOptions(g.normalize(g.defaults))
+        if (!openFromLink(g)) setOptions(g.normalize(g.defaults))
       })
       .catch(() => alive && setFailed(true))
     return () => {
       alive = false
     }
-  }, [toolId])
+  }, [toolId, openFromLink])
 
   const result = useMemo(() => (gen && options ? gen.render(options) : null), [gen, options])
   const pageCount = result ? result.pages.length : 0
@@ -49,6 +80,7 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
   )
 
   const applyPreset = (preset) => {
+    setOrigin(null)
     setOptions(gen.normalize({ ...gen.defaults, ...preset.options }))
     setPageIndex(0)
     setStatus(`Loaded: ${preset.title}`)
@@ -119,6 +151,28 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
               </li>
             ))}
           </ul>
+        </div>
+      ) : null}
+
+      {origin ? (
+        <div className="mb-6 rounded-2xl border-2 border-brand-blue/20 bg-sky-50 p-4 text-sm text-slate-700" role="status">
+          <p>
+            <strong className="text-ink">Opened from &ldquo;{origin.title}&rdquo;</strong>
+            {origin.version > 1 ? ` (version ${origin.version})` : ''}. It starts with the same pictures and settings as the printable
+            worksheet. Change anything you like.
+          </p>
+          {options?.assets && options.assets !== ASSET_LIBRARY_VERSION ? (
+            <button
+              type="button"
+              className="text-link mt-2 text-sm"
+              onClick={() => setOptions((o) => {
+                const { assets, ...rest } = o
+                return gen.normalize(rest)
+              })}
+            >
+              Use the newest pictures instead
+            </button>
+          ) : null}
         </div>
       ) : null}
 

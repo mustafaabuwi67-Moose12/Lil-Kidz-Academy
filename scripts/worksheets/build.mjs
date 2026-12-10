@@ -17,7 +17,7 @@ import fs from 'node:fs'
 import http from 'node:http'
 import os from 'node:os'
 import path from 'node:path'
-import { FILES_DIR, fileNames, loadLibrary, OUTPUTS, recipeHash, RENDER_VERSION, root, validate } from './validate.mjs'
+import { FILES_DIR, fileNames, loadLibrary, OUTPUTS, recipeHash, RENDER_VERSION, root, STARTS, startsOf, validate, versionOf } from './validate.mjs'
 
 const args = process.argv.slice(2)
 const FORCE = args.includes('--force')
@@ -32,6 +32,7 @@ if (errors.length) {
   process.exit(1)
 }
 const outputs = fs.existsSync(OUTPUTS) ? JSON.parse(fs.readFileSync(OUTPUTS, 'utf8')) : {}
+fs.writeFileSync(STARTS, startsOf(library))
 const todo = library.worksheets.filter((w) => VERIFY || FORCE || !outputs[w.id] || outputs[w.id].recipeHash !== recipeHash(w) || Object.values(fileNames(w)).filter(Boolean).some((f) => !fs.existsSync(path.join(FILES_DIR, f))))
 if (!todo.length) {
   console.log('Worksheet Library files are up to date.')
@@ -105,7 +106,8 @@ const drift = []
 for (const w of todo) {
   try {
     const names = fileNames(w)
-    const entry = { recipeHash: recipeHash(w), renderVersion: RENDER_VERSION, pages: 0, markupHash: {}, files: {} }
+    const entry = { recipeHash: recipeHash(w), renderVersion: RENDER_VERSION, version: versionOf(w), pages: 0, markupHash: {}, files: {} }
+    const rendered = []
     for (const mode of ['color', 'bw']) {
       if (!names[mode]) continue
       const r = await evaluate(`window.__render(${JSON.stringify(w.tool)}, ${JSON.stringify(w.options)}, ${JSON.stringify(mode)})`)
@@ -114,22 +116,38 @@ for (const w of todo) {
       if (problems.length) throw new Error(`generator warnings: ${problems.join(' ')}`)
       entry.pages = r.pages
       entry.markupHash[mode] = r.markupHash
-      if (VERIFY) continue
-      const pdf = Buffer.from(r.pdf, 'base64')
-      fs.writeFileSync(path.join(FILES_DIR, names[mode]), pdf)
-      entry.files[mode] = { file: names[mode], bytes: pdf.length }
+      const item = { mode, pdf: Buffer.from(r.pdf, 'base64') }
       // Preview: the first page of the color version (or black and white if that is the only one).
-      if (mode === 'color' || !names.color) {
+      if (!VERIFY && (mode === 'color' || !names.color)) {
         const shot = await page('Page.captureScreenshot', { format: 'webp', quality: 80, captureBeyondViewport: true, clip: { ...r.clip, scale: PREVIEW_WIDTH / r.clip.width } })
-        const img = Buffer.from(shot.data, 'base64')
-        fs.writeFileSync(path.join(FILES_DIR, names.preview), img)
-        entry.preview = { file: names.preview, width: PREVIEW_WIDTH, height: Math.round((PREVIEW_WIDTH * r.clip.height) / r.clip.width), bytes: img.length }
+        item.preview = { img: Buffer.from(shot.data, 'base64'), height: Math.round((PREVIEW_WIDTH * r.clip.height) / r.clip.width) }
       }
+      rendered.push(item)
     }
+    const before = outputs[w.id]
+    const changed = before && Object.keys(entry.markupHash).some((m) => before.markupHash?.[m] !== entry.markupHash[m])
     if (VERIFY) {
-      const before = outputs[w.id]?.markupHash || {}
-      if (Object.keys(entry.markupHash).some((m) => before[m] !== entry.markupHash[m])) drift.push(w.id)
+      if (changed) drift.push(w.id)
       continue
+    }
+    // A published worksheet only changes on purpose: as a new version with a dated note.
+    if (changed && entry.version <= (before.version || 1)) {
+      throw new Error(`its pages would change, but it is still version ${entry.version}. Published worksheets are locked: if this correction is intended, raise "version" and add a "changes" note; otherwise pin options.assets to the library version it was made with.`)
+    }
+    // Unchanged pages: keep the published files byte for byte (a PDF embeds its creation time).
+    const haveFiles = before && Object.values(before.files || {}).every((f) => fs.existsSync(path.join(FILES_DIR, f.file))) && before.preview && fs.existsSync(path.join(FILES_DIR, before.preview.file))
+    if (!changed && haveFiles && Object.keys(before.files).length === rendered.length) {
+      outputs[w.id] = { ...entry, files: before.files, preview: before.preview }
+      console.log(`${w.id} ${w.slug}: unchanged (files kept)`)
+      continue
+    }
+    for (const item of rendered) {
+      fs.writeFileSync(path.join(FILES_DIR, names[item.mode]), item.pdf)
+      entry.files[item.mode] = { file: names[item.mode], bytes: item.pdf.length }
+      if (item.preview) {
+        fs.writeFileSync(path.join(FILES_DIR, names.preview), item.preview.img)
+        entry.preview = { file: names.preview, width: PREVIEW_WIDTH, height: item.preview.height, bytes: item.preview.img.length }
+      }
     }
     outputs[w.id] = entry
     console.log(`${w.id} ${w.slug}: ${entry.pages} page${entry.pages === 1 ? '' : 's'}, ${Object.values(entry.files).map((f) => `${Math.round(f.bytes / 1024)} KB`).join(' + ')} PDF, ${Math.round(entry.preview.bytes / 1024)} KB preview`)

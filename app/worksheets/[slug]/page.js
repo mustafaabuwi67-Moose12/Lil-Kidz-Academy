@@ -12,6 +12,8 @@ import {
   formatBytes,
   getWorksheet,
   publishedWorksheets,
+  changeNotes,
+  updatedDate,
   relatedWorksheets,
   themeName,
   typicalAgeRange,
@@ -84,6 +86,8 @@ export default function WorksheetPage({ params }) {
       isAccessibleForFree: w.access === 'free',
       inLanguage: 'en-US',
       datePublished: w.published,
+      dateModified: updatedDate(w),
+      version: String(w.version || 1),
       audience: { '@type': 'EducationalAudience', educationalRole: ['teacher', 'parent'] },
       publisher: { '@type': 'Organization', name: site.name, url: site.domain },
       encoding: downloads.map((d) => ({
@@ -177,6 +181,18 @@ export default function WorksheetPage({ params }) {
                 </div>
               ))}
             </dl>
+            {changeNotes(w).length ? (
+              <div className="mt-4 rounded-2xl border border-slate-100 bg-white p-4 text-sm text-slate-600">
+                <p className="font-bold text-ink">Version {w.version}: updated</p>
+                <ul className="mt-1 space-y-1">
+                  {changeNotes(w).map((c) => (
+                    <li key={c.version}>
+                      <time dateTime={c.date}>{new Date(`${c.date}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>: {c.note}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
           </div>
         </div>
       </section>
@@ -209,11 +225,11 @@ export default function WorksheetPage({ params }) {
             <div className="card">
               <h2 className="heading-3">Make your own version</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Choose {CUSTOMIZE[tool.id] || 'your own settings'}, a theme and a level with the free {tool.shortTitle} maker. It
-                runs in your browser.
+                Open this worksheet in the free {tool.shortTitle} maker. It starts exactly like the printable, then you can choose{' '}
+                {CUSTOMIZE[tool.id] || 'your own settings'}, a theme and a level. It runs in your browser.
               </p>
-              <Link href={`/teacher-tools/${tool.slug}`} className="text-link mt-3 inline-block text-sm">
-                Open the {tool.shortTitle} maker
+              <Link href={`/teacher-tools/${tool.slug}#worksheet=${w.id}`} className="text-link mt-3 inline-block text-sm">
+                Customize this worksheet
               </Link>
             </div>
             <div className="card">

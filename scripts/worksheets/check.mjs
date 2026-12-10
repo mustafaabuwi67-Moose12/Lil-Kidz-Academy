@@ -8,11 +8,12 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { FILES_DIR, fileNames, loadLibrary, OUTPUTS, recipeHash, validate } from './validate.mjs'
+import { FILES_DIR, fileNames, loadLibrary, OUTPUTS, recipeHash, STARTS, startsOf, validate } from './validate.mjs'
 
 const library = loadLibrary()
 const errors = validate(library)
 const outputs = fs.existsSync(OUTPUTS) ? JSON.parse(fs.readFileSync(OUTPUTS, 'utf8')) : {}
+if (!fs.existsSync(STARTS) || fs.readFileSync(STARTS, 'utf8') !== startsOf(library)) errors.push('lib/worksheets/starts.generated.json is out of date (run npm run worksheets:build)')
 const expected = new Set()
 for (const w of library.worksheets) {
   const out = outputs[w.id]

@@ -28,7 +28,7 @@ export function renderCounting(input) {
   const colors = colorsFor(o.mode, theme)
   const layout = pageLayout(paper, { nameLine: o.nameLine })
   const rand = rng(o.seed)
-  const pictures = shuffle(themedPictures('counting', theme.id), rand)
+  const pictures = shuffle(themedPictures('counting', theme.id, 3, o.assets), rand)
   const warnings = []
   const pages = []
 

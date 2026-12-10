@@ -22,7 +22,8 @@
         "showArrows": true,
         "showPicture": true,
         "wordRow": true,
-        "nameLine": true
+        "nameLine": true,
+        "assets": "0.2.0"
       },
       "subject": "alphabet",
       "objectives": [
@@ -108,7 +109,8 @@
         "showArrows": true,
         "showPicture": true,
         "wordRow": false,
-        "nameLine": true
+        "nameLine": true,
+        "assets": "0.3.0"
       },
       "subject": "handwriting",
       "objectives": [
@@ -146,7 +148,15 @@
       "seoDescription": "Free 26-page uppercase alphabet tracing pack for ages 3–4: extra-large dotted capitals with start dots and stroke arrows. Color and black & white.",
       "created": "2026-12-10",
       "published": "2026-12-10",
-      "status": "published"
+      "status": "published",
+      "version": 2,
+      "changes": [
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Letter G page now shows a goat instead of a gift, because children may call a gift a present."
+        }
+      ]
     },
     {
       "id": "LKW-000003",
@@ -172,7 +182,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "phonics",
       "objectives": [
@@ -216,7 +227,7 @@
       "id": "LKW-000004",
       "slug": "short-vowel-cvc-missing-vowel-worksheets",
       "title": "Short Vowel CVC Words: Missing Vowels",
-      "summary": "Two pages of three-letter words with the middle vowel missing. Children say the picture word, hear the short vowel and write a, e, i, o or u. An answer key is included.",
+      "summary": "Two pages of CVC words (consonant, short vowel, consonant: three sounds) with the middle vowel missing. Children say the picture word, hear the short vowel and write a, e, i, o or u. An answer key is included.",
       "access": "free",
       "tool": "phonics",
       "options": {
@@ -229,7 +240,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 962,
+        "assets": "0.4.0"
       },
       "subject": "phonics",
       "objectives": [
@@ -269,7 +281,15 @@
       "seoDescription": "Free short vowel CVC worksheets for kindergarten and 1st grade. Children write the missing vowel in words like cat, bed and pig. Answer key included.",
       "created": "2026-12-10",
       "published": "2026-12-10",
-      "status": "published"
+      "status": "published",
+      "version": 2,
+      "changes": [
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Box and fox were replaced: they have three letters but four sounds (x says /ks/), so they are not CVC words. Every picture is now a true three-sound CVC word."
+        }
+      ]
     },
     {
       "id": "LKW-000005",
@@ -288,7 +308,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "phonics",
       "objectives": [
@@ -345,7 +366,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "counting",
       "objectives": [
@@ -404,7 +426,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "early-math",
       "objectives": [
@@ -464,7 +487,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": false,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "counting",
       "objectives": [
@@ -525,7 +549,8 @@
         "paper": "letter",
         "nameLine": true,
         "answerKey": true,
-        "seed": 1
+        "seed": 1,
+        "assets": "0.2.0"
       },
       "subject": "counting",
       "objectives": [
@@ -582,7 +607,8 @@
         "wordList": "pre-primer",
         "perPage": 8,
         "theme": "classic",
-        "paper": "letter"
+        "paper": "letter",
+        "assets": "0.2.0"
       },
       "subject": "sight-words",
       "objectives": [
@@ -648,7 +674,8 @@
         "perPage": 6,
         "backs": true,
         "theme": "classic",
-        "paper": "letter"
+        "paper": "letter",
+        "assets": "0.2.0"
       },
       "subject": "counting",
       "objectives": [
@@ -711,7 +738,8 @@
         "answerKey": true,
         "nameLine": true,
         "seed": 345,
-        "theme": "christmas"
+        "theme": "christmas",
+        "assets": "0.2.0"
       },
       "subject": "phonics",
       "objectives": [
@@ -757,7 +785,7 @@
       "id": "LKW-000013",
       "slug": "short-vowel-words-hat-pig-mop",
       "title": "Short Vowel Words: Hat, Pig, Mop and More",
-      "summary": "Six big pictures of three-letter words with the vowel left out: hat, pig, bus, mop, box and dog. Children listen for the middle sound and write the missing letter. A gentle first page before longer short-vowel practice.",
+      "summary": "Six big pictures of CVC words with the vowel left out: mop, pig, rug, bag, hat and van. Children listen for the middle sound and write the missing letter. A gentle first page before longer short-vowel practice.",
       "access": "free",
       "tool": "phonics",
       "options": {
@@ -767,8 +795,9 @@
         "pages": 1,
         "answerKey": true,
         "nameLine": true,
-        "seed": 351,
-        "theme": "ocean"
+        "seed": 3626,
+        "theme": "ocean",
+        "assets": "0.4.0"
       },
       "subject": "phonics",
       "objectives": [
@@ -792,7 +821,7 @@
         "bw"
       ],
       "content": {
-        "objective": "Early readers hear the short a, i, o and u sounds in the middle of simple words and spell them, with three short o words (mop, box and dog) for extra practice on that sound.",
+        "objective": "Early readers hear the short a, i, o and u sounds in the middle of simple three-sound words and spell them, with three short a words (bag, hat and van) for extra practice on that sound.",
         "instructions": [
           "Read the vowel strip at the top together: a, e, i, o, u.",
           "Say a picture word and stretch the middle: \"h-aaa-t\".",
@@ -800,15 +829,23 @@
           "Blend the three sounds to read the finished word, then check with the answer key."
         ],
         "tips": [
-          "Short o is the sound you make when the doctor says \"open wide and say ahh\"; mop, box and dog all use it.",
+          "Short o is the sound you make when the doctor says \"open wide and say ahh\"; listen for it in the middle of mop.",
           "Once all six are done, ask your child to change one letter to make a new word, like hat to hot."
         ]
       },
       "seoTitle": "Short Vowel Words Worksheet: Hat, Pig, Mop and More (Free PDF)",
-      "seoDescription": "Free short vowel worksheet with six big CVC pictures: hat, pig, bus, mop, box and dog. Write the missing vowel, then check with the answer key.",
+      "seoDescription": "Free short vowel worksheet with six big CVC pictures: mop, pig, rug, bag, hat and van. Write the missing vowel, then check with the answer key.",
       "created": "2026-12-11",
       "published": "2026-12-10",
-      "status": "published"
+      "status": "published",
+      "version": 2,
+      "changes": [
+        {
+          "version": 2,
+          "date": "2026-12-10",
+          "note": "Box was replaced: it has three letters but four sounds (x says /ks/), so it is not a CVC word. The page now shows mop, pig, rug, bag, hat and van."
+        }
+      ]
     },
     {
       "id": "LKW-000014",
@@ -830,7 +867,8 @@
         "showArrows": true,
         "showPicture": true,
         "nameLine": true,
-        "theme": "farm"
+        "theme": "farm",
+        "assets": "0.2.0"
       },
       "subject": "alphabet",
       "objectives": [
@@ -885,7 +923,8 @@
         "seed": 347,
         "perPage": "fewer",
         "range": "1-10",
-        "theme": "space"
+        "theme": "space",
+        "assets": "0.2.0"
       },
       "subject": "counting",
       "objectives": [
@@ -944,7 +983,8 @@
         ],
         "perPage": 6,
         "backs": true,
-        "theme": "classic"
+        "theme": "classic",
+        "assets": "0.2.0"
       },
       "subject": "alphabet",
       "objectives": [
@@ -981,6 +1021,307 @@
       "seoTitle": "Letter Flashcards K to P with Pictures (Free Printable)",
       "seoDescription": "Free printable letter flashcards for K, L, M, N, O and P with uppercase, lowercase and a picture on the back: key, lion, map, nest, octopus, pencil.",
       "created": "2026-12-11",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000017",
+      "slug": "match-beginning-sounds-b-l-n-s",
+      "title": "Match Beginning Sounds: B, L, N, S",
+      "summary": "Say each picture name (banana, nest, leaf, sun) and draw a line to the letter it starts with. Four pictures, four uppercase letters and an answer key page.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "match-beginning",
+        "letters": [
+          "B",
+          "L",
+          "N",
+          "S"
+        ],
+        "letterCase": "upper",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 346,
+        "theme": "classic",
+        "assets": "0.3.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "classic",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children listen for the first sound in a spoken word and match it to its uppercase letter, linking the sounds /b/, /l/, /n/ and /s/ to B, L, N and S.",
+        "instructions": [
+          "Point to each picture and say its name together, stretching the first sound: b-b-banana.",
+          "Ask which letter makes that sound, then draw a line from the dot by the picture to the dot by the letter.",
+          "Match all four pictures. Each letter is used once.",
+          "Check the lines with the answer key page."
+        ],
+        "tips": [
+          "Before drawing, have your child say only the first sound of each picture name.",
+          "Extend it: find something in the room that starts with each of the four letters."
+        ]
+      },
+      "seoTitle": "Match Beginning Sounds Worksheet: B, L, N, S (Free PDF)",
+      "seoDescription": "Free beginning sounds matching worksheet for pre-K: say banana, nest, leaf and sun, then draw a line to B, L, N or S. Answer key included.",
+      "created": "2026-12-12",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000018",
+      "slug": "ending-sounds-egg-hen-fan-and-more",
+      "title": "Ending Sounds: Egg, Hen, Fan and More",
+      "summary": "Say each picture name and circle the letter it ends with: egg, hen, fan, pumpkin, dog and bat. Six large picture boxes with three lowercase letter choices each, plus an answer key page.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-ending",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 352,
+        "letters": [
+          "D",
+          "G",
+          "N",
+          "P",
+          "T"
+        ],
+        "theme": "dinosaurs",
+        "assets": "0.3.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "ending-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children listen for the last sound in a spoken word and choose the lowercase letter that spells it, practicing the ending sounds /g/, /n/ and /t/.",
+        "instructions": [
+          "Say the picture name slowly, then say it again and hold the last sound: he-nnn.",
+          "Look at the three letters and circle the one that makes the last sound.",
+          "Finish all six boxes.",
+          "Check the answers with the answer key page."
+        ],
+        "tips": [
+          "Three pictures end with n. Ask your child what sound they hear at the end of hen, fan and pumpkin.",
+          "Play it out loud: say a word and have your child clap on the last sound."
+        ]
+      },
+      "seoTitle": "Ending Sounds Worksheet: Egg, Hen, Fan and More (Free PDF)",
+      "seoDescription": "Free ending sounds worksheet for kindergarten: say egg, hen, fan, pumpkin, dog and bat, then circle the last letter. Six pictures, answer key included.",
+      "created": "2026-12-12",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000019",
+      "slug": "letter-h-tracing-hat",
+      "title": "Letter H Tracing: Hat",
+      "summary": "Trace uppercase H and lowercase h with numbered stroke arrows, then write them with fading guides and trace the word hat. One page with an H is for hat picture.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-4-5",
+        "letterCase": "both",
+        "difficulty": "fade",
+        "size": "lg",
+        "wordRow": true,
+        "letters": [
+          "H"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "classic",
+        "assets": "0.3.0"
+      },
+      "subject": "alphabet",
+      "objectives": [
+        "letter-recognition",
+        "letter-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "classic",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children learn the stroke order for uppercase H and lowercase h, moving from tracing to writing on their own, and connect the letter to the word hat.",
+        "instructions": [
+          "Look at the large H and h at the top and follow the numbered arrows with a finger.",
+          "Trace the first letters in each row from the green dot, then keep going as the guides fade.",
+          "Write the last letters in each row on your own.",
+          "Trace the word hat in the bottom row."
+        ],
+        "tips": [
+          "Uppercase H is three straight lines: down, down, then across the middle.",
+          "Lowercase h starts tall: a long line down, then back up partway and over the hump."
+        ]
+      },
+      "seoTitle": "Letter H Tracing Worksheet with a Hat Picture (Free PDF)",
+      "seoDescription": "Free letter H tracing worksheet for pre-K: uppercase and lowercase H with stroke arrows, fading guides and the word hat to trace. Color and black & white.",
+      "created": "2026-12-12",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000020",
+      "slug": "ten-frames-how-many-to-10",
+      "title": "Ten Frames: How Many to 10?",
+      "summary": "Count the dots in four ten frames and write how many, with totals up to 10. One page of large ten frames and writing boxes, plus an answer key page.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "ten-frames",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 348,
+        "perPage": "fewer",
+        "range": "1-10",
+        "theme": "jungle",
+        "assets": "0.3.0"
+      },
+      "subject": "early-math",
+      "objectives": [
+        "ten-frames",
+        "number-recognition"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children learn to read a ten frame by seeing how full it is, recognizing amounts such as a full frame of 10 or 5 and 2 more, and writing the numeral.",
+        "instructions": [
+          "Look at one ten frame. Count the dots, touching each one.",
+          "Write the number in the How many? box.",
+          "Finish all four frames.",
+          "Turn to the key page to see whether each written number matches its frame."
+        ],
+        "tips": [
+          "A full top row is 5. Ask your child to say 5 and count on from there instead of starting at 1.",
+          "Ask how many more dots would fill the frame to make 10."
+        ]
+      },
+      "seoTitle": "Ten Frames Worksheet: How Many to 10? (Free Pre-K PDF)",
+      "seoDescription": "Free ten frames worksheet for pre-K: count the dots in four ten frames and write the number, up to 10. Large frames and an answer key included.",
+      "created": "2026-12-12",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000021",
+      "slug": "winter-count-and-circle-to-20",
+      "title": "Winter Count and Circle to 20",
+      "summary": "Count the mittens, mice, snowmen, stars and the gift in each row, then circle the matching number. Five questions with totals up to 20, plus an answer key page.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-circle",
+        "range": "1-20",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 356,
+        "theme": "christmas",
+        "assets": "0.3.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "christmas",
+      "seasons": [
+        "winter",
+        "christmas"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children count larger groups of up to 20 pictures arranged in rows and match the total to its numeral, choosing between close numbers such as 16, 17 and 19.",
+        "instructions": [
+          "Count the pictures in one row, touching each as you say the number.",
+          "Find the number that matches your count among the three choices and draw a circle around it.",
+          "Finish all five rows, from the biggest groups to the smallest.",
+          "When every row is done, compare your circles with the key at the end."
+        ],
+        "tips": [
+          "For big groups, count the top line first, then keep counting on the bottom line without starting over.",
+          "Cross off each picture lightly with a pencil as it is counted so none are counted twice."
+        ]
+      },
+      "seoTitle": "Winter Counting Worksheet: Count and Circle to 20 (Free PDF)",
+      "seoDescription": "Free winter counting worksheet for kindergarten: count mittens, snowmen, stars and more, then circle the number up to 20. Answer key included.",
+      "created": "2026-12-12",
       "published": "2026-12-10",
       "status": "published"
     }

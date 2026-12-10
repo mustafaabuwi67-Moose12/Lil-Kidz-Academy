@@ -51,6 +51,16 @@ export function loadLibrary() {
   return JSON.parse(fs.readFileSync(LIBRARY, 'utf8'))
 }
 
+const ASSET_VERSIONS = (JSON.parse(fs.readFileSync(path.join(root, 'learning-assets/manifest.json'), 'utf8')).versions || []).map((v) => v.version)
+
+/** What each worksheet maker needs to open a published worksheet exactly as printed (no page text). */
+export const STARTS = path.join(root, 'lib', 'worksheets', 'starts.generated.json')
+export const startsOf = (library) => `${JSON.stringify(Object.fromEntries(library.worksheets.map((w) => [w.id, { tool: w.tool, title: w.title, version: w.version || 1, options: w.options }])), null, 2)}\n`
+
+/** The worksheet's version (1 unless it has been corrected) and the date of its latest change. */
+export const versionOf = (w) => w.version || 1
+export const updatedOf = (w) => (w.changes || []).map((c) => c.date).sort().at(-1) || w.published
+
 export function validate(library) {
   const errors = []
   const list = library.worksheets || []
@@ -87,6 +97,18 @@ export function validate(library) {
     if (w.options?.theme && w.options.theme !== w.theme) err('theme must match options.theme')
     if (!(w.printModes || []).length || w.printModes.some((m) => !TAXONOMY.print[m])) err('printModes must list color and/or bw')
     if (w.options?.mode) err('options.mode is set per file; leave it out')
+    // Published worksheets pin the picture library version they were made with, so new
+    // illustrations never change them (and the maker can reproduce them exactly).
+    if (!ASSET_VERSIONS.includes(w.options?.assets)) err(`options.assets must pin a picture library version (${ASSET_VERSIONS.join(', ')})`)
+    // Intentional corrections are versioned: version 2, 3... each with a dated note.
+    const ver = versionOf(w)
+    if (!Number.isInteger(ver) || ver < 1) err('version must be a whole number (1 for the first edition)')
+    const changes = w.changes || []
+    for (let n = 2; n <= ver; n++) {
+      const c = changes.find((x) => x.version === n)
+      if (!c || !isDate(c.date) || String(c.note || '').length < 20) err(`changes must describe version ${n} (version, date, note of 20+ characters)`)
+    }
+    if (changes.some((c) => c.version > ver)) err('changes lists a version newer than version')
     if (!isDate(w.created) || !isDate(w.published)) err('created and published dates (YYYY-MM-DD) are required')
     // Page content must be real, specific guidance (no thin pages).
     const s = String(w.summary || '')

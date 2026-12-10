@@ -28,7 +28,7 @@ const endLetter = (a) => a.word.slice(-1).toUpperCase()
 /** The pictures this activity may use, given the chosen letters. */
 export function picturePool(o) {
   const act = ACTIVITIES[o.activity]
-  const list = usableFor(act.use)
+  const list = usableFor(act.use, o.assets)
   if (o.activity === 'cvc-vowel') return list.filter((a) => a.spellingPattern === 'cvc' && /^[a-z]{3}$/.test(a.word))
   if (act.use === 'ending-sound') return list.filter((a) => o.letters.includes(endLetter(a)))
   return list.filter((a) => o.letters.includes(a.beginningLetter) && !a.blend)

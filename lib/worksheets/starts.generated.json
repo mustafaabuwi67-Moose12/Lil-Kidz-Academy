@@ -1,0 +1,436 @@
+{
+  "LKW-000001": {
+    "tool": "alphabet-tracing",
+    "title": "Letter B Tracing: Transportation",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "letters": [
+        "B"
+      ],
+      "letterCase": "both",
+      "difficulty": "fade",
+      "size": "lg",
+      "rows": "auto",
+      "theme": "transportation",
+      "paper": "letter",
+      "showArrows": true,
+      "showPicture": true,
+      "wordRow": true,
+      "nameLine": true,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000002": {
+    "tool": "alphabet-tracing",
+    "title": "Uppercase Alphabet Tracing Pack A–Z",
+    "version": 2,
+    "options": {
+      "age": "age-3-4",
+      "letters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "rows": "auto",
+      "theme": "classic",
+      "paper": "letter",
+      "showArrows": true,
+      "showPicture": true,
+      "wordRow": false,
+      "nameLine": true,
+      "assets": "0.3.0"
+    }
+  },
+  "LKW-000003": {
+    "tool": "phonics",
+    "title": "Farm Beginning Sounds: C, D, G, H, P",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "activity": "circle-beginning",
+      "letters": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "P"
+      ],
+      "letterCase": "upper",
+      "perPage": "fewer",
+      "pages": 1,
+      "theme": "farm",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000004": {
+    "tool": "phonics",
+    "title": "Short Vowel CVC Words: Missing Vowels",
+    "version": 2,
+    "options": {
+      "age": "age-6-7",
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 2,
+      "theme": "classic",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 962,
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000005": {
+    "tool": "phonics",
+    "title": "Ending Sounds: Circle the Last Letter",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "activity": "circle-ending",
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "theme": "classic",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000006": {
+    "tool": "counting",
+    "title": "Ocean Count and Circle: 1 to 10",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "activity": "count-circle",
+      "range": "1-10",
+      "perPage": "fewer",
+      "pages": 1,
+      "theme": "ocean",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000007": {
+    "tool": "counting",
+    "title": "Winter Ten Frames: How Many to 20?",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "activity": "ten-frames",
+      "range": "1-20",
+      "perPage": "more",
+      "pages": 1,
+      "theme": "christmas",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000008": {
+    "tool": "counting",
+    "title": "Number 5 Practice Page: Fall",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "activity": "number-practice",
+      "numbers": [
+        "5"
+      ],
+      "theme": "fall",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": false,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000009": {
+    "tool": "counting",
+    "title": "Halloween Count and Write: 1 to 5",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "activity": "count-write",
+      "range": "1-5",
+      "perPage": "fewer",
+      "pages": 1,
+      "theme": "halloween",
+      "paper": "letter",
+      "nameLine": true,
+      "answerKey": true,
+      "seed": 1,
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000010": {
+    "tool": "flashcards",
+    "title": "Dolch Pre-Primer Sight Word Flashcards",
+    "version": 1,
+    "options": {
+      "set": "sight-words",
+      "wordList": "pre-primer",
+      "perPage": 8,
+      "theme": "classic",
+      "paper": "letter",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000011": {
+    "tool": "flashcards",
+    "title": "Number Flashcards 0–10 with Ten Frames",
+    "version": 1,
+    "options": {
+      "set": "numbers",
+      "numbers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "perPage": 6,
+      "backs": true,
+      "theme": "classic",
+      "paper": "letter",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000012": {
+    "tool": "phonics",
+    "title": "Write the First Sound: C, M, R, T",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "C",
+        "M",
+        "R",
+        "T"
+      ],
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 345,
+      "theme": "christmas",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000013": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Hat, Pig, Mop and More",
+    "version": 2,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 3626,
+      "theme": "ocean",
+      "assets": "0.4.0"
+    }
+  },
+  "LKW-000014": {
+    "tool": "alphabet-tracing",
+    "title": "Letter G Tracing: Goat",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "letterCase": "both",
+      "difficulty": "fade",
+      "size": "lg",
+      "wordRow": true,
+      "letters": [
+        "G"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "farm",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000015": {
+    "tool": "counting",
+    "title": "Space Count and Circle: 1 to 10",
+    "version": 1,
+    "options": {
+      "activity": "count-circle",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 347,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "space",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000016": {
+    "tool": "flashcards",
+    "title": "Letter Flashcards K to P with Pictures",
+    "version": 1,
+    "options": {
+      "set": "letters",
+      "letters": [
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P"
+      ],
+      "perPage": 6,
+      "backs": true,
+      "theme": "classic",
+      "assets": "0.2.0"
+    }
+  },
+  "LKW-000017": {
+    "tool": "phonics",
+    "title": "Match Beginning Sounds: B, L, N, S",
+    "version": 1,
+    "options": {
+      "activity": "match-beginning",
+      "letters": [
+        "B",
+        "L",
+        "N",
+        "S"
+      ],
+      "letterCase": "upper",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 346,
+      "theme": "classic",
+      "assets": "0.3.0"
+    }
+  },
+  "LKW-000018": {
+    "tool": "phonics",
+    "title": "Ending Sounds: Egg, Hen, Fan and More",
+    "version": 1,
+    "options": {
+      "activity": "circle-ending",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 352,
+      "letters": [
+        "D",
+        "G",
+        "N",
+        "P",
+        "T"
+      ],
+      "theme": "dinosaurs",
+      "assets": "0.3.0"
+    }
+  },
+  "LKW-000019": {
+    "tool": "alphabet-tracing",
+    "title": "Letter H Tracing: Hat",
+    "version": 1,
+    "options": {
+      "age": "age-4-5",
+      "letterCase": "both",
+      "difficulty": "fade",
+      "size": "lg",
+      "wordRow": true,
+      "letters": [
+        "H"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "classic",
+      "assets": "0.3.0"
+    }
+  },
+  "LKW-000020": {
+    "tool": "counting",
+    "title": "Ten Frames: How Many to 10?",
+    "version": 1,
+    "options": {
+      "activity": "ten-frames",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 348,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "jungle",
+      "assets": "0.3.0"
+    }
+  },
+  "LKW-000021": {
+    "tool": "counting",
+    "title": "Winter Count and Circle to 20",
+    "version": 1,
+    "options": {
+      "activity": "count-circle",
+      "range": "1-20",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 356,
+      "theme": "christmas",
+      "assets": "0.3.0"
+    }
+  }
+}

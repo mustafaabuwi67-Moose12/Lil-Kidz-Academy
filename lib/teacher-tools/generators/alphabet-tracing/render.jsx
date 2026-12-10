@@ -2,7 +2,7 @@
  * Alphabet Tracing: options -> worksheet pages. Pure (no browser APIs), so the
  * same function serves the preview, the PDF, printing and future batch tools.
  */
-import { libraryAssets } from '@/lib/teacher-tools/assets'
+import { assetsAt } from '@/lib/teacher-tools/assets'
 import { getGlyph, layoutWord, SPACE } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
@@ -16,7 +16,8 @@ import { ENDING_SOUND_LETTERS, LETTER_WORDS } from './content'
 const DESCENDERS = new Set(['g', 'j', 'p', 'q', 'y'])
 
 /** The picture for a letter: one made for the theme if the library has it, otherwise a classic one. */
-export function pictureFor(letter, themeId) {
+export function pictureFor(letter, themeId, version) {
+  const libraryAssets = assetsAt(version)
   const candidates = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture') && !a.blend)
   const withBlend = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture'))
   return (
@@ -65,7 +66,7 @@ function letterPage(L, o, { theme, colors, layout, warnings, fit }) {
   const title = `Letter ${forms.join(' ')}`
   const c = layout.content
   const bw = colors.mode === 'bw'
-  const picture = o.showPicture ? pictureFor(L, theme.id) : null
+  const picture = o.showPicture ? pictureFor(L, theme.id, o.assets) : null
   const words = LETTER_WORDS[L]
   const word = picture ? picture.word : words[0]
   const els = []

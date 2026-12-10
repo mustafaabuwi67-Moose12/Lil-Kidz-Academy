@@ -1,7 +1,7 @@
 import { publishedGames } from '@/lib/gameCatalog'
 import { site } from '@/lib/site'
 import { liveTools } from '@/lib/teacher-tools/registry'
-import { publishedWorksheets } from '@/lib/worksheets/library'
+import { publishedWorksheets, updatedDate } from '@/lib/worksheets/library'
 
 const routes = [
   { path: '', priority: 1, changeFrequency: 'monthly' },
@@ -42,7 +42,7 @@ export default function sitemap() {
         { url: `${site.domain}/worksheets`, lastModified: publishedWorksheets[0].published, changeFrequency: 'weekly', priority: 0.9 },
         ...publishedWorksheets.map((w) => ({
           url: `${site.domain}/worksheets/${w.slug}`,
-          lastModified: w.published,
+          lastModified: updatedDate(w),
           changeFrequency: 'monthly',
           priority: 0.7,
         })),
