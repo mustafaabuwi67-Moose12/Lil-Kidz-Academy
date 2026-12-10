@@ -273,5 +273,130 @@
       "height": 932,
       "bytes": 28436
     }
+  },
+  "LKW-000012": {
+    "recipeHash": "7fb7ad686fb616d7",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "0ea365326cd8d148",
+      "bw": "ba442de2fa48d9cc"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-first-sound-c-m-r-t.pdf",
+        "bytes": 46463
+      },
+      "bw": {
+        "file": "write-the-first-sound-c-m-r-t-black-and-white.pdf",
+        "bytes": 43062
+      }
+    },
+    "preview": {
+      "file": "write-the-first-sound-c-m-r-t.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36768
+    }
+  },
+  "LKW-000013": {
+    "recipeHash": "bdb3b6aae2c58659",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "10c63316a5baf05f",
+      "bw": "924f7911117ed713"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-hat-pig-mop.pdf",
+        "bytes": 44024
+      },
+      "bw": {
+        "file": "short-vowel-words-hat-pig-mop-black-and-white.pdf",
+        "bytes": 40806
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-hat-pig-mop.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 30736
+    }
+  },
+  "LKW-000014": {
+    "recipeHash": "e8f7fbfda437a7f6",
+    "renderVersion": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "7f88becbdc9e396e",
+      "bw": "d6ad5f0143eb8b0f"
+    },
+    "files": {
+      "color": {
+        "file": "letter-g-tracing-goat.pdf",
+        "bytes": 28371
+      },
+      "bw": {
+        "file": "letter-g-tracing-goat-black-and-white.pdf",
+        "bytes": 27931
+      }
+    },
+    "preview": {
+      "file": "letter-g-tracing-goat.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 40372
+    }
+  },
+  "LKW-000015": {
+    "recipeHash": "92b6d1ee6c04760f",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "b08fafc8bebb6299",
+      "bw": "2b817bf999aa4598"
+    },
+    "files": {
+      "color": {
+        "file": "space-count-and-circle-1-to-10.pdf",
+        "bytes": 37414
+      },
+      "bw": {
+        "file": "space-count-and-circle-1-to-10-black-and-white.pdf",
+        "bytes": 34488
+      }
+    },
+    "preview": {
+      "file": "space-count-and-circle-1-to-10.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 44056
+    }
+  },
+  "LKW-000016": {
+    "recipeHash": "41a3ed9060cd8702",
+    "renderVersion": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "cba0105c36c8140a",
+      "bw": "5f5869acf6b9f0a9"
+    },
+    "files": {
+      "color": {
+        "file": "letter-flashcards-k-to-p.pdf",
+        "bytes": 27553
+      },
+      "bw": {
+        "file": "letter-flashcards-k-to-p-black-and-white.pdf",
+        "bytes": 25980
+      }
+    },
+    "preview": {
+      "file": "letter-flashcards-k-to-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 32042
+    }
   }
 }
