@@ -103,6 +103,9 @@ const nextConfig = {
       { source: '/games/:slug', headers: [{ key: 'Content-Security-Policy', value: gamePageCsp }] },
       { source: '/teacher-tools', headers: [{ key: 'Content-Security-Policy', value: teacherToolsCsp }] },
       { source: '/teacher-tools/:path*', headers: [{ key: 'Content-Security-Policy', value: teacherToolsCsp }] },
+      // Worksheet fonts rarely change: let browsers and Vercel's CDN keep them for 30 days
+      // (fewer requests and less bandwidth). Rename a font file if it is ever replaced.
+      { source: '/teacher-tools/fonts/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }] },
       {
         source: '/games/:slug/:file+',
         headers: [

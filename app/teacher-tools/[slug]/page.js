@@ -40,8 +40,8 @@ export default function TeacherToolPage({ params }) {
       description: tool.seoDescription,
       url,
       learningResourceType: 'Worksheet',
-      educationalLevel: ['Preschool', 'Pre-kindergarten', 'Kindergarten', 'Grade 1'],
-      teaches: 'Letter formation and handwriting (US ball-and-stick manuscript)',
+      educationalLevel: tool.educationalLevel,
+      teaches: tool.teaches,
       isAccessibleForFree: true,
       inLanguage: 'en-US',
       audience: { '@type': 'EducationalAudience', educationalRole: ['teacher', 'parent'] },
@@ -124,7 +124,7 @@ export default function TeacherToolPage({ params }) {
             {youtube ? (
               <div className="card">
                 <h2 className="heading-3">Sing and learn</h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">Alphabet songs and learning videos on the Little Kidz Academy YouTube channel.</p>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">Songs and learning videos on the Little Kidz Academy YouTube channel.</p>
                 <a href={youtube.url} target="_blank" rel="noopener noreferrer" className="text-link mt-3 inline-flex items-center gap-1 text-sm">
                   Watch on YouTube
                   <Icon name="external" className="h-3.5 w-3.5" />
@@ -134,7 +134,16 @@ export default function TeacherToolPage({ params }) {
             ) : null}
             <div className="card">
               <h2 className="heading-3">More teacher tools</h2>
-              <Link href="/teacher-tools" className="text-link mt-2 inline-block text-sm">All Teacher Tools</Link>
+              <ul className="mt-2 space-y-1.5 text-sm">
+                {liveTools
+                  .filter((t) => t.id !== tool.id)
+                  .map((t) => (
+                    <li key={t.id}>
+                      <Link href={`/teacher-tools/${t.slug}`} className="text-link">{t.title}</Link>
+                    </li>
+                  ))}
+              </ul>
+              <Link href="/teacher-tools" className="mt-3 inline-block text-sm font-bold text-slate-600 hover:text-ink">All Teacher Tools</Link>
             </div>
           </aside>
         </div>
@@ -143,7 +152,7 @@ export default function TeacherToolPage({ params }) {
       {games.length ? (
         <section className="section" aria-labelledby="games-heading">
           <div className="shell">
-            <h2 id="games-heading" className="heading-2">Practice letters with a game</h2>
+            <h2 id="games-heading" className="heading-2">{tool.gamesHeading}</h2>
             <p className="lead mt-2 max-w-2xl">Free learning games from Little Kidz Academy that go with this worksheet. No sign-up and no ads.</p>
             <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {games.map((game) => (

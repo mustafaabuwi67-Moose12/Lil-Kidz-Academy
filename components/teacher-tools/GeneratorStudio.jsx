@@ -43,7 +43,7 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
   const change = useCallback(
     (id, value) => {
       setOptions((o) => gen.onChange(o, id, value))
-      if (id === 'letters') setPageIndex(0)
+      if (id === 'letters' || gen.resetPageOn?.includes(id)) setPageIndex(0)
     },
     [gen],
   )
@@ -173,7 +173,7 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
                     aria-label={p.label}
                     className={`h-8 min-w-[32px] rounded-lg px-2 text-sm font-bold ${i === current ? 'bg-ink text-white' : 'bg-white text-ink ring-1 ring-slate-200 hover:bg-slate-50'}`}
                   >
-                    {p.label.replace(/^Letter /, '')}
+                    {p.short ?? p.label.replace(/^Letter /, '')}
                   </button>
                 ))}
               </div>

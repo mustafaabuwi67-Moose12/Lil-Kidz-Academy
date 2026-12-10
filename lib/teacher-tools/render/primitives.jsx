@@ -32,6 +32,7 @@ export function GuideLines({ x, y, width, cap, colors, descender = false }) {
  *   trace  dotted letter with green start dots
  *   faint  lighter dotted letter with start dots (fading support)
  *   start  only the start dot of the first stroke (write it yourself)
+ *   model-start  solid letter with green start dots
  *   blank  nothing (space to write)
  * (x, y) is the top line, `cap` the top-to-baseline height in points.
  */
@@ -43,11 +44,11 @@ export function Letter({ glyph, x, y, cap, variant = 'trace', colors, weight = 1
   glyph.strokes.forEach((st, i) => {
     if (variant === 'start') return
     if (st.dot) {
-      const fill = variant === 'model' ? colors.ink : variant === 'faint' ? colors.faint : colors.trace
-      parts.push(<circle key={`d${i}`} cx={st.start[0]} cy={st.start[1]} r={variant === 'model' ? 6.5 * weight : 5.5} fill={fill} />)
+      const fill = variant === 'model' || variant === 'model-start' ? colors.ink : variant === 'faint' ? colors.faint : colors.trace
+      parts.push(<circle key={`d${i}`} cx={st.start[0]} cy={st.start[1]} r={variant === 'model' || variant === 'model-start' ? 6.5 * weight : 5.5} fill={fill} />)
       return
     }
-    if (variant === 'model') {
+    if (variant === 'model' || variant === 'model-start') {
       parts.push(<path key={`s${i}`} d={st.d} fill="none" stroke={colors.ink} strokeWidth={8.5 * weight} strokeLinecap="round" strokeLinejoin="round" />)
     } else {
       parts.push(
@@ -64,7 +65,7 @@ export function Letter({ glyph, x, y, cap, variant = 'trace', colors, weight = 1
       )
     }
   })
-  if (variant === 'trace' || variant === 'faint' || variant === 'start') {
+  if (variant === 'trace' || variant === 'faint' || variant === 'start' || variant === 'model-start') {
     const starts = variant === 'start' ? glyph.strokes.slice(0, 1) : glyph.strokes.filter((st) => !st.dot)
     starts.forEach((st, i) => parts.push(<circle key={`p${i}`} cx={st.start[0]} cy={st.start[1]} r={startR} fill={colors.start} />))
   }

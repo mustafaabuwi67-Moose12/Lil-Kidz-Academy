@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<rect class="f" x="96" y="22" width="9" height="114" rx="3" fill="#A86A33" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M104 28L104 22L128 29L104 36Z" fill="#FF5A5F" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M110 42Q148 80 164 122L110 122Z" fill="#F4F7FF" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M114 104L160 104Q162 112 164 118L114 118Z" fill="#DCE3F2"/>
+<path class="f" d="M91 48L91 122L42 122Q60 82 91 48Z" fill="#FFD84D" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M87 104L87 118L50 118Q53 110 56 104Z" fill="#F5B82E"/>
+<path class="f" d="M24 132L176 132L156 166Q153 172 146 172L54 172Q47 172 44 166Z" fill="#FF5A5F" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M38 156L162 156L154 168Q152 169 146 169L54 169Q48 169 46 166Z" fill="#E5414A"/>
+<path class="l" d="M32 144L168 144" fill="none" stroke="#1B2559" stroke-width="3.5"/>
+<path class="h" d="M44 138L88 138" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+<path class="v" d="M18 184Q30 176 42 184Q54 192 66 184Q78 176 90 184Q102 192 114 184Q126 176 138 184Q150 192 162 184Q174 176 186 184" fill="none" stroke="#2B7FE0" stroke-width="5"/>
+</svg>

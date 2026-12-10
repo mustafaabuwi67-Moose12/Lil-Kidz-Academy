@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<path class="l" d="M138 160C164 160 176 140 170 116C166 102 156 98 150 104" fill="none" stroke="#1B2559" stroke-width="16"/>
+<path class="t" d="M138 160C164 160 176 140 170 116C166 102 156 98 150 104" fill="none" stroke="#FFB15C" stroke-width="7"/>
+<ellipse class="f" cx="100" cy="146" rx="44" ry="36" fill="#FFB15C" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M60 152C70 176 130 180 142 154C140 172 122 182 100 182C80 182 64 172 60 152Z" fill="#F0963A"/>
+<ellipse class="p" cx="100" cy="148" rx="20" ry="22" fill="#FFE2BF"/>
+<ellipse class="f" cx="82" cy="178" rx="14" ry="9" fill="#FFB15C" stroke="#1B2559" stroke-width="4"/>
+<ellipse class="f" cx="118" cy="178" rx="14" ry="9" fill="#FFB15C" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M58 74L60 24L98 52Z" fill="#FFB15C" stroke="#1B2559" stroke-width="5"/>
+<path class="f" d="M142 74L140 24L102 52Z" fill="#FFB15C" stroke="#1B2559" stroke-width="5"/>
+<path class="p" d="M66 58L67 36L86 50Z" fill="#FFB3C7"/>
+<path class="p" d="M134 58L133 36L114 50Z" fill="#FFB3C7"/>
+<ellipse class="f" cx="100" cy="86" rx="50" ry="42" fill="#FFB15C" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M54 98C64 124 136 124 146 98C144 116 126 128 100 128C76 128 56 116 54 98Z" fill="#F0963A"/>
+<path class="l" d="M100 46L100 60M86 48L89 60M114 48L111 60" fill="none" stroke="#1B2559" stroke-width="4"/>
+<path class="h" d="M60 74C62 64 68 56 76 52" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+<ellipse class="k" cx="82" cy="84" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="83.7" cy="81.6" r="1.8" fill="#fff"/>
+<ellipse class="k" cx="118" cy="84" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="119.7" cy="81.6" r="1.8" fill="#fff"/>
+<path class="f" d="M93 99L107 99L100 107Z" fill="#FF8FB1" stroke="#1B2559" stroke-width="3"/>
+<path class="l" d="M100 107C100 113 94 115 89 112M100 107C100 113 106 115 111 112" fill="none" stroke="#1B2559" stroke-width="3"/>
+<path class="l" d="M72 100L46 95M72 107L46 110M128 100L154 95M128 107L154 110" fill="none" stroke="#1B2559" stroke-width="2.5"/>
+<ellipse class="c" cx="70" cy="106" rx="6.5" ry="4.2" fill="#FF8FB1" opacity=".7"/>
+<ellipse class="c" cx="130" cy="106" rx="6.5" ry="4.2" fill="#FF8FB1" opacity=".7"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<ellipse class="f" cx="70" cy="100" rx="19" ry="25" fill="#9AD8FF" stroke="#1B2559" stroke-width="5"/>
+<ellipse class="k" cx="64" cy="96" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="77" cy="106" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="74" cy="88" rx="1.8" ry="1.8" fill="#1B2559"/>
+<path class="h" d="M59 94C60 86 64 81 70 79" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/>
+<ellipse class="f" cx="130" cy="100" rx="19" ry="25" fill="#9AD8FF" stroke="#1B2559" stroke-width="5"/>
+<ellipse class="k" cx="124" cy="96" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="137" cy="106" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="134" cy="88" rx="1.8" ry="1.8" fill="#1B2559"/>
+<path class="h" d="M119 94C120 86 124 81 130 79" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/>
+<ellipse class="f" cx="100" cy="92" rx="19" ry="25" fill="#9AD8FF" stroke="#1B2559" stroke-width="5"/>
+<ellipse class="k" cx="94" cy="88" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="107" cy="98" rx="2.2" ry="2.2" fill="#1B2559"/>
+<ellipse class="k" cx="104" cy="80" rx="1.8" ry="1.8" fill="#1B2559"/>
+<path class="h" d="M89 86C90 78 94 73 100 71" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/>
+<path class="f" d="M18 112C22 152 58 180 100 180C142 180 178 152 182 112C150 128 50 128 18 112Z" fill="#B07A45" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M150 130C142 158 122 174 100 176C130 176 168 158 176 124C168 128 160 130 150 130Z" fill="#8A5A32"/>
+<path class="f" d="M14 112Q14 100 30 104Q100 126 170 104Q186 100 186 112Q186 124 170 126Q100 144 30 126Q14 124 14 112Z" fill="#C98A50" stroke="#1B2559" stroke-width="5"/>
+<path class="l" d="M30 112L60 120M74 124L108 128M120 126L156 118M166 112L184 106M22 104L10 96M180 104L192 96" fill="none" stroke="#1B2559" stroke-width="3"/>
+<path class="l" d="M40 148C60 156 80 158 98 156M108 158C128 158 148 152 164 142M48 166C70 174 120 176 150 164" fill="none" stroke="#1B2559" stroke-width="3"/>
+</svg>

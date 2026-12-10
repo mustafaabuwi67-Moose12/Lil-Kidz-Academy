@@ -2,7 +2,7 @@
  * Alphabet Tracing: options -> worksheet pages. Pure (no browser APIs), so the
  * same function serves the preview, the PDF, printing and future batch tools.
  */
-import { assets } from '@/lib/learning-assets/illustrations.generated'
+import { libraryAssets } from '@/lib/teacher-tools/assets'
 import { getGlyph, layoutWord, SPACE } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
@@ -17,8 +17,15 @@ const DESCENDERS = new Set(['g', 'j', 'p', 'q', 'y'])
 
 /** The picture for a letter: one made for the theme if the library has it, otherwise a classic one. */
 export function pictureFor(letter, themeId) {
-  const candidates = assets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture'))
-  return candidates.find((a) => a.themes.includes(themeId)) || candidates.find((a) => a.themes.includes('classic')) || null
+  const candidates = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture') && !a.blend)
+  const withBlend = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture'))
+  return (
+    candidates.find((a) => a.themes.includes(themeId)) ||
+    candidates.find((a) => a.themes.includes('classic')) ||
+    candidates[0] ||
+    withBlend.find((a) => a.themes.includes('classic')) ||
+    null
+  )
 }
 
 function subtitleFor(o, bw) {

@@ -57,6 +57,31 @@ run in Node for batch generation later.
   letters, unknown categories, blends used for single-sound tasks, and any
   external reference, script or `<use>` in the SVG.
 
+## Tools (Stage 2, 2026-12-10)
+
+| Tool | Folder | Notes |
+|---|---|---|
+| Alphabet Tracing | `generators/alphabet-tracing` | Letter pages with stroke order, picture and word row. |
+| Name Tracing | `generators/name-tracing` | Typed names (class lists up to 40) stay in browser memory; never in titles, file names, PDF metadata or the URL. The PDF draws names as letter shapes, not text. |
+| Phonics | `generators/phonics` | Five activities. Pictures chosen by recorded sounds (`usableFor`, `blend`, `endingSound`, `spellingPattern`) with the rules in `phonics/content.js`; answer choices never pair sound-alike letters. |
+| Counting & Numbers | `generators/counting` | Number practice pages 0–20, count and circle, count and write, ten frames. |
+| Flashcards | `generators/flashcards` | Letters, numbers, picture words, Dolch sight words; optional mirrored backs for two-sided printing. |
+
+Shared pieces: `common-options.js` (theme, printing, paper, answer key, "mix it
+up" seed), `random.js` (seeded shuffles, so preview, PDF and print match),
+`assets.js` (picture queries by learning purpose) and `render/activities.jsx`
+(handwritten words, write boxes, choices, ten frames, picture groups, cut lines).
+
+**Picture safety rule.** Pictures that children often call by another name
+(gift/present, web/spider web, net, cup/teacup, zipper, quilt) are kept out of
+tasks where the child must name the picture to find its first sound. Record
+such cases in the asset's `note` and remove `beginning-sound` from `usableFor`.
+
+**Hosting cost notes.** Everything is static (no server functions). Generator
+code and the illustration library load only on tool pages, the PDF engine only
+when a PDF is made, and the worksheet fonts are cached for 30 days and skip
+the draft-game middleware.
+
 ## Planned expansion (not built yet)
 
 - **Premade worksheet library:** a premade worksheet is data: a generator id,

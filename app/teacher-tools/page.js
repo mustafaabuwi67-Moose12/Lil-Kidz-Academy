@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   title: 'Free Teacher Tools & Printable Worksheet Makers',
   path: '/teacher-tools',
   description:
-    'Free printable worksheet makers for preschool, pre-K and kindergarten from Little Kidz Academy: alphabet tracing and more. Made in your browser, no sign-up.',
+    'Free printable worksheet makers for preschool, pre-K and kindergarten from Little Kidz Academy: alphabet and name tracing, phonics, counting and flashcards. Made in your browser, no sign-up.',
 })
 
 const promises = [

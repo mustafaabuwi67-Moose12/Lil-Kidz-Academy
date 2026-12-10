@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<rect class="f" x="62" y="156" width="20" height="30" rx="8" fill="#DCD4C4" stroke="#1B2559" stroke-width="5"/>
+<rect class="f" x="118" y="156" width="20" height="30" rx="8" fill="#DCD4C4" stroke="#1B2559" stroke-width="5"/>
+<rect class="f" x="62" y="176" width="20" height="10" rx="5" fill="#5B6380" stroke="#1B2559" stroke-width="4"/>
+<rect class="f" x="118" y="176" width="20" height="10" rx="5" fill="#5B6380" stroke="#1B2559" stroke-width="4"/>
+<ellipse class="f" cx="100" cy="150" rx="46" ry="32" fill="#EDE8DE" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M56 160C68 178 132 178 144 160C138 174 122 182 100 182C80 182 62 174 56 160Z" fill="#DCD4C4"/>
+<path class="f" d="M84 56C82 36 72 22 58 16C66 28 70 42 70 60Z" fill="#C9B48A" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M116 56C118 36 128 22 142 16C134 28 130 42 130 60Z" fill="#C9B48A" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M74 72C58 64 40 66 32 74C40 82 60 84 76 82Z" fill="#EDE8DE" stroke="#1B2559" stroke-width="5"/>
+<path class="f" d="M126 72C142 64 160 66 168 74C160 82 140 84 124 82Z" fill="#EDE8DE" stroke="#1B2559" stroke-width="5"/>
+<path class="p" d="M70 74C60 70 50 71 44 74C50 78 62 79 70 78Z" fill="#FFB3C7"/>
+<path class="p" d="M130 74C140 70 150 71 156 74C150 78 138 79 130 78Z" fill="#FFB3C7"/>
+<path class="f" d="M72 70C72 48 128 48 128 70L122 112C118 126 82 126 78 112Z" fill="#F6F2EA" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M76 100C86 118 114 118 124 100L122 112C118 124 82 124 78 112Z" fill="#E6DFD0"/>
+<path class="f" d="M90 120L100 150L110 120Z" fill="#DCD4C4" stroke="#1B2559" stroke-width="4"/>
+<ellipse class="f" cx="100" cy="110" rx="17" ry="11" fill="#F8D6D9" stroke="#1B2559" stroke-width="4"/>
+<ellipse class="k" cx="94" cy="109" rx="2.6" ry="3.6" fill="#1B2559"/>
+<ellipse class="k" cx="106" cy="109" rx="2.6" ry="3.6" fill="#1B2559"/>
+<path class="h" d="M78 68C80 60 86 56 92 54" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+<ellipse class="k" cx="87" cy="80" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="88.7" cy="77.6" r="1.8" fill="#fff"/>
+<ellipse class="k" cx="113" cy="80" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="114.7" cy="77.6" r="1.8" fill="#fff"/>
+<ellipse class="c" cx="80" cy="96" rx="5" ry="3.5" fill="#FF8FB1" opacity=".7"/>
+<ellipse class="c" cx="120" cy="96" rx="5" ry="3.5" fill="#FF8FB1" opacity=".7"/>
+</svg>

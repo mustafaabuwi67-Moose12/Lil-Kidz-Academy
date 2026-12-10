@@ -12,13 +12,13 @@ export const USAGE_TERMS = ['Free for home and classroom use.', 'Not for resale 
 const WEBSITE = site.domain.replace(/^https?:\/\//, '')
 
 /** Page regions for a paper size. All values in points. */
-export function pageLayout(paper, { nameLine = true } = {}) {
+export function pageLayout(paper, { nameLine = true, compact = false } = {}) {
   const inset = 22
   const left = 44
   const right = paper.width - 44
   const nameY = nameLine ? 54 : 30
   const bannerY = nameLine ? 66 : 40
-  const bannerH = 60
+  const bannerH = compact ? 42 : 60
   const footerY = paper.height - 48
   return {
     width: paper.width,
@@ -31,11 +31,12 @@ export function pageLayout(paper, { nameLine = true } = {}) {
   }
 }
 
-export function WorksheetPage({ layout, colors, theme, title, subtitle, nameLine = true, children, label }) {
+export function WorksheetPage({ layout, colors, theme, title, subtitle, nameLine = true, children, label, badge }) {
   const { width: W, height: H, inset, banner } = layout
   const bw = colors.mode === 'bw'
+  const compact = banner.height < 50
   const titleMax = banner.width * 0.64 - 18
-  const titleSize = fitSize(title, FONTS.title, titleMax, 27, 16)
+  const titleSize = fitSize(title, FONTS.title, titleMax, compact ? 22 : 27, 14)
   const subSize = fitSize(subtitle || '', FONTS.body, titleMax, 12.5, 9)
   const ink = colors.ink
   const lineW = 0.9
@@ -63,11 +64,18 @@ export function WorksheetPage({ layout, colors, theme, title, subtitle, nameLine
       ) : null}
 
       <rect x={banner.x} y={banner.y} width={banner.width} height={banner.height} rx="14" fill={bw ? '#FFFFFF' : colors.tint} stroke={bw ? '#111111' : 'none'} strokeWidth={bw ? 1 : 0} />
-      <MotifCluster type={theme.motif} x={banner.x + banner.width * 0.66} y={banner.y + 6} width={banner.width * 0.32} height={banner.height - 12} colors={colors} />
-      <Text x={banner.x + 16} y={banner.y + 30} font={FONTS.title} size={titleSize} fill={bw ? ink : colors.accent}>
+      {badge ? (
+        <g>
+          <rect x={banner.x + banner.width - 118} y={banner.y + banner.height / 2 - 13} width={104} height={26} rx={13} fill={bw ? '#FFFFFF' : colors.accent} stroke={bw ? ink : 'none'} strokeWidth={1.2} />
+          <Text x={banner.x + banner.width - 66} y={banner.y + banner.height / 2 + 4.5} font={FONTS.title} size={13} fill={bw ? ink : '#FFFFFF'} anchor="middle">{badge}</Text>
+        </g>
+      ) : (
+        <MotifCluster type={theme.motif} x={banner.x + banner.width * 0.66} y={banner.y + 6} width={banner.width * 0.32} height={banner.height - 12} colors={colors} />
+      )}
+      <Text x={banner.x + 16} y={compact ? banner.y + banner.height / 2 + titleSize * 0.36 : banner.y + 30} font={FONTS.title} size={titleSize} fill={bw ? ink : colors.accent}>
         {title}
       </Text>
-      {subtitle ? (
+      {subtitle && !compact ? (
         <Text x={banner.x + 16} y={banner.y + 49} font={FONTS.body} size={subSize} fill={ink}>
           {subtitle}
         </Text>

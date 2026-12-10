@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<circle class="f" cx="100" cy="102" r="80" fill="#FFFFFF" stroke="#1B2559" stroke-width="5"/>
+<path class="p" d="M74 66Q40.8 85.3 21.7 118.6A80 80 0 0 1 38.7 50.6Q60.4 49.1 74 66Z" fill="#FF5A5F"/>
+<path class="p" d="M74 66Q95.6 49.1 100 22A80 80 0 0 1 163 52.7Q120 69.3 74 66Z" fill="#FFD84D"/>
+<path class="p" d="M74 66Q120.5 103.7 176.9 124.1A80 80 0 0 1 127.4 177.2Q91.7 125.9 74 66Z" fill="#2B7FE0"/>
+<path class="p" d="M74 66Q57.1 117.3 60 171.3A80 80 0 0 1 21.7 118.6Q40.8 85.3 74 66Z" fill="#4CC46A"/>
+<path class="s" d="M173.3 75.3A78 78 0 0 1 49.9 161.8C70 172 160 150 173.3 75.3Z" fill="#1B2559" opacity=".14"/>
+<path class="l" d="M74 66Q40.8 85.3 21.7 118.6M74 66Q60.4 49.1 38.7 50.6M74 66Q95.6 49.1 100 22M74 66Q120 69.3 163 52.7M74 66Q120.5 103.7 176.9 124.1M74 66Q91.7 125.9 127.4 177.2M74 66Q57.1 117.3 60 171.3" fill="none" stroke="#1B2559" stroke-width="3.5"/>
+<circle class="f" cx="100" cy="102" r="80" fill="none" stroke="#1B2559" stroke-width="5"/>
+<ellipse class="f" cx="74" cy="66" rx="11" ry="9" fill="#FFFFFF" stroke="#1B2559" stroke-width="4"/>
+<path class="h" d="M40 96C42 78 50 62 62 52" fill="none" stroke="#fff" stroke-width="7" opacity=".8"/>
+</svg>

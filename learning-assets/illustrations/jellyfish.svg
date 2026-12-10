@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<path class="l" d="M62 112C54 128 70 138 62 154C56 166 64 174 60 184" fill="none" stroke="#1B2559" stroke-width="11"/>
+<path class="t" d="M62 112C54 128 70 138 62 154C56 166 64 174 60 184" fill="none" stroke="#E7D2FF" stroke-width="5"/>
+<path class="l" d="M86 116C80 132 94 142 86 158C80 170 88 176 86 184" fill="none" stroke="#1B2559" stroke-width="11"/>
+<path class="t" d="M86 116C80 132 94 142 86 158C80 170 88 176 86 184" fill="none" stroke="#E7D2FF" stroke-width="5"/>
+<path class="l" d="M114 116C120 132 106 142 114 158C120 170 112 176 114 184" fill="none" stroke="#1B2559" stroke-width="11"/>
+<path class="t" d="M114 116C120 132 106 142 114 158C120 170 112 176 114 184" fill="none" stroke="#E7D2FF" stroke-width="5"/>
+<path class="l" d="M138 112C146 128 130 138 138 154C144 166 136 174 140 184" fill="none" stroke="#1B2559" stroke-width="11"/>
+<path class="t" d="M138 112C146 128 130 138 138 154C144 166 136 174 140 184" fill="none" stroke="#E7D2FF" stroke-width="5"/>
+<path class="l" d="M74 116C72 132 78 142 74 152M126 116C128 132 122 142 126 152" fill="none" stroke="#1B2559" stroke-width="9"/>
+<path class="t" d="M74 116C72 132 78 142 74 152M126 116C128 132 122 142 126 152" fill="none" stroke="#FFB3C7" stroke-width="3.5"/>
+<path class="f" d="M34 112C30 52 72 24 100 24C128 24 170 52 166 112C152 120 142 108 130 116C118 124 110 110 100 116C90 122 82 108 70 116C58 124 48 110 34 112Z" fill="#C59BFF" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M40 104C54 112 66 102 76 108C88 114 96 104 108 110C120 116 134 104 160 106C160 98 156 90 150 84C144 100 60 100 44 86C40 92 40 98 40 104Z" fill="#AE82F0"/>
+<circle class="p" cx="64" cy="58" r="7" fill="#E7D2FF"/>
+<circle class="p" cx="136" cy="60" r="6" fill="#E7D2FF"/>
+<circle class="p" cx="148" cy="82" r="4" fill="#E7D2FF"/>
+<path class="h" d="M54 70C58 54 70 42 84 36" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+<ellipse class="k" cx="82" cy="80" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="83.7" cy="77.6" r="1.8" fill="#fff"/>
+<ellipse class="k" cx="118" cy="80" rx="5" ry="6.5" fill="#1B2559"/>
+<circle class="g" cx="119.7" cy="77.6" r="1.8" fill="#fff"/>
+<path class="l" d="M91 94C95.5 98.95 104.5 98.95 109 94" fill="none" stroke="#1B2559" stroke-width="3"/>
+<ellipse class="c" cx="68" cy="92" rx="6.5" ry="4.2" fill="#FF8FB1" opacity=".7"/>
+<ellipse class="c" cx="132" cy="92" rx="6.5" ry="4.2" fill="#FF8FB1" opacity=".7"/>
+</svg>

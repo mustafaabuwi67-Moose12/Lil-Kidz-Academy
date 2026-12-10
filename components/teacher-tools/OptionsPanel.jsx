@@ -47,13 +47,15 @@ function Choice({ option, value, onChange }) {
 
 function Letters({ option, value, onChange }) {
   const all = option.choices
+  const item = option.itemLabel || 'Letter'
+  const unit = option.unit || 'letter'
   const toggle = (l) => {
     const next = value.includes(l) ? value.filter((x) => x !== l) : [...value, l]
     if (next.length) onChange(all.filter((x) => next.includes(x)))
   }
   return (
     <div>
-      <div className="grid grid-cols-7 gap-1.5 sm:grid-cols-9 lg:grid-cols-7" role="group" aria-label="Letters to include">
+      <div className="grid grid-cols-7 gap-1.5 sm:grid-cols-9 lg:grid-cols-7" role="group" aria-label={`${option.label} to include`}>
         {all.map((l) => {
           const on = value.includes(l)
           return (
@@ -61,7 +63,7 @@ function Letters({ option, value, onChange }) {
               key={l}
               type="button"
               aria-pressed={on}
-              aria-label={`Letter ${l}`}
+              aria-label={`${item} ${l}`}
               onClick={() => toggle(l)}
               className={`h-9 rounded-lg font-fredoka text-base font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue ${on ? 'bg-brand-blue text-white' : 'bg-slate-100 text-ink hover:bg-slate-200'}`}
             >
@@ -72,16 +74,53 @@ function Letters({ option, value, onChange }) {
       </div>
       <div className="mt-2 flex flex-wrap gap-2 text-xs font-bold">
         <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange(all)}>
-          All 26 letters
+          {option.allLabel || `All ${all.length} ${unit}s`}
         </button>
         <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange([value[0] || all[0]])}>
-          Just one letter
+          Just one {unit}
         </button>
       </div>
       <p className="mt-2 text-xs text-slate-500" aria-live="polite">
-        {value.length === 1 ? '1 letter selected (1 page)' : `${value.length} letters selected (${value.length} pages)`}
+        {value.length === 1 ? `1 ${unit} selected` : `${value.length} ${unit}s selected`}
+        {option.onePagePer ? ` (${value.length} ${value.length === 1 ? 'page' : 'pages'})` : ''}
       </p>
     </div>
+  )
+}
+
+function Names({ option, value, onChange }) {
+  const id = useId()
+  return (
+    <div>
+      <label htmlFor={id} className="sr-only">
+        {option.label}
+      </label>
+      {/* Not inside a form, never submitted, and the browser is asked not to remember it. */}
+      <textarea
+        id={id}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        rows={2}
+        maxLength={2000}
+        placeholder={option.placeholder}
+        autoComplete="off"
+        autoCorrect="off"
+        autoCapitalize="words"
+        spellCheck={false}
+        data-1p-ignore=""
+        data-lpignore="true"
+        data-form-type="other"
+        className="block w-full resize-y rounded-xl border-2 border-slate-200 bg-white px-3 py-2.5 font-fredoka text-lg font-semibold text-ink placeholder:font-nunito placeholder:text-base placeholder:font-semibold placeholder:text-slate-400 focus:border-brand-blue focus:outline-none"
+      />
+    </div>
+  )
+}
+
+function Shuffle({ option, value, onChange }) {
+  return (
+    <button type="button" onClick={() => onChange((Number(value) || 1) + 1)} className="btn-secondary !min-h-[40px] w-full !px-3 text-sm">
+      <span aria-hidden="true">🔀</span> {option.button || 'Mix up the pictures'}
+    </button>
   )
 }
 
@@ -118,10 +157,11 @@ function SelectField({ label, value, onChange, children }) {
 }
 
 export default function OptionsPanel({ options, values, onChange, maxRows }) {
-  const toggles = options.filter((o) => o.type === 'toggle')
+  const visible = options.filter((o) => !o.showIf || o.showIf(values))
+  const toggles = visible.filter((o) => o.type === 'toggle')
   return (
     <div className="space-y-4">
-      {options.map((option) => {
+      {visible.map((option) => {
         if (option.type === 'toggle') return null
         if (option.hideIfSingle && option.choices.length < 2) return null
         const value = values[option.id]
@@ -162,6 +202,18 @@ export default function OptionsPanel({ options, values, onChange, maxRows }) {
               </Fieldset>
             )
           }
+          case 'names':
+            return (
+              <Fieldset key={option.id} label={option.label} help={option.help}>
+                <Names option={option} value={value} onChange={set} />
+              </Fieldset>
+            )
+          case 'shuffle':
+            return (
+              <Fieldset key={option.id} label={option.label} help={option.help}>
+                <Shuffle option={option} value={value} onChange={set} />
+              </Fieldset>
+            )
           case 'rows':
             return (
               <Fieldset key={option.id} label={option.label}>
