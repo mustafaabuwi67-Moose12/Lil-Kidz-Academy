@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   title: 'Privacy Policy',
   path: '/privacy',
   description:
-    'How the Little Kidz Academy website handles information, including hosting, email inquiries, our Kids Games, children’s privacy, cookies, analytics and links to Amazon and social media.',
+    'How the Little Kidz Academy website handles information, including hosting, email inquiries, our Kids Games and Teacher Tools, children’s privacy, cookies, analytics and links to Amazon and social media.',
 })
 
 const toc = [
@@ -18,6 +18,7 @@ const toc = [
   { id: 'how-we-use-information', title: 'How we use information' },
   { id: 'how-we-share-information', title: 'How we share information' },
   { id: 'kids-games', title: 'Kids Games' },
+  { id: 'teacher-tools', title: 'Teacher Tools' },
   { id: 'childrens-privacy', title: 'Children’s privacy' },
   { id: 'cookies', title: 'Cookies' },
   { id: 'analytics', title: 'Analytics' },
@@ -30,6 +31,8 @@ const toc = [
   { id: 'contact', title: 'Contact us' },
 ]
 
+const privacyDate = legal.privacyEffectiveDate || legal.effectiveDate
+
 const Email = () => <a href={mailto('Privacy Question')}>{site.email}</a>
 
 export default function PrivacyPage() {
@@ -41,8 +44,8 @@ export default function PrivacyPage() {
           website or contact us, how it is used and the choices you have. We have kept this website
           simple on purpose: no accounts, no forms and no advertising.
         </p>
-        {legal.effectiveDate && (
-          <p className="text-base font-bold text-slate-500">Effective date: {formatLegalDate(legal.effectiveDate)}</p>
+        {privacyDate && (
+          <p className="text-base font-bold text-slate-500">Effective date: {formatLegalDate(privacyDate)}</p>
         )}
       </PageHero>
 
@@ -55,7 +58,7 @@ export default function PrivacyPage() {
             &ldquo;our&rdquo;), a personally owned and operated educational entertainment brand.
             The website provides information about the Little Kidz Academy brand, our books and our
             social media channels, and includes a Kids Games section of original learning games for
-            young children. Most of the website is written for parents, caregivers, educators and
+            young children and a Teacher Tools section of free printable worksheets. Most of the website is written for parents, caregivers, educators and
             business partners. The Kids Games section is designed for young children to play,
             ideally with a grown-up nearby. The website can be visited from anywhere in the world.
           </p>
@@ -69,6 +72,10 @@ export default function PrivacyPage() {
             <li>
               Our Kids Games need no sign-up, ask for no personal information, contain no ads or
               purchases, and send no gameplay information anywhere.
+            </li>
+            <li>
+              Our Teacher Tools create printable worksheets in your browser; anything you type into
+              them stays on your device.
             </li>
             <li>
               Our hosting provider processes limited technical information to deliver the website,
@@ -110,6 +117,10 @@ export default function PrivacyPage() {
             <li>We do not collect payment information. Book purchases take place on Amazon.</li>
             <li>We do not request precise location information.</li>
             <li>We do not ask children to provide any personal information, including in our games.</li>
+            <li>
+              Our Teacher Tools do not ask for or receive names or other details you type into a
+              worksheet; worksheets are made on your device.
+            </li>
           </ul>
         </section>
 
@@ -184,8 +195,57 @@ export default function PrivacyPage() {
           </p>
         </section>
 
+        <section id="teacher-tools">
+          <h2>6. Teacher Tools</h2>
+          <p>
+            Our Teacher Tools let parents, caregivers and teachers make printable worksheets, such
+            as alphabet tracing pages. They are designed for adults to use, and they work without
+            collecting any personal information:
+          </p>
+          <ul>
+            <li>
+              Worksheets are created entirely in your web browser, on your own device. The settings
+              you choose, and anything you type (for example a child&rsquo;s first name on a
+              name-tracing worksheet), are not sent to us, to our hosting provider or to anyone
+              else.
+            </li>
+            <li>
+              We do not put what you type into web addresses, file names or the document details of
+              downloaded PDFs.
+            </li>
+            <li>
+              There are no accounts, registration, log-ins or email sign-ups, and the tools do not
+              use cookies or browser storage such as local storage. Your choices are kept in your
+              browser&rsquo;s memory only while the page is open.
+            </li>
+            <li>
+              When you download or print a worksheet, the file is made on your device and saved or
+              printed by your own browser. We do not receive a copy.
+            </li>
+            <li>
+              Like every page on this website, loading a Teacher Tools page (including the worksheet
+              fonts and pictures, which come from our own website) is handled by our hosting
+              provider as described in section 2. These requests do not include anything you typed
+              into a worksheet.
+            </li>
+            <li>
+              Our browser security settings stop Teacher Tools pages from sending information to
+              other websites.
+            </li>
+          </ul>
+          <p>
+            Worksheets are free for home and classroom use. Please do not sell them or redistribute
+            them commercially.
+          </p>
+          <p>
+            If we add features that would change any of these points, such as saved worksheets or
+            teacher accounts, we will review them for privacy, including children&rsquo;s privacy,
+            and update this policy before they go live.
+          </p>
+        </section>
+
         <section id="childrens-privacy">
-          <h2>6. Children&rsquo;s privacy</h2>
+          <h2>7. Children&rsquo;s privacy</h2>
           <p>
             Little Kidz Academy creates educational entertainment for young children, and our Kids
             Games section is designed for them. We do not intentionally collect personal
@@ -210,12 +270,12 @@ export default function PrivacyPage() {
         </section>
 
         <section id="cookies">
-          <h2>7. Cookies</h2>
+          <h2>8. Cookies</h2>
           <p>
             Cookies are small text files that websites can store in your browser. This website does
             not set cookies for analytics, advertising or tracking. Our fonts and images are served
             from our own website rather than loaded from third-party services in your browser, and
-            our games do not use cookies or browser storage. Our
+            our games and Teacher Tools do not use cookies or browser storage. Our
             hosting provider may use technologies that are strictly necessary to deliver the website
             securely.
           </p>
@@ -231,7 +291,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="analytics">
-          <h2>8. Analytics</h2>
+          <h2>9. Analytics</h2>
           <p>
             We have prepared, but <strong>not activated</strong>, Google Analytics 4 (a web
             analytics service provided by Google) on this website. While it is turned off, the
@@ -248,7 +308,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="third-parties">
-          <h2>9. Amazon and social media</h2>
+          <h2>10. Amazon and social media</h2>
           <p>
             This website links to services that we do not control. When you select one of these
             links, the other website opens in a new browser tab.
@@ -276,7 +336,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="retention">
-          <h2>10. Data retention</h2>
+          <h2>11. Data retention</h2>
           <p>
             We keep inquiry emails and related correspondence for up to 12 months after the inquiry
             has been resolved, and then delete them. We may keep some correspondence longer where it
@@ -291,7 +351,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="international">
-          <h2>11. International visitors</h2>
+          <h2>12. International visitors</h2>
           <p>
             Little Kidz Academy is based in the United States, and this website can be visited from
             other countries. Information you send us and technical information processed by our
@@ -301,7 +361,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="security">
-          <h2>12. Security</h2>
+          <h2>13. Security</h2>
           <p>
             This website is served over a secure HTTPS connection, and we use reasonable measures to
             protect the information we receive. However, no website, email service or method of
@@ -311,7 +371,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="your-choices">
-          <h2>13. Your choices and rights</h2>
+          <h2>14. Your choices and rights</h2>
           <ul>
             <li>You can browse this website without providing any personal information.</li>
             <li>You can choose whether to email us and what to include.</li>
@@ -327,7 +387,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="changes">
-          <h2>14. Changes to this policy</h2>
+          <h2>15. Changes to this policy</h2>
           <p>
             We may update this policy when our website or practices change, for example if we add
             new features or turn on analytics. We will post the updated policy on this page and
@@ -336,7 +396,7 @@ export default function PrivacyPage() {
         </section>
 
         <section id="contact">
-          <h2>15. Contact us</h2>
+          <h2>16. Contact us</h2>
           <p>
             If you have questions about this policy or our privacy practices, or would like to make
             a request, please email <Email />.
