@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<path class="f" d="M26 56L128 56Q140 56 148 66L174 100Q184 104 184 116L184 142Q184 150 176 150L26 150Q18 150 18 142L18 64Q18 56 26 56Z" fill="#FFB443" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M21 128L181 128L181 142Q181 147 176 147L26 147Q21 147 21 142Z" fill="#F08A24"/>
+<rect class="f" x="32" y="68" width="38" height="30" rx="6" fill="#CFE8FF" stroke="#1B2559" stroke-width="4"/>
+<rect class="f" x="80" y="68" width="38" height="30" rx="6" fill="#CFE8FF" stroke="#1B2559" stroke-width="4"/>
+<path class="f" d="M130 68L140 68L162 100L130 100Z" fill="#CFE8FF" stroke="#1B2559" stroke-width="4"/>
+<path class="l" d="M124 64L124 146" fill="none" stroke="#1B2559" stroke-width="3"/>
+<rect class="k" x="108" y="110" width="10" height="4" rx="2" fill="#1B2559"/>
+<circle class="f" cx="176" cy="118" r="6" fill="#FFF27A" stroke="#1B2559" stroke-width="3"/>
+<circle class="f" cx="56" cy="152" r="20" fill="#3A3F55" stroke="#1B2559" stroke-width="5"/>
+<circle class="f" cx="56" cy="152" r="8" fill="#C9D3E0" stroke="#1B2559" stroke-width="3"/>
+<circle class="f" cx="146" cy="152" r="20" fill="#3A3F55" stroke="#1B2559" stroke-width="5"/>
+<circle class="f" cx="146" cy="152" r="8" fill="#C9D3E0" stroke="#1B2559" stroke-width="3"/>
+<path class="h" d="M30 62L60 62" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+</svg>

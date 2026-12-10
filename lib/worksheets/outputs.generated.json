@@ -29,17 +29,17 @@
     "renderVersion": 1,
     "pages": 26,
     "markupHash": {
-      "color": "5b2328b749640547",
-      "bw": "78bbdb1dbc436822"
+      "color": "e5c2f8b761dc6513",
+      "bw": "53589ef20619dafa"
     },
     "files": {
       "color": {
         "file": "uppercase-alphabet-tracing-pack-a-z.pdf",
-        "bytes": 143055
+        "bytes": 143934
       },
       "bw": {
         "file": "uppercase-alphabet-tracing-pack-a-z-black-and-white.pdf",
-        "bytes": 135960
+        "bytes": 136664
       }
     },
     "preview": {

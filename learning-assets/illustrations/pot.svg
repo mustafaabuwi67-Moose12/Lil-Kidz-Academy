@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<path class="v" d="M80 40C72 32 88 24 80 14M100 38C92 30 108 22 100 12M120 40C112 32 128 24 120 14" fill="none" stroke="#9DB0C8" stroke-width="4"/>
+<rect class="f" x="16" y="100" width="32" height="16" rx="8" fill="#3A3F55" stroke="#1B2559" stroke-width="5"/>
+<rect class="f" x="152" y="100" width="32" height="16" rx="8" fill="#3A3F55" stroke="#1B2559" stroke-width="5"/>
+<path class="f" d="M38 86L162 86L156 166C155 176 148 182 138 182L62 182C52 182 45 176 44 166Z" fill="#E63946" stroke="#1B2559" stroke-width="5"/>
+<path class="s" d="M134 92L158 92L153 166C152 174 146 179 138 179L128 179C138 160 140 120 134 92Z" fill="#B82B37"/>
+<path class="f" d="M38 82C40 54 160 54 162 82Z" fill="#FF6B6B" stroke="#1B2559" stroke-width="5"/>
+<rect class="f" x="30" y="78" width="140" height="14" rx="7" fill="#FF6B6B" stroke="#1B2559" stroke-width="5"/>
+<ellipse class="f" cx="100" cy="56" rx="14" ry="8" fill="#3A3F55" stroke="#1B2559" stroke-width="4"/>
+<path class="h" d="M58 104L62 158" fill="none" stroke="#fff" stroke-width="6" opacity=".7"/>
+</svg>
