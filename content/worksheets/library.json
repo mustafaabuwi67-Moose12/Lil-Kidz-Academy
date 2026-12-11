@@ -1617,6 +1617,323 @@
       "created": "2026-12-13",
       "published": "2026-12-10",
       "status": "published"
+    },
+    {
+      "id": "LKW-000027",
+      "slug": "write-the-first-sound-f-l-n-r",
+      "title": "Write the First Sound: F, L, N, R",
+      "summary": "Six picture words are missing their first letter: lion, rainbow, nest, leaf, lemon and fish. Children say each word, listen for the very first sound and write f, l, n or r in the box. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "F",
+          "L",
+          "N",
+          "R"
+        ],
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 348,
+        "theme": "jungle",
+        "assets": "0.5.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children isolate the first sound of a spoken word and write the lowercase letter for it, practicing /f/, /l/, /n/ and /r/, with three words that start with l.",
+        "instructions": [
+          "Point to the first picture and name it together: lion.",
+          "Stretch the start of the word, \"lllion\", and ask which letter makes that sound.",
+          "Write that lowercase letter in the box so the word is complete, then read it from left to right.",
+          "Do the same for rainbow, nest, leaf, lemon and fish, then compare with the key on page 2."
+        ],
+        "tips": [
+          "Lion, leaf and lemon all begin with l. Ask your child to say the three words and notice the tongue touching the top of the mouth.",
+          "If lowercase f is hard to form, draw it in the air first: a curve over the top and down, then a short line across."
+        ]
+      },
+      "seoTitle": "Write the First Sound Worksheet: F, L, N, R (Free PDF)",
+      "seoDescription": "Free kindergarten beginning sounds worksheet: say lion, rainbow, nest, leaf, lemon and fish, then write the missing first letter. Answer key included.",
+      "created": "2026-12-14",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000028",
+      "slug": "ending-sounds-t-g-n-pig-hen-goat",
+      "title": "Ending Sounds T, G, N: Pig, Hen, Goat and More",
+      "summary": "Eight pictures to say and listen to: nest, pig, egg, hen, goat, pumpkin, boat and acorn. Each word ends with t, g or n; children circle the matching letter from three choices. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-ending",
+        "letterCase": "lower",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 454,
+        "letters": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "theme": "farm",
+        "assets": "0.5.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "ending-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "farm",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children listen for the final sound of a spoken word and match it to its letter, comparing words that end in /t/, /g/ and /n/.",
+        "instructions": [
+          "Name the nest picture, then say it again and stop on the final sound: nes-t.",
+          "Read the three letters next to it and circle the one you hear at the end.",
+          "Work through the other seven pictures the same way, from pig to acorn.",
+          "Hold the page next to the answer key and fix any circles together."
+        ],
+        "tips": [
+          "Sort the words into three piles out loud: t (nest, goat, boat), g (pig, egg) and n (hen, pumpkin, acorn).",
+          "A long word like pumpkin can hide its ending; clap it into parts, pump-kin, and listen to the last part only."
+        ]
+      },
+      "seoTitle": "Ending Sounds Worksheet: T, G, N (Free Kindergarten PDF)",
+      "seoDescription": "Free ending sounds worksheet for kindergarten: say nest, pig, egg, hen, goat, pumpkin, boat and acorn, then circle the last letter. Answer key included.",
+      "created": "2026-12-14",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000029",
+      "slug": "letter-j-handwriting-practice-jellyfish",
+      "title": "Letter J Handwriting Practice: Jellyfish",
+      "summary": "A letter J and j handwriting page for kindergarten: numbered stroke models at the top, then rows that each begin with one model letter and leave the rest of the line for children to write on their own. Jellyfish is the picture word.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-5-6",
+        "letterCase": "both",
+        "difficulty": "write",
+        "size": "md",
+        "wordRow": true,
+        "letters": [
+          "J"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "christmas",
+        "assets": "0.5.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "confident",
+      "theme": "christmas",
+      "seasons": [
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children write uppercase J and lowercase j on their own after studying a model, keeping the hook of J on the line and the tail of j below it.",
+        "instructions": [
+          "Study the large J and j at the top and count the strokes: one for J, two for j.",
+          "Look at the model letter at the start of each row, then write J or j across the rest of the row without guides.",
+          "Read the word jellyfish at the bottom and point to the j that starts it; for extra practice, copy the word on the back of the page."
+        ],
+        "tips": [
+          "Uppercase J drops straight down and hooks to the left at the bottom, like a fishing hook.",
+          "Lowercase j dips below the writing line before it hooks; add the dot only after the hook is finished."
+        ]
+      },
+      "seoTitle": "Letter J Handwriting Practice Worksheet (Free Kindergarten PDF)",
+      "seoDescription": "Free letter J handwriting worksheet for kindergarten: study a model, then write uppercase J and lowercase j on your own. Picture word: jellyfish.",
+      "created": "2026-12-14",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000030",
+      "slug": "winter-count-and-circle-to-5",
+      "title": "Winter Count and Circle to 5",
+      "summary": "Four boxes of winter pictures to count: five stars, two mittens, three mice and one penguin. Little ones count each group to five and circle the right number from three choices. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-circle",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 350,
+        "perPage": "fewer",
+        "range": "1-5",
+        "theme": "christmas",
+        "assets": "0.5.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "christmas",
+      "seasons": [
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Preschool children count small groups of one to five objects one by one and match the total to its numeral.",
+        "instructions": [
+          "Start with the stars: point to each one and count slowly to five.",
+          "Say the total again, then circle 5 among the three numbers.",
+          "Count the mittens, the mice and the penguin the same way and circle each total.",
+          "Look at the answer key together and recount any box that does not match."
+        ],
+        "tips": [
+          "The single penguin is a good moment to show that one picture is still a count of 1.",
+          "Hold up the same number of fingers as each answer to connect the picture, the numeral and the amount."
+        ]
+      },
+      "seoTitle": "Winter Count and Circle to 5 Worksheet for Preschool (Free PDF)",
+      "seoDescription": "Free winter counting worksheet for preschool: count stars, mittens, mice and a penguin up to 5 and circle the number. Answer key included.",
+      "created": "2026-12-14",
+      "published": "2026-12-10",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000031",
+      "slug": "transportation-picture-word-flashcards",
+      "title": "Transportation Picture Word Flashcards",
+      "summary": "Six transportation picture cards with the word on the back: bus, rocket, boat, car, jet and van. Print them two-sided, cut them apart and use them to name vehicles, read the words and listen for first sounds.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "pictures",
+        "perPage": 6,
+        "backs": true,
+        "theme": "transportation",
+        "assets": "0.5.0"
+      },
+      "subject": "reading",
+      "objectives": [
+        "beginning-sounds"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children connect a picture with its printed word and listen for the first sound of each vehicle name, such as /b/ in bus and /v/ in van.",
+        "instructions": [
+          "Print both pages back to back so each picture lines up with its word, flipping on the long edge.",
+          "Cut out the six cards along the dashed lines.",
+          "Hold up a card, say the vehicle name together and turn it over to read the word.",
+          "Mix the cards and ask your child to find the card you name, picture side or word side up."
+        ],
+        "tips": [
+          "Bus and boat both start with b. Put them side by side and say the two words with a big /b/ at the start.",
+          "Play a sorting game: vehicles that go on the road (bus, car, van), on water (boat) and in the sky (rocket, jet)."
+        ]
+      },
+      "seoTitle": "Transportation Picture Word Flashcards (Free Printable PDF)",
+      "seoDescription": "Free transportation flashcards for pre-K: bus, rocket, boat, car, jet and van with the word on the back. Print two-sided and cut out six cards.",
+      "created": "2026-12-14",
+      "published": "2026-12-10",
+      "status": "published"
     }
   ]
 }

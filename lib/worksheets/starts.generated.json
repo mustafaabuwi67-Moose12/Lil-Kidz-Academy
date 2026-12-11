@@ -519,5 +519,120 @@
       "theme": "christmas",
       "assets": "0.4.0"
     }
+  },
+  "LKW-000027": {
+    "tool": "phonics",
+    "title": "Write the First Sound: F, L, N, R",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "F",
+        "L",
+        "N",
+        "R"
+      ],
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 348,
+      "theme": "jungle",
+      "assets": "0.5.0"
+    }
+  },
+  "LKW-000028": {
+    "tool": "phonics",
+    "title": "Ending Sounds T, G, N: Pig, Hen, Goat and More",
+    "version": 1,
+    "options": {
+      "activity": "circle-ending",
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 454,
+      "letters": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "theme": "farm",
+      "assets": "0.5.0"
+    }
+  },
+  "LKW-000029": {
+    "tool": "alphabet-tracing",
+    "title": "Letter J Handwriting Practice: Jellyfish",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "letterCase": "both",
+      "difficulty": "write",
+      "size": "md",
+      "wordRow": true,
+      "letters": [
+        "J"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "christmas",
+      "assets": "0.5.0"
+    }
+  },
+  "LKW-000030": {
+    "tool": "counting",
+    "title": "Winter Count and Circle to 5",
+    "version": 1,
+    "options": {
+      "activity": "count-circle",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 350,
+      "perPage": "fewer",
+      "range": "1-5",
+      "theme": "christmas",
+      "assets": "0.5.0"
+    }
+  },
+  "LKW-000031": {
+    "tool": "flashcards",
+    "title": "Transportation Picture Word Flashcards",
+    "version": 1,
+    "options": {
+      "set": "pictures",
+      "perPage": 6,
+      "backs": true,
+      "theme": "transportation",
+      "assets": "0.5.0"
+    }
   }
 }

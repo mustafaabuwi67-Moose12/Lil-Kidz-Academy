@@ -674,5 +674,135 @@
       "height": 932,
       "bytes": 37112
     }
+  },
+  "LKW-000027": {
+    "recipeHash": "0164d2726b054867",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "a3e76e7447521dbb",
+      "bw": "236e768eb863aa52"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-first-sound-f-l-n-r.pdf",
+        "bytes": 42958
+      },
+      "bw": {
+        "file": "write-the-first-sound-f-l-n-r-black-and-white.pdf",
+        "bytes": 40370
+      }
+    },
+    "preview": {
+      "file": "write-the-first-sound-f-l-n-r.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36560
+    }
+  },
+  "LKW-000028": {
+    "recipeHash": "f5f5f522c6af02ff",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "f63525a916e01ec8",
+      "bw": "af0f402feb215001"
+    },
+    "files": {
+      "color": {
+        "file": "ending-sounds-t-g-n-pig-hen-goat.pdf",
+        "bytes": 48523
+      },
+      "bw": {
+        "file": "ending-sounds-t-g-n-pig-hen-goat-black-and-white.pdf",
+        "bytes": 44773
+      }
+    },
+    "preview": {
+      "file": "ending-sounds-t-g-n-pig-hen-goat.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 42590
+    }
+  },
+  "LKW-000029": {
+    "recipeHash": "84e61831711dbf2f",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "e47919bb92064511",
+      "bw": "1a952c5ad819ecb6"
+    },
+    "files": {
+      "color": {
+        "file": "letter-j-handwriting-practice-jellyfish.pdf",
+        "bytes": 26188
+      },
+      "bw": {
+        "file": "letter-j-handwriting-practice-jellyfish-black-and-white.pdf",
+        "bytes": 26066
+      }
+    },
+    "preview": {
+      "file": "letter-j-handwriting-practice-jellyfish.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 26650
+    }
+  },
+  "LKW-000030": {
+    "recipeHash": "ffb0383aa2b5673d",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "30832d7a3755bf37",
+      "bw": "42880d5c0811d2b2"
+    },
+    "files": {
+      "color": {
+        "file": "winter-count-and-circle-to-5.pdf",
+        "bytes": 34595
+      },
+      "bw": {
+        "file": "winter-count-and-circle-to-5-black-and-white.pdf",
+        "bytes": 32848
+      }
+    },
+    "preview": {
+      "file": "winter-count-and-circle-to-5.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 28780
+    }
+  },
+  "LKW-000031": {
+    "recipeHash": "6f0c27200468d36a",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "8c718773c6ac08c6",
+      "bw": "e5513067d6ce1e60"
+    },
+    "files": {
+      "color": {
+        "file": "transportation-picture-word-flashcards.pdf",
+        "bytes": 26262
+      },
+      "bw": {
+        "file": "transportation-picture-word-flashcards-black-and-white.pdf",
+        "bytes": 25073
+      }
+    },
+    "preview": {
+      "file": "transportation-picture-word-flashcards.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 39902
+    }
   }
 }
