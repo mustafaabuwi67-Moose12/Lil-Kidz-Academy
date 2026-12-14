@@ -634,5 +634,96 @@
       "theme": "transportation",
       "assets": "0.5.0"
     }
+  },
+  "LKW-000032": {
+    "tool": "phonics",
+    "title": "Beginning Sounds F, J, K, W: Circle the Letter",
+    "version": 1,
+    "options": {
+      "activity": "circle-beginning",
+      "letters": [
+        "F",
+        "J",
+        "K",
+        "W"
+      ],
+      "letterCase": "upper",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 349,
+      "theme": "jungle",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000033": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Pen, Rat, Bat and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 355,
+      "theme": "space",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000034": {
+    "tool": "alphabet-tracing",
+    "title": "Letter L Handwriting Practice: Lion",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "letterCase": "both",
+      "difficulty": "write",
+      "size": "md",
+      "wordRow": true,
+      "letters": [
+        "L"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "christmas",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000035": {
+    "tool": "counting",
+    "title": "Christmas Count and Write to 10",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 351,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "christmas",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000036": {
+    "tool": "counting",
+    "title": "Ocean Count and Write: 11 to 20",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 359,
+      "perPage": "fewer",
+      "range": "11-20",
+      "theme": "ocean",
+      "assets": "0.6.0"
+    }
   }
 }

@@ -804,5 +804,135 @@
       "height": 932,
       "bytes": 39902
     }
+  },
+  "LKW-000032": {
+    "recipeHash": "5066dc93632c00ea",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "8938a96b456fac09",
+      "bw": "d98bd8353d2b77d4"
+    },
+    "files": {
+      "color": {
+        "file": "beginning-sounds-f-j-k-w-circle-the-letter.pdf",
+        "bytes": 45708
+      },
+      "bw": {
+        "file": "beginning-sounds-f-j-k-w-circle-the-letter-black-and-white.pdf",
+        "bytes": 42970
+      }
+    },
+    "preview": {
+      "file": "beginning-sounds-f-j-k-w-circle-the-letter.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 42982
+    }
+  },
+  "LKW-000033": {
+    "recipeHash": "ca3368d622b621b5",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "73abb2c6cb190f7a",
+      "bw": "588f30ff95402022"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-pen-rat-bat-and-more.pdf",
+        "bytes": 42225
+      },
+      "bw": {
+        "file": "short-vowel-words-pen-rat-bat-and-more-black-and-white.pdf",
+        "bytes": 40052
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-pen-rat-bat-and-more.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 28802
+    }
+  },
+  "LKW-000034": {
+    "recipeHash": "94af869f64bfd2fc",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "c3f3d8d5b9d10b62",
+      "bw": "81a123181c689cf8"
+    },
+    "files": {
+      "color": {
+        "file": "letter-l-handwriting-practice-lion.pdf",
+        "bytes": 25255
+      },
+      "bw": {
+        "file": "letter-l-handwriting-practice-lion-black-and-white.pdf",
+        "bytes": 24984
+      }
+    },
+    "preview": {
+      "file": "letter-l-handwriting-practice-lion.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 23400
+    }
+  },
+  "LKW-000035": {
+    "recipeHash": "c7e6bfb19d0fb0c6",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "5e2019d26e0b3b5c",
+      "bw": "0ce5ba0d4fff2332"
+    },
+    "files": {
+      "color": {
+        "file": "christmas-count-and-write-to-10.pdf",
+        "bytes": 35440
+      },
+      "bw": {
+        "file": "christmas-count-and-write-to-10-black-and-white.pdf",
+        "bytes": 33358
+      }
+    },
+    "preview": {
+      "file": "christmas-count-and-write-to-10.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 33426
+    }
+  },
+  "LKW-000036": {
+    "recipeHash": "8dae12614add21df",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "9aec54b5c40ae92a",
+      "bw": "47474e429295c7ce"
+    },
+    "files": {
+      "color": {
+        "file": "ocean-count-and-write-11-to-20.pdf",
+        "bytes": 47584
+      },
+      "bw": {
+        "file": "ocean-count-and-write-11-to-20-black-and-white.pdf",
+        "bytes": 43721
+      }
+    },
+    "preview": {
+      "file": "ocean-count-and-write-11-to-20.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 51278
+    }
   }
 }

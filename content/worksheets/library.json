@@ -1934,6 +1934,302 @@
       "created": "2026-12-14",
       "published": "2026-12-10",
       "status": "published"
+    },
+    {
+      "id": "LKW-000032",
+      "slug": "beginning-sounds-f-j-k-w-circle-the-letter",
+      "title": "Beginning Sounds F, J, K, W: Circle the Letter",
+      "summary": "Eight pictures to name: kangaroo, worm, fan, jellyfish, fox, fish, watermelon and fig. Pre-K children listen for the first sound of each word and circle F, J, K or W from three capital letters. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-beginning",
+        "letters": [
+          "F",
+          "J",
+          "K",
+          "W"
+        ],
+        "letterCase": "upper",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 349,
+        "theme": "jungle",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children hear the first sound of a spoken word and match it to its capital letter, practicing /f/, /j/, /k/ and /w/.",
+        "instructions": [
+          "Start with the kangaroo: say the word, then say only its first sound, /k/.",
+          "Find the capital letter for that sound among the three beside the picture and circle it.",
+          "Go on with the worm, fan, jellyfish, fox, fish, watermelon and fig, saying each name out loud before circling.",
+          "Lay the answer key on page 2 beside the page and talk about any letter that differs."
+        ],
+        "tips": [
+          "Four pictures start with F: fan, fox, fish and fig. Hold a hand in front of your mouth to feel the puff of air on /f/.",
+          "The fruit in box 8 is a fig. Say its name if it is new to your child, because another fruit name would not match any of the letters."
+        ]
+      },
+      "seoTitle": "Beginning Sounds Worksheet: F, J, K, W (Free Pre-K PDF)",
+      "seoDescription": "Free pre-K beginning sounds worksheet: name the kangaroo, worm, fan, jellyfish, fox, fish, watermelon and fig, then circle the first letter.",
+      "created": "2026-12-15",
+      "published": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000033",
+      "slug": "short-vowel-words-pen-rat-bat-and-more",
+      "title": "Short Vowel Words: Pen, Rat, Bat and More",
+      "summary": "Six picture words with the vowel missing: jet, sun, mop, pen, rat and bat. First graders say each word, listen for the middle sound and write a, e, o or u in the box, using the vowel strip at the top. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 355,
+        "theme": "space",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders isolate the short vowel in the middle of a three-sound word and write it, comparing short a in rat and bat with short e in jet and pen.",
+        "instructions": [
+          "Name the six pictures first; the first one is a jet and the animal in box 5 is a rat.",
+          "For each word, say it in three slow parts, like /p/ /e/ /n/, and listen to the part in the middle.",
+          "Write the vowel for that middle part in the empty box, then read the whole word with the box filled in.",
+          "Turn to page 2 and compare each vowel your child wrote with the one in the answer key."
+        ],
+        "tips": [
+          "Rat and bat rhyme and share short a. After writing them, swap the first letter together to make more words, such as sat and pat.",
+          "Jet and pen both use short e. If your child writes i, say /e/ and /i/ side by side and notice that the mouth opens wider for /e/."
+        ]
+      },
+      "seoTitle": "Missing Short Vowel Worksheet: Jet, Sun, Pen (Free Grade 1 PDF)",
+      "seoDescription": "Free first grade short vowel worksheet: say jet, sun, mop, pen, rat and bat, then write the missing a, e, o or u in each word. Answer key included.",
+      "created": "2026-12-15",
+      "published": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000034",
+      "slug": "letter-l-handwriting-practice-lion",
+      "title": "Letter L Handwriting Practice: Lion",
+      "summary": "A letter L and l handwriting page for kindergarten: a numbered model of each letter, three rows that start with one capital L, three rows that start with one lowercase l, and the word lion on the last line. Children write the rest of each row on their own. Picture word: lion.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-5-6",
+        "letterCase": "both",
+        "difficulty": "write",
+        "size": "md",
+        "wordRow": true,
+        "letters": [
+          "L"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "christmas",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "confident",
+      "theme": "christmas",
+      "seasons": [
+        "christmas",
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children write capital L and lowercase l on their own from a model, keeping each stroke straight and touching the top and bottom lines.",
+        "instructions": [
+          "Look at the model L and l at the top: each one is made in a single stroke that starts at the number 1 and follows the arrow down.",
+          "In the first three rows, copy capital L across the line: pull straight down from the top line, then slide right along the bottom line without lifting the pencil.",
+          "In the next three rows, write lowercase l as one tall line from the top line to the bottom line.",
+          "Read the word lion on the last line, point to the l at the start, and copy the whole word in the empty space after it."
+        ],
+        "tips": [
+          "Capital L and lowercase l are both tall letters: check that each one reaches the top line and sits on the bottom line.",
+          "Keep the foot of capital L shorter than its tall line, and leave a finger space before the next L so the letters do not bump."
+        ]
+      },
+      "seoTitle": "Letter L Writing Practice for Kindergarten: Lion (Free PDF)",
+      "seoDescription": "Free letter L handwriting page for kindergarten: study the one-stroke models, then write capital L and lowercase l on your own. Picture word: lion.",
+      "created": "2026-12-15",
+      "published": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000035",
+      "slug": "christmas-count-and-write-to-10",
+      "title": "Christmas Count and Write to 10",
+      "summary": "Four winter boxes to count: nine mittens, one snowman, two gifts and four stars. Pre-K children count each group and write the number in the How many? box. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 351,
+        "perPage": "fewer",
+        "range": "1-10",
+        "theme": "christmas",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "christmas",
+      "seasons": [
+        "winter"
+      ],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children count groups of one to ten objects, touching each one once, and write the numeral for each total.",
+        "instructions": [
+          "Begin with the mittens, set out in three rows of three: touch each mitten as you count to nine.",
+          "Write 9 in the How many? box, keeping the round part of the 9 above the dashed middle line.",
+          "Count the snowman, the two gifts and the four stars the same way and write each number.",
+          "Check the four boxes against page 2 and count again any group that does not match."
+        ],
+        "tips": [
+          "The mittens sit in three rows of three, so after counting you can show that 3, 3 and 3 make 9.",
+          "Before counting the stars, ask your child to guess how many at a glance; four set out in a square is easy to see, then count to check."
+        ]
+      },
+      "seoTitle": "Christmas Count and Write to 10 Worksheet for Pre-K (Free PDF)",
+      "seoDescription": "Free Christmas counting worksheet for pre-K: count mittens, a snowman, gifts and stars, then write how many in each box. Answer key included.",
+      "created": "2026-12-15",
+      "published": "2026-12-13",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000036",
+      "slug": "ocean-count-and-write-11-to-20",
+      "title": "Ocean Count and Write: 11 to 20",
+      "summary": "Four ocean boxes with teen amounts to count: nineteen turtles, eighteen penguins, eleven seals and thirteen boats. Kindergarten children count each group row by row and write the two-digit number in the box. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 359,
+        "perPage": "fewer",
+        "range": "11-20",
+        "theme": "ocean",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "ocean",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children count groups of 11 to 19 objects without losing their place and write each teen number with the 1 first.",
+        "instructions": [
+          "Count the turtles one row at a time, carrying on from the last number instead of starting again at each new row.",
+          "Write the total in the How many? box: a 1 for the ten, then the digit for the extra ones.",
+          "Count and write the penguins, the seals and the boats the same way.",
+          "Compare with the key on page 2 and recount any box that does not match, marking each picture as it is counted."
+        ],
+        "tips": [
+          "The turtles and penguins are in rows of five, so two full rows make 10; from there, count on for the rest.",
+          "Eleven and thirteen do not sound like their digits, so say each one while writing it: 11 is a 1 and a 1, 13 is a 1 and a 3."
+        ]
+      },
+      "seoTitle": "Ocean Count and Write 11 to 20 Worksheet (Free Kindergarten PDF)",
+      "seoDescription": "Free kindergarten counting worksheet: count turtles, penguins, seals and boats in groups of 11 to 19 and write each teen number. Answer key included.",
+      "created": "2026-12-15",
+      "published": "2026-12-13",
+      "status": "published"
     }
   ]
 }
