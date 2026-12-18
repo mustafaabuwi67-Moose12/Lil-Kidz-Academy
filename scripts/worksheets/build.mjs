@@ -12,11 +12,11 @@
  * Needs Google Chrome (CHROME_PATH to override). Runs locally or in the private
  * Worksheet Factory; never on Vercel. No network access besides localhost.
  */
-import { spawn } from 'node:child_process'
 import fs from 'node:fs'
 import http from 'node:http'
 import os from 'node:os'
 import path from 'node:path'
+import { launchChrome } from './chrome.mjs'
 import { FILES_DIR, fileNames, loadLibrary, OUTPUTS, recipeHash, RENDER_VERSION, root, STARTS, startsOf, validate, versionOf } from './validate.mjs'
 
 const args = process.argv.slice(2)
@@ -65,10 +65,13 @@ const base = `http://127.0.0.1:${server.address().port}/`
 // 3. Headless Chrome over the DevTools protocol (no extra packages).
 const chromePath = process.env.CHROME_PATH || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : 'google-chrome')
 const profile = path.join(tmp, 'profile')
-const chrome = spawn(chromePath, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--hide-scrollbars', '--disable-extensions', ...(process.env.CI ? ['--no-sandbox'] : []), 'about:blank'], { stdio: 'ignore' })
-const portFile = path.join(profile, 'DevToolsActivePort')
-for (let i = 0; i < 200 && !fs.existsSync(portFile); i++) await new Promise((r) => setTimeout(r, 50))
-const [port, wsPath] = fs.readFileSync(portFile, 'utf8').trim().split('\n')
+// Waits until Chrome is really ready (a first start on a fresh machine can take well over 10 s).
+const { proc: chrome, port, wsPath } = await launchChrome({ chromePath, profile, args: ['--headless=new', '--remote-debugging-port=0', '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--hide-scrollbars', '--disable-extensions', ...(process.env.CI ? ['--no-sandbox'] : [])] }).catch((error) => {
+  server.close()
+  fs.rmSync(tmp, { recursive: true, force: true })
+  console.error(error.message)
+  process.exit(1)
+})
 const ws = new WebSocket(`ws://127.0.0.1:${port}${wsPath}`)
 await new Promise((r, j) => ((ws.onopen = r), (ws.onerror = j)))
 let nextId = 1

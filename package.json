@@ -10,7 +10,8 @@
     "check:game": "node scripts/check-game.mjs",
     "prebuild": "node --no-warnings scripts/worksheets/check.mjs",
     "worksheets:build": "node --no-warnings scripts/worksheets/build.mjs",
-    "worksheets:check": "node --no-warnings scripts/worksheets/check.mjs"
+    "worksheets:check": "node --no-warnings scripts/worksheets/check.mjs",
+    "worksheets:test": "node --test scripts/worksheets/chrome.test.mjs"
   },
   "dependencies": {
     "jspdf": "^3.0.4",
