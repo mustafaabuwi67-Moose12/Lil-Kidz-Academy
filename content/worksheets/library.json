@@ -2230,6 +2230,292 @@
       "created": "2026-12-15",
       "published": "2026-12-13",
       "status": "published"
+    },
+    {
+      "id": "LKW-000037",
+      "slug": "write-the-beginning-sound-j-k-v-w",
+      "title": "Write the Beginning Sound: j, k, v, w",
+      "summary": "Six pictures to name: jellyfish, kite, volcano, kangaroo, worm and watermelon. Kindergarten children say each word, listen for its first sound and write the lowercase j, k, v or w that completes it. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "J",
+          "K",
+          "V",
+          "W"
+        ],
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 350,
+        "theme": "space",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children isolate the first sound of a spoken word and write the lowercase letter for /j/, /k/, /v/ or /w/.",
+        "instructions": [
+          "Name all six pictures together, starting with the jellyfish in box 1.",
+          "For each picture, say the word and then only its opening sound, such as /v/ for volcano.",
+          "Write the matching lowercase letter in the box so the word is complete, and read the finished word aloud.",
+          "Check all six boxes against the answer key on page 2."
+        ],
+        "tips": [
+          "Kite and kangaroo both start with k, and worm and watermelon both start with w. Say each pair and listen for the same opening sound.",
+          "For /v/, rest the top teeth on the bottom lip and buzz; for /w/, round the lips as if blowing a kiss. Feeling the difference helps with volcano and worm."
+        ]
+      },
+      "seoTitle": "Write the Beginning Sound Worksheet: j, k, v, w (Kindergarten)",
+      "seoDescription": "Free kindergarten phonics worksheet: name the jellyfish, kite, volcano, kangaroo, worm and watermelon, then write the first letter of each word.",
+      "created": "2026-12-16",
+      "published": "2026-12-17",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000038",
+      "slug": "short-vowel-words-bus-jet-van-and-more",
+      "title": "Short Vowel Words: Bus, Jet, Van and More",
+      "summary": "Six picture words with the middle vowel missing: bus, jet, van, hat, lid and ram. First graders say each word, hear the short vowel in the middle and write it in the box. A vowel strip sits at the top, and an answer key is included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 356,
+        "theme": "transportation",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders hear the short vowel in the middle of a three-letter word and write it to spell bus, jet, van, hat, lid and ram.",
+        "instructions": [
+          "Name the six pictures first: box 5 is a lid with a handle on top, and box 6 is a ram with curly horns.",
+          "Say each word in three slow sounds, like /v/ /a/ /n/, and find the vowel on the strip that matches the middle sound.",
+          "Write that vowel in the box between the two letters, then blend the sounds to read the word.",
+          "Compare the six words with the answer key on page 2."
+        ],
+        "tips": [
+          "Van, hat and ram all have short a. When the page is done, read the three words in a row to hear the same middle sound.",
+          "None of the six words uses short o, so the o on the strip stays unused. If your child writes o, say the word again and stretch the middle sound."
+        ]
+      },
+      "seoTitle": "Short Vowel CVC Worksheet: Bus, Jet, Van, Hat, Lid, Ram (Grade 1)",
+      "seoDescription": "Free first grade short vowel worksheet: write the missing vowel in bus, jet, van, hat, lid and ram, with a vowel strip and answer key.",
+      "created": "2026-12-16",
+      "published": "2026-12-17",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000039",
+      "slug": "letter-n-handwriting-practice-nest",
+      "title": "Letter N Handwriting Practice: Nest",
+      "summary": "A letter N handwriting page: numbered stroke arrows for capital N and lowercase n, a nest picture with N is for nest, three lines for each form of the letter and the word nest to copy. Each line starts with one model letter, and children write the rest on their own.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-5-6",
+        "letterCase": "both",
+        "difficulty": "write",
+        "size": "md",
+        "wordRow": true,
+        "letters": [
+          "N"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "confident",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children form capital N and lowercase n on their own in the right stroke order, and copy the word nest.",
+        "instructions": [
+          "Look at the big N and n at the top and follow the numbered arrows with a finger: each letter is made with two strokes.",
+          "On the first three lines, copy capital N after the model letter, starting every N at the top line.",
+          "On the next three lines, write lowercase n, starting each one at the middle line.",
+          "On the last line, copy the word nest in the space after it and say its first sound, /n/."
+        ],
+        "tips": [
+          "Capital N is a line straight down, then a second stroke from the top again: slant down to the bottom and go straight back up. Lifting the pencil once keeps the slant steady.",
+          "For lowercase n, go back up the line partway before making the hump, so the hump joins the line instead of floating beside it."
+        ]
+      },
+      "seoTitle": "Letter N Handwriting Worksheet: Write N and n (Kindergarten)",
+      "seoDescription": "Free letter N handwriting worksheet for kindergarten: stroke arrows for N and n, lines to write each letter and the word nest to copy.",
+      "created": "2026-12-16",
+      "published": "2026-12-17",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000040",
+      "slug": "count-and-write-1-to-5-apples-cars-vans",
+      "title": "Count and Write 1 to 5: Apples, Cars and Vans",
+      "summary": "Four boxes to count for preschoolers: two apples, four cars, one star and five vans. Children count each group, touching one picture per number, and write the total from 1 to 5 in the How many? box. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 355,
+        "perPage": "fewer",
+        "range": "1-5",
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Preschool children count small groups of 1 to 5 objects, touching each one once, and write the numeral for each total.",
+        "instructions": [
+          "Start with box 1: touch each apple as you count out loud, then say how many there are.",
+          "Write that number in the How many? box, using the dashed middle line as a guide.",
+          "Count the cars, the star and the vans the same way, one touch for each picture.",
+          "Check the four numbers against the answer key on page 2."
+        ],
+        "tips": [
+          "The cars are set out in two rows of two, so your child may see four without counting. Count them anyway to check the guess.",
+          "Box 4 has five vans: three on top and two underneath. Say three for the top row, then keep going, four, five, for the bottom row."
+        ]
+      },
+      "seoTitle": "Count and Write 1 to 5 Worksheet: Apples, Cars, Vans (Preschool)",
+      "seoDescription": "Free preschool counting worksheet: count two apples, four cars, one star and five vans, then write each number from 1 to 5. Answer key included.",
+      "created": "2026-12-16",
+      "published": "2026-12-17",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000041",
+      "slug": "ocean-picture-word-flashcards",
+      "title": "Ocean Picture Word Flashcards",
+      "summary": "Ten ocean picture cards with words on the back: fish, boat, crab, jellyfish, octopus, turtle, dolphin, penguin, seal and whale. Print two-sided, cut out the cards and use them to name pictures, read the words and listen for first sounds.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "pictures",
+        "perPage": 6,
+        "backs": true,
+        "theme": "ocean",
+        "assets": "0.6.0"
+      },
+      "subject": "reading",
+      "objectives": [
+        "beginning-sounds"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "ocean",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children name ten ocean pictures, match each to its printed word and hear the first sound of words like fish, penguin and seal.",
+        "instructions": [
+          "Use two-sided printing and turn the paper on its long edge, so each word prints exactly behind its picture.",
+          "There are ten cards: six on the first sheet and four on the second. Cut them apart on the dashed lines.",
+          "Show the picture side, let your child name it, then turn the card over to read the word together.",
+          "For a memory game, lay four cards picture side up, name them, then turn one over and ask which word it is."
+        ],
+        "tips": [
+          "Fish, penguin, seal and turtle each start with one clear sound. Say /f/, /p/, /s/ or /t/ and let your child find the card. Leave the dolphin out of this game, because some children call it a fish.",
+          "Talk about which cards are not fish even though they live in the sea: the dolphin and the whale breathe air, and the penguin is a bird."
+        ]
+      },
+      "seoTitle": "Ocean Picture Word Flashcards: Fish, Crab, Whale and More (Pre-K)",
+      "seoDescription": "Free printable ocean flashcards for pre-K: ten picture cards with words on the back, including fish, crab, octopus, turtle, dolphin and whale.",
+      "created": "2026-12-16",
+      "published": "2026-12-17",
+      "status": "published"
     }
   ]
 }

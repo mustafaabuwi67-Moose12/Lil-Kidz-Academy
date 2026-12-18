@@ -934,5 +934,135 @@
       "height": 932,
       "bytes": 51278
     }
+  },
+  "LKW-000037": {
+    "recipeHash": "e25aea80eb9676a6",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "a0acdd37cc59556d",
+      "bw": "9985c9284b5ef86e"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-beginning-sound-j-k-v-w.pdf",
+        "bytes": 40963
+      },
+      "bw": {
+        "file": "write-the-beginning-sound-j-k-v-w-black-and-white.pdf",
+        "bytes": 39020
+      }
+    },
+    "preview": {
+      "file": "write-the-beginning-sound-j-k-v-w.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 35252
+    }
+  },
+  "LKW-000038": {
+    "recipeHash": "b4eb776133711445",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "cabf6d3a9ed067ee",
+      "bw": "c49280825f1aa2ff"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-bus-jet-van-and-more.pdf",
+        "bytes": 42569
+      },
+      "bw": {
+        "file": "short-vowel-words-bus-jet-van-and-more-black-and-white.pdf",
+        "bytes": 40461
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-bus-jet-van-and-more.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29072
+    }
+  },
+  "LKW-000039": {
+    "recipeHash": "4a34a5407c831911",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "82c8ac89067a0cc8",
+      "bw": "d8a4719ecc8b8d7a"
+    },
+    "files": {
+      "color": {
+        "file": "letter-n-handwriting-practice-nest.pdf",
+        "bytes": 25443
+      },
+      "bw": {
+        "file": "letter-n-handwriting-practice-nest-black-and-white.pdf",
+        "bytes": 25326
+      }
+    },
+    "preview": {
+      "file": "letter-n-handwriting-practice-nest.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 25072
+    }
+  },
+  "LKW-000040": {
+    "recipeHash": "aceaf9835ab94f42",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "3b44a77e698485e0",
+      "bw": "56f5ffbeb0c13eae"
+    },
+    "files": {
+      "color": {
+        "file": "count-and-write-1-to-5-apples-cars-vans.pdf",
+        "bytes": 35535
+      },
+      "bw": {
+        "file": "count-and-write-1-to-5-apples-cars-vans-black-and-white.pdf",
+        "bytes": 33536
+      }
+    },
+    "preview": {
+      "file": "count-and-write-1-to-5-apples-cars-vans.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 31388
+    }
+  },
+  "LKW-000041": {
+    "recipeHash": "50c635db1b628d59",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 4,
+    "markupHash": {
+      "color": "277643bb8c8d24d0",
+      "bw": "9e785aac7d09d24c"
+    },
+    "files": {
+      "color": {
+        "file": "ocean-picture-word-flashcards.pdf",
+        "bytes": 37470
+      },
+      "bw": {
+        "file": "ocean-picture-word-flashcards-black-and-white.pdf",
+        "bytes": 35285
+      }
+    },
+    "preview": {
+      "file": "ocean-picture-word-flashcards.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 45766
+    }
   }
 }

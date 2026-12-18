@@ -725,5 +725,92 @@
       "theme": "ocean",
       "assets": "0.6.0"
     }
+  },
+  "LKW-000037": {
+    "tool": "phonics",
+    "title": "Write the Beginning Sound: j, k, v, w",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "J",
+        "K",
+        "V",
+        "W"
+      ],
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 350,
+      "theme": "space",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000038": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Bus, Jet, Van and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 356,
+      "theme": "transportation",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000039": {
+    "tool": "alphabet-tracing",
+    "title": "Letter N Handwriting Practice: Nest",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "letterCase": "both",
+      "difficulty": "write",
+      "size": "md",
+      "wordRow": true,
+      "letters": [
+        "N"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000040": {
+    "tool": "counting",
+    "title": "Count and Write 1 to 5: Apples, Cars and Vans",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 355,
+      "perPage": "fewer",
+      "range": "1-5",
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000041": {
+    "tool": "flashcards",
+    "title": "Ocean Picture Word Flashcards",
+    "version": 1,
+    "options": {
+      "set": "pictures",
+      "perPage": 6,
+      "backs": true,
+      "theme": "ocean",
+      "assets": "0.6.0"
+    }
   }
 }
