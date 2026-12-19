@@ -1064,5 +1064,265 @@
       "height": 932,
       "bytes": 45766
     }
+  },
+  "LKW-000042": {
+    "recipeHash": "fcc948730ae691b1",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "dc8bd823059b8f65",
+      "bw": "28098e723cdf573f"
+    },
+    "files": {
+      "color": {
+        "file": "match-beginning-sounds-b-d-p.pdf",
+        "bytes": 29563
+      },
+      "bw": {
+        "file": "match-beginning-sounds-b-d-p-black-and-white.pdf",
+        "bytes": 28453
+      }
+    },
+    "preview": {
+      "file": "match-beginning-sounds-b-d-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 19540
+    }
+  },
+  "LKW-000043": {
+    "recipeHash": "e0d11f78628986cf",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "eb187fb6b01bc18e",
+      "bw": "56cd5badbdeea049"
+    },
+    "files": {
+      "color": {
+        "file": "circle-the-beginning-sound-m-n-r-s.pdf",
+        "bytes": 44621
+      },
+      "bw": {
+        "file": "circle-the-beginning-sound-m-n-r-s-black-and-white.pdf",
+        "bytes": 42027
+      }
+    },
+    "preview": {
+      "file": "circle-the-beginning-sound-m-n-r-s.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 45394
+    }
+  },
+  "LKW-000044": {
+    "recipeHash": "71c03adb7a6f33ec",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "447f60add1466219",
+      "bw": "0d622b1c0b1ac788"
+    },
+    "files": {
+      "color": {
+        "file": "letter-o-tracing-octopus.pdf",
+        "bytes": 24625
+      },
+      "bw": {
+        "file": "letter-o-tracing-octopus-black-and-white.pdf",
+        "bytes": 24358
+      }
+    },
+    "preview": {
+      "file": "letter-o-tracing-octopus.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 37470
+    }
+  },
+  "LKW-000045": {
+    "recipeHash": "0b6a0d42ab705979",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "112fb0a73b1a8c68",
+      "bw": "82962edd84eb230d"
+    },
+    "files": {
+      "color": {
+        "file": "count-the-ten-frames-1-4-5-7.pdf",
+        "bytes": 32840
+      },
+      "bw": {
+        "file": "count-the-ten-frames-1-4-5-7-black-and-white.pdf",
+        "bytes": 32553
+      }
+    },
+    "preview": {
+      "file": "count-the-ten-frames-1-4-5-7.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 27506
+    }
+  },
+  "LKW-000046": {
+    "recipeHash": "3261db5bc92e2c61",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 4,
+    "markupHash": {
+      "color": "aac3411b432afbac",
+      "bw": "a570e189acc64247"
+    },
+    "files": {
+      "color": {
+        "file": "number-flashcards-11-20.pdf",
+        "bytes": 45682
+      },
+      "bw": {
+        "file": "number-flashcards-11-20-black-and-white.pdf",
+        "bytes": 45073
+      }
+    },
+    "preview": {
+      "file": "number-flashcards-11-20.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29278
+    }
+  },
+  "LKW-000047": {
+    "recipeHash": "1de2731a3a45642e",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "33163ab05c534ddb",
+      "bw": "4887fe84b477a891"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-first-sound-b-l-n-s.pdf",
+        "bytes": 43157
+      },
+      "bw": {
+        "file": "write-the-first-sound-b-l-n-s-black-and-white.pdf",
+        "bytes": 40805
+      }
+    },
+    "preview": {
+      "file": "write-the-first-sound-b-l-n-s.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 35358
+    }
+  },
+  "LKW-000048": {
+    "recipeHash": "44f29b52540bcbd2",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "e496017feeb01195",
+      "bw": "244029e2bd2812c8"
+    },
+    "files": {
+      "color": {
+        "file": "circle-the-beginning-sound-c-m-r-t.pdf",
+        "bytes": 47563
+      },
+      "bw": {
+        "file": "circle-the-beginning-sound-c-m-r-t-black-and-white.pdf",
+        "bytes": 44510
+      }
+    },
+    "preview": {
+      "file": "circle-the-beginning-sound-c-m-r-t.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 42804
+    }
+  },
+  "LKW-000049": {
+    "recipeHash": "bc03c689d568ea47",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "50f068a345d07195",
+      "bw": "9cef6bea47e68d33"
+    },
+    "files": {
+      "color": {
+        "file": "letter-p-tracing-pumpkin.pdf",
+        "bytes": 24553
+      },
+      "bw": {
+        "file": "letter-p-tracing-pumpkin-black-and-white.pdf",
+        "bytes": 24451
+      }
+    },
+    "preview": {
+      "file": "letter-p-tracing-pumpkin.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 38476
+    }
+  },
+  "LKW-000050": {
+    "recipeHash": "56d338bf487f1677",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "893176fbfd412c0f",
+      "bw": "5cb93dff530a69f0"
+    },
+    "files": {
+      "color": {
+        "file": "number-0-practice-page.pdf",
+        "bytes": 26659
+      },
+      "bw": {
+        "file": "number-0-practice-page-black-and-white.pdf",
+        "bytes": 26466
+      }
+    },
+    "preview": {
+      "file": "number-0-practice-page.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29366
+    }
+  },
+  "LKW-000051": {
+    "recipeHash": "8674886a58cc888b",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "12bc2e37240709df",
+      "bw": "a8fb7a88c8b9ee2d"
+    },
+    "files": {
+      "color": {
+        "file": "count-and-write-to-20-turtles-whales.pdf",
+        "bytes": 50157
+      },
+      "bw": {
+        "file": "count-and-write-to-20-turtles-whales-black-and-white.pdf",
+        "bytes": 46946
+      }
+    },
+    "preview": {
+      "file": "count-and-write-to-20-turtles-whales.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 46266
+    }
   }
 }

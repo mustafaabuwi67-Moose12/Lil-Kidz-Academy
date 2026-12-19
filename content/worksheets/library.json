@@ -2516,6 +2516,609 @@
       "created": "2026-12-16",
       "published": "2026-12-17",
       "status": "published"
+    },
+    {
+      "id": "LKW-000042",
+      "slug": "match-beginning-sounds-b-d-p",
+      "title": "Match Beginning Sounds: B, D, P",
+      "summary": "Three pictures to name: a banana, a pumpkin and a dinosaur. Pre-K children say each word, listen for its first sound and draw a line to the uppercase B, D or P it starts with. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "match-beginning",
+        "letters": [
+          "B",
+          "D",
+          "P"
+        ],
+        "letterCase": "upper",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 352,
+        "theme": "jungle",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children hear the first sound in banana, pumpkin and dinosaur and connect each picture to the letter B, D or P.",
+        "instructions": [
+          "Point to the banana at the top and say its name slowly, stretching the first sound.",
+          "Ask which letter on the right makes that sound, then draw a line from the dot beside the banana to the dot beside that letter.",
+          "Do the same for the pumpkin and the dinosaur; two of the lines will cross, and that is fine.",
+          "Compare all three lines with the answer key on page 2."
+        ],
+        "tips": [
+          "B, D and P look alike in lowercase, so this page uses only uppercase letters. Trace each big letter with a finger while saying its sound.",
+          "Hold a hand in front of the mouth: /p/ in pumpkin makes a puff of air, /b/ in banana makes almost none, and /d/ in dinosaur starts with the tongue behind the top teeth."
+        ]
+      },
+      "seoTitle": "Match Beginning Sounds Worksheet: B, D, P (Pre-K)",
+      "seoDescription": "Free pre-K phonics worksheet: say banana, pumpkin and dinosaur, then draw a line to the letter B, D or P each word starts with.",
+      "created": "2026-12-18",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000043",
+      "slug": "circle-the-beginning-sound-m-n-r-s",
+      "title": "Circle the Beginning Sound: M, N, R, S",
+      "summary": "Eight pictures to name: mitten, sock, nest, map, rocket, the number six, mouse and rainbow. Pre-K children say each word and circle the uppercase M, N, R or S it starts with, choosing from three letters per box. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-beginning",
+        "letters": [
+          "M",
+          "N",
+          "R",
+          "S"
+        ],
+        "letterCase": "upper",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 352,
+        "theme": "jungle",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children identify the first sound of eight spoken words and circle the matching letter, M, N, R or S, from three choices.",
+        "instructions": [
+          "Name the eight pictures together, from the mitten in box 1 to the rainbow in box 8; box 6 shows the number six.",
+          "In each box, say the word, then say only its first sound, such as /r/ for rocket.",
+          "Circle the one letter of the three that makes that sound.",
+          "Check every box against the answer key on page 2."
+        ],
+        "tips": [
+          "Mitten, map and mouse all start with M, and sock and six both start with S. Say each group in a row and listen for the sound that repeats.",
+          "M and N are both humming sounds: for /m/ the lips close, for /n/ the lips stay open and the tongue touches behind the top teeth. Try mouse and nest side by side."
+        ]
+      },
+      "seoTitle": "Circle the Beginning Sound Worksheet: M, N, R, S (Pre-K)",
+      "seoDescription": "Free pre-K phonics worksheet: name a mitten, sock, nest, map, rocket, six, mouse and rainbow, then circle the letter each word starts with.",
+      "created": "2026-12-18",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000044",
+      "slug": "letter-o-tracing-octopus",
+      "title": "Letter O Tracing: Octopus",
+      "summary": "One large uppercase O with a numbered start point and arrow, an octopus picture with the words \"O is for octopus\", and four rows of dotted O shapes to trace, each starting at a dot at the top. Made for preschoolers.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-3-4",
+        "letterCase": "upper",
+        "difficulty": "trace",
+        "size": "xl",
+        "wordRow": false,
+        "letters": [
+          "O"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Preschool children form an uppercase O in one continuous stroke, starting at the top and curving around to the left.",
+        "instructions": [
+          "Look at the big O at the top together and follow the arrow with a finger: start at the top and go around to the left in one smooth curve.",
+          "Point to the octopus and say \"O is for octopus\", stretching the first sound.",
+          "Trace each dotted O in the four rows, starting at the dot at the top every time.",
+          "Finish when all sixteen letters are traced; it is fine to rest after each row."
+        ],
+        "tips": [
+          "Draw a big O in the air or on a steamed-up window first, starting at the top and moving the same way as the arrow.",
+          "If the circle comes out as two halves, say \"up, around and home\" while tracing so it stays one stroke."
+        ]
+      },
+      "seoTitle": "Letter O Tracing Worksheet for Preschool: Octopus",
+      "seoDescription": "Free preschool handwriting page: trace sixteen uppercase O letters from the top, with a big stroke guide and an octopus picture.",
+      "created": "2026-12-18",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000045",
+      "slug": "count-the-ten-frames-1-4-5-7",
+      "title": "Count the Ten Frames: 1, 4, 5 and 7",
+      "summary": "Four ten frames to count, showing 7, 4, 1 and 5 dots. Pre-K children count the dots in each frame and write the number in the box below it. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "ten-frames",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 354,
+        "perPage": "fewer",
+        "range": "1-10",
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "ten-frames",
+        "count-objects"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children count dots in a ten frame up to 7 and write the matching numeral, using the full top row of five as a counting help.",
+        "instructions": [
+          "Start with frame 1 and touch each dot once while counting aloud.",
+          "Write the total in the box next to \"How many?\" before moving to the next frame.",
+          "Count frames 2, 3 and 4 the same way.",
+          "Check the four numbers with the answer key on page 2."
+        ],
+        "tips": [
+          "Frame 4 has a full top row and nothing below it: that is always 5. Frame 1 is a full row plus 2 more, so it shows 7 without counting every dot.",
+          "Ask how many empty squares are left in each frame; frame 2 has 6 empty squares, so 4 and 6 make 10."
+        ]
+      },
+      "seoTitle": "Ten Frame Counting Worksheet: How Many Dots? (Pre-K)",
+      "seoDescription": "Free pre-K math worksheet: count the dots in four ten frames showing 7, 4, 1 and 5, then write each number. Answer key included.",
+      "created": "2026-12-18",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000046",
+      "slug": "number-flashcards-11-20",
+      "title": "Number Flashcards 11 to 20",
+      "summary": "Ten number flashcards for 11 to 20, six cards per page. Each front shows the numeral; each back shows the number in two ten frames and its number word, from eleven to twenty. Print two-sided, then cut along the dashed lines.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "numbers",
+        "numbers": [
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        "perPage": 6,
+        "backs": true,
+        "theme": "classic",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "number-recognition",
+        "ten-frames"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "classic",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children recognize the numerals 11 to 20 and see each teen number as one full ten frame plus some ones.",
+        "instructions": [
+          "Print pages 1 and 2 on one sheet and pages 3 and 4 on another, two-sided, so each numeral has its own back.",
+          "Cut along the dashed lines to make ten cards.",
+          "Show a numeral, let your child say the number, then flip the card to check with the ten frames and the word.",
+          "Mix the cards and lay them in order from 11 to 20."
+        ],
+        "tips": [
+          "Teen numbers are 10 and some more: on every back the first frame is full, so only count the dots in the second frame and add them to ten.",
+          "Play a quick game: hide one card from the row of 11 to 20 and ask which number is missing."
+        ]
+      },
+      "seoTitle": "Number Flashcards 11 to 20 with Ten Frames (Kindergarten)",
+      "seoDescription": "Free printable flashcards for 11 to 20: a numeral on the front and two ten frames with the number word on the back. Cut and play.",
+      "created": "2026-12-18",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000047",
+      "slug": "write-the-first-sound-b-l-n-s",
+      "title": "Write the First Sound: b, l, n, s",
+      "summary": "Six pictures with their words missing the first letter: banana, the number six, sun, lion, sock and nest. Kindergarten children say each word, listen for the first sound and write the lowercase b, l, n or s to finish it. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "B",
+          "L",
+          "N",
+          "S"
+        ],
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 353,
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children isolate the first sound of a spoken word and write the lowercase letter b, l, n or s to complete the printed word.",
+        "instructions": [
+          "Read the six pictures together, from the banana in box 1 to the nest in box 6; box 2 shows the number six.",
+          "Say each word and then just its opening sound, for example /l/ for lion.",
+          "Write that lowercase letter in the empty box in front of the word, then read the finished word.",
+          "Compare the six letters with the answer key on page 2."
+        ],
+        "tips": [
+          "Three words on this page start with s: six, sun and sock. Say them together and let your child hiss like a snake on the first sound.",
+          "If b and d get reversed, make the bed hand shape: two thumbs up with the fists together, the left hand is b. Check the b in banana against it."
+        ]
+      },
+      "seoTitle": "Write the First Sound Worksheet: b, l, n, s (Kindergarten)",
+      "seoDescription": "Free kindergarten phonics worksheet: say banana, six, sun, lion, sock and nest, then write the missing first letter of each word.",
+      "created": "2026-12-19",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000048",
+      "slug": "circle-the-beginning-sound-c-m-r-t",
+      "title": "Circle the Beginning Sound: C, M, R, T",
+      "summary": "Eight pictures to name: rocket, rainbow, mop, turtle, mouse, camel, moon and turkey. Pre-K children say each word and circle the uppercase C, M, R or T it starts with, choosing from three letters in each box. Answer key included.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-beginning",
+        "letters": [
+          "C",
+          "M",
+          "R",
+          "T"
+        ],
+        "letterCase": "upper",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 353,
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children hear the first sound in eight spoken words and circle the matching letter C, M, R or T from three choices.",
+        "instructions": [
+          "Name the pictures in order, starting with the rocket in box 1 and ending with the turkey in box 8.",
+          "Say the word again and stop after the first sound: /t/ for turtle, /k/ for camel.",
+          "Circle the letter that makes that sound; there are three letters to choose from in each box.",
+          "Check all eight answers with the key on page 2."
+        ],
+        "tips": [
+          "Turtle and turkey both start with T, and rocket and rainbow both start with R. Ask your child to find each pair on the page.",
+          "Camel starts with the /k/ sound but is spelled with C. Say \"C can sound like /k/\" and listen to the start of camel together."
+        ]
+      },
+      "seoTitle": "Circle the Beginning Sound Worksheet: C, M, R, T (Pre-K)",
+      "seoDescription": "Free pre-K phonics worksheet: name a rocket, rainbow, mop, turtle, mouse, camel, moon and turkey, then circle each first letter.",
+      "created": "2026-12-19",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000049",
+      "slug": "letter-p-tracing-pumpkin",
+      "title": "Letter P Tracing: Pumpkin",
+      "summary": "One large uppercase P with two numbered strokes and arrows, a pumpkin picture with the words \"P is for pumpkin\", and four rows of dotted P letters to trace, each starting at a dot at the top. Made for preschoolers.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-3-4",
+        "letterCase": "upper",
+        "difficulty": "trace",
+        "size": "xl",
+        "wordRow": false,
+        "letters": [
+          "P"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Preschool children form an uppercase P in two strokes: a straight line down, then a curve out from the top and back in to the middle.",
+        "instructions": [
+          "Trace the big P at the top with a finger: stroke 1 goes straight down, stroke 2 starts back at the top and curves out to the middle.",
+          "Point to the pumpkin and say \"P is for pumpkin\", popping the first sound.",
+          "Trace the dotted P letters row by row, always starting at the dot at the top.",
+          "Stop after each row to check that every curve ends at the middle line, not at the bottom."
+        ],
+        "tips": [
+          "If the curve runs to the bottom, the letter turns into a D. Say \"down, back to the top, around to the middle\" while tracing.",
+          "Make a P with playdough: one long snake for the line and a short curved snake for the bump."
+        ]
+      },
+      "seoTitle": "Letter P Tracing Worksheet for Preschool: Pumpkin",
+      "seoDescription": "Free preschool handwriting page: trace uppercase P in two strokes, with a big stroke guide and a pumpkin picture. Four rows to trace.",
+      "created": "2026-12-19",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000050",
+      "slug": "number-0-practice-page",
+      "title": "Number 0 Practice Page",
+      "summary": "A practice page for the number 0: a large 0 with its start point and arrow, the word zero to trace, an empty ten frame to show that zero means none, rows of dotted zeros that fade, and two blank rows to write 0 alone.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "number-practice",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 355,
+        "perPage": "fewer",
+        "numbers": [
+          "0"
+        ],
+        "theme": "farm",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "number-formation",
+        "number-recognition"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "farm",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children write the numeral 0 starting at the top, trace the word zero and understand that zero means none.",
+        "instructions": [
+          "Trace the big 0 with a finger, starting at the top and curving to the left all the way around.",
+          "Trace the dotted word zero in the box at the top right.",
+          "Look at the empty ten frame together: color none of the squares, because zero means none.",
+          "Trace the dotted zeros, then write your own 0 on the last two rows, starting at each dot."
+        ],
+        "tips": [
+          "Show zero with real things: put three crackers on a plate, eat them one at a time and count down to zero.",
+          "The number 0 is taller and narrower than the letter O. Compare the two shapes so your child can tell them apart."
+        ]
+      },
+      "seoTitle": "Number 0 Practice Page: Trace and Write Zero (Pre-K)",
+      "seoDescription": "Free pre-K math worksheet: trace and write the number 0, trace the word zero and see that zero means none in an empty ten frame.",
+      "created": "2026-12-19",
+      "published": "2026-12-19",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000051",
+      "slug": "count-and-write-to-20-turtles-whales",
+      "title": "Count and Write to 20: Turtles, Whales and More",
+      "summary": "Six groups of ocean animals to count: 4 octopuses, 2 fish, 11 turtles, 15 whales, 9 dolphins and 5 penguins. Kindergarten children count each group and write the number in the box. Answer key included.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 363,
+        "perPage": "more",
+        "range": "1-20",
+        "theme": "ocean",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "ocean",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children count groups of up to 15 pictures accurately and write numbers from 2 to 15.",
+        "instructions": [
+          "Count the octopuses in box 1 together, touching each one, and write the number.",
+          "Count and write the fish, turtles, whales, dolphins and penguins the same way.",
+          "For the big groups, tick or cross out each animal as you count so none is counted twice.",
+          "Check all six numbers against the answer key on page 2."
+        ],
+        "tips": [
+          "The whales in box 4 sit in three rows of five: count by fives, 5, 10, 15, then check by counting one by one.",
+          "The turtles in box 3 are in a row of 6 and a row of 5. Count the top row, then keep counting on: 7, 8, 9, 10, 11."
+        ]
+      },
+      "seoTitle": "Count and Write to 20 Worksheet: Ocean Animals (Kindergarten)",
+      "seoDescription": "Free kindergarten counting worksheet: count octopuses, fish, turtles, whales, dolphins and penguins, then write each number up to 15.",
+      "created": "2026-12-19",
+      "published": "2026-12-19",
+      "status": "published"
     }
   ]
 }

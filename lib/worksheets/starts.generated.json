@@ -812,5 +812,208 @@
       "theme": "ocean",
       "assets": "0.6.0"
     }
+  },
+  "LKW-000042": {
+    "tool": "phonics",
+    "title": "Match Beginning Sounds: B, D, P",
+    "version": 1,
+    "options": {
+      "activity": "match-beginning",
+      "letters": [
+        "B",
+        "D",
+        "P"
+      ],
+      "letterCase": "upper",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 352,
+      "theme": "jungle",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000043": {
+    "tool": "phonics",
+    "title": "Circle the Beginning Sound: M, N, R, S",
+    "version": 1,
+    "options": {
+      "activity": "circle-beginning",
+      "letters": [
+        "M",
+        "N",
+        "R",
+        "S"
+      ],
+      "letterCase": "upper",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 352,
+      "theme": "jungle",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000044": {
+    "tool": "alphabet-tracing",
+    "title": "Letter O Tracing: Octopus",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "wordRow": false,
+      "letters": [
+        "O"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000045": {
+    "tool": "counting",
+    "title": "Count the Ten Frames: 1, 4, 5 and 7",
+    "version": 1,
+    "options": {
+      "activity": "ten-frames",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 354,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000046": {
+    "tool": "flashcards",
+    "title": "Number Flashcards 11 to 20",
+    "version": 1,
+    "options": {
+      "set": "numbers",
+      "numbers": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "perPage": 6,
+      "backs": true,
+      "theme": "classic",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000047": {
+    "tool": "phonics",
+    "title": "Write the First Sound: b, l, n, s",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "B",
+        "L",
+        "N",
+        "S"
+      ],
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 353,
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000048": {
+    "tool": "phonics",
+    "title": "Circle the Beginning Sound: C, M, R, T",
+    "version": 1,
+    "options": {
+      "activity": "circle-beginning",
+      "letters": [
+        "C",
+        "M",
+        "R",
+        "T"
+      ],
+      "letterCase": "upper",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 353,
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000049": {
+    "tool": "alphabet-tracing",
+    "title": "Letter P Tracing: Pumpkin",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "wordRow": false,
+      "letters": [
+        "P"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000050": {
+    "tool": "counting",
+    "title": "Number 0 Practice Page",
+    "version": 1,
+    "options": {
+      "activity": "number-practice",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 355,
+      "perPage": "fewer",
+      "numbers": [
+        "0"
+      ],
+      "theme": "farm",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000051": {
+    "tool": "counting",
+    "title": "Count and Write to 20: Turtles, Whales and More",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 363,
+      "perPage": "more",
+      "range": "1-20",
+      "theme": "ocean",
+      "assets": "0.6.0"
+    }
   }
 }
