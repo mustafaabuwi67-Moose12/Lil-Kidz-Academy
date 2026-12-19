@@ -15,10 +15,13 @@ const routes = [
   { path: '/terms', priority: 0.3, changeFrequency: 'yearly' },
 ]
 
+// The hub changes whenever a tool goes live.
+const hubUpdated = liveTools.reduce((d, t) => (t.launched && t.launched > d ? t.launched : d), site.updated)
+
 export default function sitemap() {
   const pages = routes.map(({ path, priority, changeFrequency }) => ({
     url: `${site.domain}${path}`,
-    lastModified: site.updated,
+    lastModified: path === '/teacher-tools' ? hubUpdated : site.updated,
     changeFrequency,
     priority,
   }))
@@ -32,7 +35,7 @@ export default function sitemap() {
   // Live teacher tools only. Customized worksheets have no addresses and are never listed.
   const toolPages = liveTools.map((tool) => ({
     url: `${site.domain}/teacher-tools/${tool.slug}`,
-    lastModified: site.updated,
+    lastModified: tool.launched || site.updated,
     changeFrequency: 'monthly',
     priority: 0.8,
   }))
