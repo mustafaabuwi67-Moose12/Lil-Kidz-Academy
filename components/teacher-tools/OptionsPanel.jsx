@@ -51,7 +51,9 @@ function Letters({ option, value, onChange }) {
   const item = option.itemLabel || 'Letter'
   const unit = option.unit || 'letter'
   const toggle = (l) => {
-    const next = value.includes(l) ? value.filter((x) => x !== l) : [...value, l]
+    // option.max: at most this many can be chosen (the oldest choice gives way to the new one).
+    let next = value.includes(l) ? value.filter((x) => x !== l) : [...value, l]
+    if (option.max && next.length > option.max) next = next.slice(next.length - option.max)
     if (next.length) onChange(all.filter((x) => next.includes(x)))
   }
   return (
@@ -74,15 +76,18 @@ function Letters({ option, value, onChange }) {
         })}
       </div>
       <div className="mt-2 flex flex-wrap gap-2 text-xs font-bold">
-        <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange(all)}>
-          {option.allLabel || `All ${all.length} ${unit}s`}
-        </button>
+        {option.max ? null : (
+          <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange(all)}>
+            {option.allLabel || `All ${all.length} ${unit}s`}
+          </button>
+        )}
         <button type="button" className="rounded-full bg-slate-100 px-3 py-1.5 text-ink hover:bg-slate-200" onClick={() => onChange([value[0] || all[0]])}>
           Just one {unit}
         </button>
       </div>
       <p className="mt-2 text-xs text-slate-500" aria-live="polite">
         {value.length === 1 ? `1 ${unit} selected` : `${value.length} ${unit}s selected`}
+        {option.max ? ` (up to ${option.max})` : ''}
         {option.onePagePer ? ` (${value.length} ${value.length === 1 ? 'page' : 'pages'})` : ''}
       </p>
     </div>

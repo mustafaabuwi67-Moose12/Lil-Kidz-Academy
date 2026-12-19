@@ -13,4 +13,5 @@ export const generatorLoaders = {
   'more-or-fewer': () => import('@/lib/teacher-tools/generators/more-or-fewer').then((m) => m.generator),
   'sight-words': () => import('@/lib/teacher-tools/generators/sight-words').then((m) => m.generator),
   'number-tracing': () => import('@/lib/teacher-tools/generators/number-tracing').then((m) => m.generator),
+  certificates: () => import('@/lib/teacher-tools/generators/certificates').then((m) => m.generator),
 }
