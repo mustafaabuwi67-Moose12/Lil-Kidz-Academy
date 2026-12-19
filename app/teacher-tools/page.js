@@ -4,15 +4,17 @@ import PageHero from '@/components/PageHero'
 import SectionHeading from '@/components/SectionHeading'
 import { pageMetadata } from '@/lib/seo'
 import { site } from '@/lib/site'
-import { toolCategories, tools } from '@/lib/teacher-tools/registry'
+import ToolFinder from '@/components/teacher-tools/ToolFinder'
+import { liveTools, toolCategories } from '@/lib/teacher-tools/registry'
 import { jsonLd } from '@/lib/teacher-tools/seo-content'
 import { ageRangeLabel, fileUrl, publishedWorksheets } from '@/lib/worksheets/library'
+import { GRADES, OBJECTIVES, SUBJECTS } from '@/lib/worksheets/taxonomy'
 
 export const metadata = pageMetadata({
   title: 'Free Teacher Tools & Printable Worksheet Makers',
   path: '/teacher-tools',
   description:
-    'Free printable worksheet makers for preschool, pre-K and kindergarten from Little Kidz Academy: alphabet and name tracing, phonics, counting and flashcards. Made in your browser, no sign-up.',
+    'Free printable worksheet makers for preschool, pre-K, kindergarten and first grade: alphabet and name tracing, phonics, sight words, counting, number tracing, shapes, patterns, more or fewer and flashcards. Made in your browser, no sign-up.',
 })
 
 const promises = [
@@ -22,12 +24,24 @@ const promises = [
   { icon: 'heart', title: 'Free, no sign-up', text: 'Free for home and classroom use. No accounts and no email needed.' },
 ]
 
-const accent = {
-  handwriting: 'bg-sky-50 text-brand-blue-dark',
-  phonics: 'bg-rose-50 text-rose-600',
-  math: 'bg-amber-50 text-amber-700',
-  classroom: 'bg-emerald-50 text-emerald-700',
-}
+// Organized by grade, subject and learning objective (lib/worksheets/taxonomy.js). Only live tools are listed.
+const labelOf = (list, id) => list.find((x) => x.id === id)?.label || id
+const finderTools = liveTools.map((t) => ({
+  id: t.id,
+  slug: t.slug,
+  title: t.title,
+  summary: t.summary,
+  ages: t.ages,
+  icon: t.icon,
+  category: t.category,
+  categoryLabel: toolCategories.find((c) => c.id === t.category)?.label || '',
+  grades: t.grades || [],
+  gradeLabels: (t.grades || []).map((g) => labelOf(GRADES, g)),
+  subjects: t.subjects || [],
+  objectives: (t.objectives || []).map((o) => labelOf(OBJECTIVES, o)),
+}))
+const finderGrades = GRADES.filter((g) => finderTools.some((t) => t.grades.includes(g.id))).map(({ id, label }) => ({ id, label }))
+const finderSubjects = SUBJECTS.filter((s) => finderTools.some((t) => t.subjects.includes(s.id))).map(({ id, label }) => ({ id, label }))
 
 export default function TeacherToolsPage() {
   const structured = {
@@ -69,48 +83,7 @@ export default function TeacherToolsPage() {
       <section className="section" aria-labelledby="tools-heading">
         <div className="shell">
           <SectionHeading id="tools-heading" eyebrow="Worksheet makers" title="Choose a tool" color="sky" />
-          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {tools.map((tool) => {
-              const live = tool.status === 'live'
-              const category = toolCategories.find((c) => c.id === tool.category)
-              const body = (
-                <>
-                  <div className="flex items-center justify-between gap-3">
-                    <span className={`inline-flex h-11 w-11 items-center justify-center rounded-2xl ${accent[tool.category]}`}>
-                      <Icon name={tool.icon} className="h-5 w-5" />
-                    </span>
-                    {live ? (
-                      <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Free</span>
-                    ) : (
-                      <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Coming soon</span>
-                    )}
-                  </div>
-                  <h3 className="heading-3 mt-4 !text-xl">{tool.title}</h3>
-                  <p className="mt-1 text-xs font-extrabold uppercase tracking-wider text-slate-400">
-                    {category?.label} · {tool.ages}
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{tool.summary}</p>
-                  {live ? (
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-extrabold text-brand-blue-dark">
-                      Make a worksheet
-                      <Icon name="arrowRight" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                    </span>
-                  ) : null}
-                </>
-              )
-              return (
-                <li key={tool.id}>
-                  {live ? (
-                    <Link href={`/teacher-tools/${tool.slug}`} className="group card block h-full transition hover:-translate-y-0.5 hover:shadow-lift">
-                      {body}
-                    </Link>
-                  ) : (
-                    <div className="card h-full opacity-80">{body}</div>
-                  )}
-                </li>
-              )
-            })}
-          </ul>
+          <ToolFinder tools={finderTools} grades={finderGrades} subjects={finderSubjects} />
         </div>
       </section>
 

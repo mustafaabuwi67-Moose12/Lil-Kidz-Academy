@@ -6,6 +6,7 @@
  * Not a <form>: nothing is ever submitted anywhere.
  */
 import { useId } from 'react'
+import { visibleChoices } from '@/lib/teacher-tools/membership'
 
 function Fieldset({ label, help, children }) {
   return (
@@ -55,7 +56,7 @@ function Letters({ option, value, onChange }) {
   }
   return (
     <div>
-      <div className="grid grid-cols-7 gap-1.5 sm:grid-cols-9 lg:grid-cols-7" role="group" aria-label={`${option.label} to include`}>
+      <div className={option.wide ? 'flex flex-wrap gap-1.5' : 'grid grid-cols-7 gap-1.5 sm:grid-cols-9 lg:grid-cols-7'} role="group" aria-label={`${option.label} to include`}>
         {all.map((l) => {
           const on = value.includes(l)
           return (
@@ -65,7 +66,7 @@ function Letters({ option, value, onChange }) {
               aria-pressed={on}
               aria-label={`${item} ${l}`}
               onClick={() => toggle(l)}
-              className={`h-9 rounded-lg font-fredoka text-base font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue ${on ? 'bg-brand-blue text-white' : 'bg-slate-100 text-ink hover:bg-slate-200'}`}
+              className={`h-9 rounded-lg ${option.wide ? 'px-2.5' : ''} font-fredoka text-base font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue ${on ? 'bg-brand-blue text-white' : 'bg-slate-100 text-ink hover:bg-slate-200'}`}
             >
               {l}
             </button>
@@ -157,7 +158,9 @@ function SelectField({ label, value, onChange, children }) {
 }
 
 export default function OptionsPanel({ options, values, onChange, maxRows }) {
-  const visible = options.filter((o) => !o.showIf || o.showIf(values))
+  // Only choices of live membership tiers are offered (today: Free only; lib/teacher-tools/membership.js).
+  const visible = options.filter((o) => !o.showIf || o.showIf(values)).map((o) => (o.choicesFor ? { ...o, choices: o.choicesFor(values) } : o))
+    .map((o) => (Array.isArray(o.choices) && o.choices.some((c) => c && c.tier) ? { ...o, choices: visibleChoices(o.choices) } : o))
   const toggles = visible.filter((o) => o.type === 'toggle')
   return (
     <div className="space-y-4">
