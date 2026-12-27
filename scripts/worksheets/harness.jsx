@@ -19,6 +19,9 @@ window.__render = async (tool, options, mode) => {
   const g = generators[tool]
   if (!g) throw new Error(`Unknown tool ${tool}`)
   const r = g.render(g.normalize({ ...g.defaults, ...options, mode }))
+  // Start empty: reused elements keep the attribute order of the page drawn before, which changed
+  // markupHash although the page looked the same (found in the 2026-12-26 rehearsal).
+  flushSync(() => root.render(null))
   flushSync(() => root.render(r.pages.map((p) => <div key={p.key} className="page">{p.element}</div>)))
   await document.fonts.ready
   const svgs = [...document.querySelectorAll('#pages svg')]
