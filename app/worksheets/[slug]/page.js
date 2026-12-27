@@ -18,7 +18,7 @@ import {
   themeName,
   typicalAgeRange,
 } from '@/lib/worksheets/library'
-import { label, TAXONOMY } from '@/lib/worksheets/taxonomy'
+import { label, LIBRARY_TOOLS, TAXONOMY } from '@/lib/worksheets/taxonomy'
 
 /** One static page per published worksheet; any other address is a 404. */
 export const dynamicParams = false
@@ -34,12 +34,7 @@ export function generateMetadata({ params }) {
 }
 
 /** What the matching worksheet maker lets families change. */
-const CUSTOMIZE = {
-  'alphabet-tracing': 'any letters',
-  phonics: 'different letters and activities',
-  counting: 'different numbers and activities',
-  flashcards: 'other letters, numbers or word lists',
-}
+const CUSTOMIZE = Object.fromEntries(LIBRARY_TOOLS.map((t) => [t.id, t.customize]))
 
 const DOWNLOADS = [
   { mode: 'color', label: 'Color PDF', note: 'For color printers' },
@@ -226,7 +221,7 @@ export default function WorksheetPage({ params }) {
               <h2 className="heading-3">Make your own version</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
                 Open this worksheet in the free {tool.shortTitle} maker. It starts exactly like the printable, then you can choose{' '}
-                {CUSTOMIZE[tool.id] || 'your own settings'}, a theme and a level. It runs in your browser.
+                {CUSTOMIZE[tool.id]}, a theme and a level. It runs in your browser.
               </p>
               <Link href={`/teacher-tools/${tool.slug}#worksheet=${w.id}`} className="text-link mt-3 inline-block text-sm">
                 Customize this worksheet

@@ -13,7 +13,7 @@ export const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'
 // These website modules use ES module syntax in .js files; load them the same
 // way next.config.js loads lib/games.js, so this works on every Node version.
 const loadModule = (rel) => import(`data:text/javascript,${encodeURIComponent(fs.readFileSync(path.join(root, rel), 'utf8'))}`)
-const { TAXONOMY } = await loadModule('lib/worksheets/taxonomy.js')
+const { TAXONOMY, LIBRARY_TOOLS } = await loadModule('lib/worksheets/taxonomy.js')
 const { THEMES } = await loadModule('lib/teacher-tools/themes.js')
 export const LIBRARY = path.join(root, 'content', 'worksheets', 'library.json')
 export const OUTPUTS = path.join(root, 'lib', 'worksheets', 'outputs.generated.json')
@@ -21,7 +21,7 @@ export const FILES_DIR = path.join(root, 'public', 'worksheets', 'files')
 
 /** Bump when generator output changes on purpose, so every library file is re-made. */
 export const RENDER_VERSION = 1
-const TOOLS = ['alphabet-tracing', 'name-tracing', 'phonics', 'counting', 'flashcards']
+const TOOLS = new Set(LIBRARY_TOOLS.map((t) => t.id))
 
 const stable = (v) => (Array.isArray(v) ? `[${v.map(stable).join(',')}]` : v && typeof v === 'object' ? `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${stable(v[k])}`).join(',')}}` : JSON.stringify(v))
 export const recipeHash = (w) => crypto.createHash('sha256').update(stable({ tool: w.tool, options: w.options, printModes: w.printModes, v: RENDER_VERSION })).digest('hex').slice(0, 16)
@@ -77,7 +77,7 @@ export function validate(library) {
       seen[kind].set(key, at)
     }
     if (w.status !== 'published') err('only published worksheets belong in the website library')
-    if (!TOOLS.includes(w.tool)) err(`unknown tool ${w.tool}`)
+    if (w.tool !== 'name-tracing' && !TOOLS.has(w.tool)) err(`unknown tool ${w.tool} (not in LIBRARY_TOOLS, lib/worksheets/taxonomy.js)`)
     if (w.tool === 'name-tracing') err('name worksheets are made by families in the Name Tracing tool; the library never contains names')
     if (!w.options || typeof w.options !== 'object') err('options missing')
     if (w.options && JSON.stringify(w.options).match(/"names"\s*:\s*"[^"]/)) err('options must not contain names')
