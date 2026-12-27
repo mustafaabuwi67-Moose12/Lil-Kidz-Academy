@@ -14,6 +14,7 @@ export const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'
 // way next.config.js loads lib/games.js, so this works on every Node version.
 const loadModule = (rel) => import(`data:text/javascript,${encodeURIComponent(fs.readFileSync(path.join(root, rel), 'utf8'))}`)
 const { TAXONOMY, LIBRARY_TOOLS } = await loadModule('lib/worksheets/taxonomy.js')
+const { DRAWINGS } = await loadModule('lib/teacher-tools/drawing.js')
 const { THEMES } = await loadModule('lib/teacher-tools/themes.js')
 export const LIBRARY = path.join(root, 'content', 'worksheets', 'library.json')
 export const OUTPUTS = path.join(root, 'lib', 'worksheets', 'outputs.generated.json')
@@ -100,6 +101,8 @@ export function validate(library) {
     // Published worksheets pin the picture library version they were made with, so new
     // illustrations never change them (and the maker can reproduce them exactly).
     if (!ASSET_VERSIONS.includes(w.options?.assets)) err(`options.assets must pin a picture library version (${ASSET_VERSIONS.join(', ')})`)
+    // Drawing revision: left out means the first edition (lib/teacher-tools/drawing.js).
+    if (w.options?.drawing !== undefined && !DRAWINGS.includes(w.options.drawing)) err(`options.drawing must be one of ${DRAWINGS.join(', ')}`)
     // Intentional corrections are versioned: version 2, 3... each with a dated note.
     const ver = versionOf(w)
     if (!Number.isInteger(ver) || ver < 1) err('version must be a whole number (1 for the first edition)')

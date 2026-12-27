@@ -4,13 +4,14 @@
  */
 import { usableFor } from '@/lib/teacher-tools/assets'
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
+import { ALSO_CALLED } from '@/lib/teacher-tools/picture-names'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { rng, shuffle } from '@/lib/teacher-tools/random'
 import { AnswerLine, AnswerText, Dot, GlyphChoices, glyphMiddle, handWidth, HandWord, WriteBox } from '@/lib/teacher-tools/render/activities'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
 import { pageLayout, WorksheetPage } from '@/lib/teacher-tools/render/page'
 import { Illustration, Text } from '@/lib/teacher-tools/render/primitives'
-import { FONTS } from '@/lib/teacher-tools/render/text'
+import { FONTS, fitSize } from '@/lib/teacher-tools/render/text'
 import { getTheme } from '@/lib/teacher-tools/themes'
 import { normalize } from './config'
 import { ACTIVITIES, ALPHABET, NEVER_DISTRACT, SOUND_ALIKE, VOWELS } from './content'
@@ -34,7 +35,11 @@ export function picturePool(o) {
   return list.filter((a) => o.letters.includes(a.beginningLetter) && !a.blend)
 }
 
-function distractors(answer, preferred, rand, n = 2) {
+/** First (or last) letters of the other names a child may give a picture. */
+const alsoLetters = (a, ending) => (ALSO_CALLED[a.id] || []).map((name) => (ending ? name.slice(-1) : name[0]))
+
+/** `never`: letters that would confuse for this picture (its other names, a second vowel for the youngest). */
+function distractors(answer, preferred, rand, never, n = 2) {
   const banned = new Set([answer, ...(SOUND_ALIKE[answer] || []), ...NEVER_DISTRACT])
   const ok = (l) => !banned.has(l) && !(SOUND_ALIKE[l] || []).includes(answer)
   const fromChosen = shuffle(preferred.filter(ok), rand)
@@ -42,9 +47,45 @@ function distractors(answer, preferred, rand, n = 2) {
   const picked = []
   for (const l of [...fromChosen, ...rest]) {
     if (picked.length === n) break
+    if (never.has(l)) continue
     if (picked.every((p) => !(SOUND_ALIKE[p] || []).includes(l))) picked.push(l)
   }
   return picked
+}
+
+/** Other names matter less when every letter is used once: "peanut" still says nut, so only different names count. */
+const matchLetters = (a) => (ALSO_CALLED[a.id] || []).filter((name) => !name.includes(a.word)).map((name) => name[0])
+
+/** Can this picture join a matching page? Its letter must be the only one there for its sound and for its other names. */
+function fitsMatch(page, a, names = matchLetters) {
+  const l = a.beginningLetter.toLowerCase()
+  return page.every((x) => {
+    const m = x.beginningLetter.toLowerCase()
+    return m !== l && ![...(SOUND_ALIKE[l] || []), ...names(a)].includes(m) && ![...(SOUND_ALIKE[m] || []), ...names(x)].includes(l)
+  })
+}
+
+/**
+ * Give every chosen letter at least one picture: a letter that was left out takes the
+ * place of a picture whose letter is shown more than once. Returns the letters that did not fit.
+ */
+function coverLetters(o, pages, order, perPage) {
+  const letterOf = o.activity === 'circle-ending' ? endLetter : (a) => a.beginningLetter
+  const fits = (page, a, names) => !page.includes(a) && (o.activity !== 'match-beginning' || fitsMatch(page, a, names))
+  const shown = (l) => pages.flat().filter((a) => letterOf(a) === l).length
+  const place = (l, names) => {
+    for (const a of order.filter((x) => letterOf(x) === l)) {
+      for (const page of pages) {
+        if (page.length < perPage && fits(page, a, names)) return page.push(a)
+        for (let i = page.length - 1; i >= 0; i--) {
+          if (shown(letterOf(page[i])) > 1 && fits(page.filter((_, j) => j !== i), a, names)) return page.splice(i, 1, a)
+        }
+      }
+    }
+    return null
+  }
+  // A chosen letter matters more than another possible name: each letter is used once, so the page still works out.
+  return o.letters.filter((l) => !shown(l) && !place(l) && !place(l, () => []))
 }
 
 /** Choose the pictures for each page (no repeats on a page; distinct letters for matching). */
@@ -59,14 +100,15 @@ function planPages(o, pool, rand, perPage, theme) {
     for (let tries = 0; tries < order.length && page.length < perPage; tries++) {
       const a = order[(cursor + tries) % order.length]
       if (page.includes(a)) continue
-      if (o.activity === 'match-beginning' && letters.has(a.beginningLetter)) continue
+      if (o.activity === 'match-beginning' && (o.drawing < 2 ? letters.has(a.beginningLetter) : !fitsMatch(page, a))) continue
       page.push(a)
       letters.add(a.beginningLetter)
     }
     cursor = (cursor + page.length) % Math.max(1, order.length)
     pages.push(page)
   }
-  return pages
+  const leftOut = o.drawing < 2 || o.activity === 'cvc-vowel' || o.letters.length === ALPHABET.length ? [] : coverLetters(o, pages, order, perPage)
+  return { pages, leftOut }
 }
 
 export function renderPhonics(input) {
@@ -85,13 +127,21 @@ export function renderPhonics(input) {
   } else if (pool.length < perPage) {
     warnings.push(`Only ${pool.length} ${pool.length === 1 ? 'picture fits' : 'pictures fit'} these letters, so the page has fewer questions. Choose more letters for a full page.`)
   }
-  const plan = pool.length ? planPages(o, pool, rand, perPage, theme) : [[]]
+  const { pages: plan, leftOut } = pool.length ? planPages(o, pool, rand, perPage, theme) : { pages: [[]], leftOut: [] }
+  if (leftOut.length) {
+    const none = leftOut.filter((l) => !pool.some((a) => (o.activity === 'circle-ending' ? endLetter(a) : a.beginningLetter) === l))
+    const full = leftOut.filter((l) => !none.includes(l))
+    if (none.length) warnings.push(`There is no picture for ${none.join(', ')} in this activity yet.`)
+    if (full.length) warnings.push(`There was no room for ${full.join(', ')}. Choose fewer letters or more worksheets.${o.activity === 'match-beginning' ? ' Letters that can make the same sound, such as C and K, are never on the same matching page.' : ''}`)
+  }
   const preferred = o.letters.map((l) => l.toLowerCase())
   // Questions (with their answer choices) are fixed once, then drawn on the worksheet and its key.
   const questions = plan.map((items) =>
     items.map((a) => {
       const answer = (o.activity === 'circle-ending' ? endLetter(a) : a.beginningLetter).toLowerCase()
-      const choices = shuffle([answer, ...distractors(answer, preferred, rand)], rand)
+      const never = new Set(o.drawing < 2 ? [] : alsoLetters(a, o.activity === 'circle-ending'))
+      if (o.drawing >= 2 && o.age === 'age-4-5' && o.activity === 'circle-beginning' && VOWELS.includes(answer)) VOWELS.forEach((v) => never.add(v))
+      const choices = shuffle([answer, ...distractors(answer, preferred, rand, never)], rand)
       return { asset: a, answer, choices }
     }),
   )
@@ -117,8 +167,16 @@ export function renderPhonics(input) {
 }
 
 function page(qs, { o, act, layout, colors, theme, key, matchOrder }) {
-  const c = layout.content
+  const names = o.drawing >= 2 && qs.length > 0
+  const c = names ? { ...layout.content, height: layout.content.height - 12 } : layout.content
   const els = []
+  if (names) {
+    // What each picture is meant to be, upside down so children look at the pictures first.
+    const line = `Grown-ups, the pictures are: ${qs.map((q, i) => (o.activity === 'match-beginning' ? q.asset.word : `${i + 1} ${q.asset.word}`)).join(', ')}${o.activity === 'match-beginning' ? ' (top to bottom)' : ''}.`
+    const mx = c.x + c.width / 2
+    const my = c.y + c.height + 9
+    els.push(<g key="names" transform={`rotate(180 ${mx} ${my})`}><Text x={mx} y={my + 3} font={FONTS.body} size={fitSize(line, FONTS.body, c.width, 8, 5.5)} fill={colors.soft} anchor="middle">{line}</Text></g>)
+  }
   const caseOf = (l) => (o.letterCase === 'upper' ? l.toUpperCase() : l)
   if (!qs.length) {
     els.push(<Text key="empty" x={c.x + c.width / 2} y={c.y + 80} font={FONTS.bold} size={14} fill={colors.soft} anchor="middle">Choose more letters to fill this page.</Text>)

@@ -3,7 +3,7 @@
  * deterministic for the same options and seed. Groups being compared never
  * have the same number, so every question has exactly one answer.
  */
-import { themedPictures } from '@/lib/teacher-tools/assets'
+import { countable, themedPictures } from '@/lib/teacher-tools/assets'
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { rng, shuffle } from '@/lib/teacher-tools/random'
@@ -30,7 +30,7 @@ export function renderMoreOrFewer(input) {
   const layout = pageLayout(paper, { nameLine: o.nameLine })
   const rand = rng(o.seed)
   const act = ACTIVITIES[o.activity]
-  const pictures = shuffle(themedPictures('counting', theme.id, 3, o.assets), rand)
+  const pictures = countable(shuffle(themedPictures('counting', theme.id, 3, o.assets), rand), o.drawing)
   const between = (min, max) => min + Math.floor(rand() * (max - min + 1))
   const sheets = []
   let pic = 0

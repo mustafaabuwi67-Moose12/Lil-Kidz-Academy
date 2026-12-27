@@ -8,13 +8,15 @@
  *
  * A published library worksheet links here as #worksheet=LKW-000123 (a public id
  * in the link fragment, which browsers never send to the server). The maker then
- * opens with that worksheet's exact settings and pinned picture library, so it
- * matches the printable; the fragment is removed from the address bar at once.
+ * opens with that worksheet's settings and pinned picture library, drawn with the
+ * newest corrections (lib/teacher-tools/drawing.js), so a corrected page can differ
+ * from an older printable; the fragment is removed from the address bar at once.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import Icon from '@/components/Icon'
 import starts from '@/lib/worksheets/starts.generated.json'
+import { DRAWING, drawingOf } from '@/lib/teacher-tools/drawing'
 import { ASSET_LIBRARY_VERSION } from '@/lib/learning-assets/illustrations.generated'
 import { generatorLoaders } from './generators'
 import OptionsPanel from './OptionsPanel'
@@ -38,8 +40,8 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
       window.history.replaceState(window.history.state, '', window.location.pathname)
       const start = starts[id]
       if (!start || start.tool !== toolId) return false
-      setOptions(g.normalize({ ...g.defaults, ...start.options }))
-      setOrigin({ id, title: start.title, version: start.version })
+      setOptions(g.normalize({ ...g.defaults, ...start.options, drawing: DRAWING }))
+      setOrigin({ id, title: start.title, version: start.version, corrected: drawingOf(start.options) < DRAWING })
       setPageIndex(0)
       return true
     },
@@ -158,8 +160,10 @@ export default function GeneratorStudio({ toolId, toolTitle }) {
         <div className="mb-6 rounded-2xl border-2 border-brand-blue/20 bg-sky-50 p-4 text-sm text-slate-700" role="status">
           <p>
             <strong className="text-ink">Opened from &ldquo;{origin.title}&rdquo;</strong>
-            {origin.version > 1 ? ` (version ${origin.version})` : ''}. It starts with the same pictures and settings as the printable
-            worksheet. Change anything you like.
+            {origin.version > 1 ? ` (version ${origin.version})` : ''}. {origin.corrected
+              ? 'It starts with the settings of the printable worksheet, drawn with our latest corrections, so some details or questions can differ from the printable.'
+              : 'It starts with the same pictures and settings as the printable worksheet.'}{' '}
+            Change anything you like.
           </p>
           {options?.assets && options.assets !== ASSET_LIBRARY_VERSION ? (
             <button

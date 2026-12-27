@@ -16,6 +16,7 @@ import { normalize } from './config'
 import { ACTIVITIES, splitSentence } from './content'
 
 const FIND = { rows: 3, cols: 5 }
+const CAPITAL = 'Write the missing word. Start a sentence with a capital letter.'
 const hasDescender = (w) => /[gjpqy]/.test(w)
 
 export function renderSightWords(input) {
@@ -43,7 +44,7 @@ export function renderSightWords(input) {
 
 function page({ o, act, layout, colors, theme, key }, els) {
   return (
-    <WorksheetPage layout={layout} colors={colors} theme={theme} title={act.title} subtitle={act.subtitle} nameLine={o.nameLine} badge={key ? 'Answer key' : null} label={`Sight word worksheet: ${act.title}${key ? ' (answer key)' : ''}`}>
+    <WorksheetPage layout={layout} colors={colors} theme={theme} title={act.title} subtitle={o.activity === 'sentences' && o.drawing >= 2 ? CAPITAL : act.subtitle} nameLine={o.nameLine} badge={key ? 'Answer key' : null} label={`Sight word worksheet: ${act.title}${key ? ' (answer key)' : ''}`}>
       {els}
     </WorksheetPage>
   )

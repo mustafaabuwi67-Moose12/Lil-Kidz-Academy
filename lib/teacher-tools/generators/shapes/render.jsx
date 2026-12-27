@@ -18,6 +18,8 @@ import { ACTIVITIES, POLYGONS, SHAPE_SETS } from './content'
 
 const ROWS = { 'trace-shapes': 4, 'name-shapes': 5 }
 const GRID = { cols: 4, rows: 4 }
+/** A square is also a rectangle and a rhombus, and a circle an oval, so these are never asked against each other. */
+const ALSO_IS = { square: ['rectangle', 'diamond'], circle: ['oval'] }
 
 export function renderShapes(input) {
   const o = normalize(input)
@@ -45,7 +47,7 @@ export function renderShapes(input) {
     let targets = []
     for (let p = 0; p < o.pages; p++) {
       if (!targets.length) targets = shuffle(set, rand)
-      sheets.push(findSheet(targets.shift(), set, rand))
+      sheets.push(findSheet(targets.shift(), set, rand, o.drawing))
     }
   } else if (o.activity === 'name-shapes') {
     let bag = []
@@ -54,7 +56,7 @@ export function renderShapes(input) {
       for (let i = 0; i < ROWS['name-shapes']; i++) {
         if (!bag.length) bag = shuffle(set, rand)
         const kind = bag.shift()
-        const others = shuffle(set.filter((k) => k !== kind), rand).slice(0, 2)
+        const others = shuffle(set.filter((k) => k !== kind), rand).filter((k) => o.drawing < 2 || !ALSO_IS[kind]?.includes(k)).slice(0, 2)
         qs.push({ kind, choices: shuffle([kind, ...others], rand) })
       }
       sheets.push(qs)
@@ -120,10 +122,10 @@ function tracePage(kinds, ctx) {
 }
 
 /** A mixed group of shapes on a 4 × 4 grid: `target` appears 4–6 times. */
-function findSheet(target, set, rand) {
+function findSheet(target, set, rand, drawing) {
   const cells = GRID.cols * GRID.rows
   const count = 4 + Math.floor(rand() * 3)
-  const others = set.filter((k) => k !== target)
+  const others = set.filter((k) => k !== target && (drawing < 2 || !ALSO_IS[k]?.includes(target)))
   const items = []
   for (let i = 0; i < count; i++) items.push(target)
   let bag = []
