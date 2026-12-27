@@ -53,12 +53,15 @@ function distractors(answer, preferred, rand, never, n = 2) {
   return picked
 }
 
+/** Other names matter less when every letter is used once: "peanut" still says nut, so only different names count. */
+const matchLetters = (a) => (ALSO_CALLED[a.id] || []).filter((name) => !name.includes(a.word)).map((name) => name[0])
+
 /** Can this picture join a matching page? Its letter must be the only one there for its sound and for its other names. */
-function fitsMatch(page, a) {
+function fitsMatch(page, a, names = matchLetters) {
   const l = a.beginningLetter.toLowerCase()
   return page.every((x) => {
     const m = x.beginningLetter.toLowerCase()
-    return m !== l && ![...(SOUND_ALIKE[l] || []), ...alsoLetters(a)].includes(m) && ![...(SOUND_ALIKE[m] || []), ...alsoLetters(x)].includes(l)
+    return m !== l && ![...(SOUND_ALIKE[l] || []), ...names(a)].includes(m) && ![...(SOUND_ALIKE[m] || []), ...names(x)].includes(l)
   })
 }
 
@@ -68,20 +71,21 @@ function fitsMatch(page, a) {
  */
 function coverLetters(o, pages, order, perPage) {
   const letterOf = o.activity === 'circle-ending' ? endLetter : (a) => a.beginningLetter
-  const fits = (page, a) => !page.includes(a) && (o.activity !== 'match-beginning' || fitsMatch(page, a))
+  const fits = (page, a, names) => !page.includes(a) && (o.activity !== 'match-beginning' || fitsMatch(page, a, names))
   const shown = (l) => pages.flat().filter((a) => letterOf(a) === l).length
-  const place = (l) => {
+  const place = (l, names) => {
     for (const a of order.filter((x) => letterOf(x) === l)) {
       for (const page of pages) {
-        if (page.length < perPage && fits(page, a)) return page.push(a)
+        if (page.length < perPage && fits(page, a, names)) return page.push(a)
         for (let i = page.length - 1; i >= 0; i--) {
-          if (shown(letterOf(page[i])) > 1 && fits(page.filter((_, j) => j !== i), a)) return page.splice(i, 1, a)
+          if (shown(letterOf(page[i])) > 1 && fits(page.filter((_, j) => j !== i), a, names)) return page.splice(i, 1, a)
         }
       }
     }
     return null
   }
-  return o.letters.filter((l) => !shown(l) && !place(l))
+  // A chosen letter matters more than another possible name: each letter is used once, so the page still works out.
+  return o.letters.filter((l) => !shown(l) && !place(l) && !place(l, () => []))
 }
 
 /** Choose the pictures for each page (no repeats on a page; distinct letters for matching). */

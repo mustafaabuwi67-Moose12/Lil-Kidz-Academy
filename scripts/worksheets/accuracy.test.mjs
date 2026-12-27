@@ -169,15 +169,19 @@ const sameSound = (a, b) => a === b || (e.SOUND_ALIKE[a] || []).includes(b) || (
 const other = (id, ending) => (e.ALSO_CALLED[id] || []).map((n) => (ending ? n.slice(-1) : n[0]))
 const GROUPS = ['CKST', 'CDGHP', 'AEIOU', 'BDP', 'MNRS', 'GJ', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'KQC', 'LMTW'].map((g) => [...g])
 
-test('matching pages: no two letters for one sound, and no picture whose other name fits another letter', () => {
+test('matching pages: no two letters for one sound; another name fits another letter only when a chosen letter needs it', () => {
   for (const letters of GROUPS) {
     for (const seed of seeds(120)) {
-      for (const p of sheets(draw('phonics', { activity: 'match-beginning', letters, seed, pages: 2, letterCase: 'lower' }))) {
+      const all = sheets(draw('phonics', { activity: 'match-beginning', letters, seed, pages: 2, letterCase: 'lower' }))
+      const times = (x) => all.flatMap((p) => p.leaves).filter((l) => l.type === 'HandWord' && l.props.text === x).length
+      for (const p of all) {
         const on = p.leaves.filter((l) => l.type === 'HandWord').map((l) => l.props.text)
         on.forEach((a, i) => on.forEach((b, j) => i !== j && assert.ok(!sameSound(a, b), `${letters.join('')} seed ${seed}: ${on}`)))
         for (const l of p.leaves.filter((x) => x.type === 'Illustration')) {
-          const own = e.libraryAssets.find((a) => a.id === l.props.id).beginningLetter.toLowerCase()
-          for (const o of other(l.props.id)) if (o !== own) assert.ok(!on.includes(o), `${l.props.id}: ${on}`)
+          const { beginningLetter, word } = e.libraryAssets.find((a) => a.id === l.props.id)
+          const own = beginningLetter.toLowerCase()
+          const names = (e.ALSO_CALLED[l.props.id] || []).filter((n) => !n.includes(word) && n[0] !== own && on.includes(n[0]))
+          if (names.length) assert.ok(letters.length < 26 && Math.min(times(own), ...names.map((n) => times(n[0]))) === 1, `${l.props.id}: ${on}`)
         }
       }
     }
