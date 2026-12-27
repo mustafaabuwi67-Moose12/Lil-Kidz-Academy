@@ -9,10 +9,11 @@
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { chunk, rng, shuffle } from '@/lib/teacher-tools/random'
-import { AnswerText, handWidth, HandWord, WriteBox } from '@/lib/teacher-tools/render/activities'
+import { AnswerText, fadeVariant, handWidth, HandWord, WriteBox } from '@/lib/teacher-tools/render/activities'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
 import { pageLayout, WorksheetPage } from '@/lib/teacher-tools/render/page'
 import { GuideLines, Letter, StrokeHints, Text } from '@/lib/teacher-tools/render/primitives'
+import { StrokeGuide } from '@/lib/teacher-tools/render/stroke-guide'
 import { FONTS } from '@/lib/teacher-tools/render/text'
 import { getTheme } from '@/lib/teacher-tools/themes'
 import { normalize } from './config'
@@ -58,7 +59,7 @@ export function renderNumberTracing(input) {
       const starts = shuffle(Array.from({ length: r.max - 5 - r.min + 1 }, (_, k) => r.min + k), rand)
       for (let i = 0; i < n; i++) {
         const start = starts[i % starts.length]
-        qs.push({ start, length: 6, blanks: freshBlanks(start, [0, 1, 2, 3, 4, 5], 2) })
+        qs.push({ start, length: 6, blanks: freshBlanks(start, o.drawing < 2 ? [0, 1, 2, 3, 4, 5] : [1, 2, 3, 4, 5], 2) })
       }
     } else if (o.activity === 'before-after') {
       const mids = shuffle(Array.from({ length: r.max - r.min - 1 }, (_, k) => r.min + 1 + k), rand)
@@ -98,20 +99,23 @@ function tracePage(nums, ctx) {
     const text = String(n)
     els.push(<GuideLines key={`g${i}`} x={c.x} y={top} width={c.width} cap={cap} colors={colors} />)
     const s = cap / 100
+    const guide = []
     let gx = c.x + 10
     ;[...text].forEach((d, k) => {
       const g = getGlyph(d, o.handwriting)
       els.push(<Letter key={`r${i}-m${k}`} glyph={g} x={gx} y={top} cap={cap} variant="model" colors={colors} weight={1.05} />)
-      els.push(<StrokeHints key={`r${i}-h${k}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+      guide.push({ glyph: g, x: (gx - c.x - 10) / s })
+      if (o.drawing < 2) els.push(<StrokeHints key={`r${i}-h${k}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
       gx += g.width * s + 36 * s
     })
+    if (o.drawing >= 2) els.push(<StrokeGuide key={`r${i}-h`} items={guide} x={c.x + 10} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
     const nw = handWidth(text, cap, o.handwriting)
     const startX = c.x + 10 + nw + 30
     els.push(<line key={`sep${i}`} x1={startX - 15} x2={startX - 15} y1={top - 6} y2={top + cap + 6} stroke={colors.faint} strokeWidth={1.2} />)
     const step = Math.max(cap * 0.62, 24)
     const per = Math.max(1, Math.floor((c.x + c.width - 8 - startX + step) / (nw + step)))
     for (let j = 0; j < per; j++) {
-      const variant = j < 3 ? 'trace' : j < 4 ? 'faint' : j < 5 ? 'start' : 'blank'
+      const variant = o.drawing >= 2 && per < 6 ? fadeVariant(j, per) : j < 3 ? 'trace' : j < 4 ? 'faint' : j < 5 ? 'start' : 'blank'
       els.push(<HandWord key={`r${i}-t${j}`} text={text} x={startX + j * (nw + step)} y={top} cap={cap} colors={colors} style={o.handwriting} variant={variant} />)
     }
   })

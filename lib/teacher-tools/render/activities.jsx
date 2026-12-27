@@ -28,6 +28,15 @@ export function HandWord({ text, x, y, cap, colors, style, variant = 'model', we
   )
 }
 
+/** The i-th of n places in a "trace, then write" row: dotted, lighter, a start dot, then space. Never without the last two. */
+export function fadeVariant(i, n) {
+  const traced = Math.max(1, Math.min(2, n - 3))
+  const faint = Math.max(0, Math.min(2, n - traced - (n > 4 ? 1 : 2)))
+  if (n === 1 || i < traced) return 'trace'
+  if (i < traced + faint) return 'faint'
+  return i === traced + faint ? 'start' : 'blank'
+}
+
 /** A rounded box with handwriting lines inside, for writing an answer. */
 export function WriteBox({ x, y, width, height, colors, cap, descender = false }) {
   const k = cap || Math.min(height * 0.5, 44)

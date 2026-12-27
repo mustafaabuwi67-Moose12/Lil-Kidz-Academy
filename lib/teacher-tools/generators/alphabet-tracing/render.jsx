@@ -3,11 +3,14 @@
  * same function serves the preview, the PDF, printing and future batch tools.
  */
 import { assetsAt } from '@/lib/teacher-tools/assets'
+import { DRAWING } from '@/lib/teacher-tools/drawing'
 import { getGlyph, layoutWord, SPACE } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
+import { fadeVariant } from '@/lib/teacher-tools/render/activities'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
 import { pageLayout, WorksheetPage } from '@/lib/teacher-tools/render/page'
 import { GuideLines, Illustration, Letter, StrokeHints, Text } from '@/lib/teacher-tools/render/primitives'
+import { StrokeGuide } from '@/lib/teacher-tools/render/stroke-guide'
 import { FONTS, fitSize, textWidth } from '@/lib/teacher-tools/render/text'
 import { getTheme } from '@/lib/teacher-tools/themes'
 import { normalize, SIZES } from './config'
@@ -16,8 +19,9 @@ import { ENDING_SOUND_LETTERS, LETTER_WORDS } from './content'
 const DESCENDERS = new Set(['g', 'j', 'p', 'q', 'y'])
 
 /** The picture for a letter: one made for the theme if the library has it, otherwise a classic one. */
-export function pictureFor(letter, themeId, version) {
-  const libraryAssets = assetsAt(version)
+export function pictureFor(letter, themeId, version, drawing = DRAWING) {
+  // Acorn starts with a long a, so it cannot teach "A is for" next to apple and ant.
+  const libraryAssets = assetsAt(version).filter((a) => drawing < 2 || a.id !== 'acorn')
   const candidates = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture') && !a.blend)
   const withBlend = libraryAssets.filter((a) => a.beginningLetter === letter && a.usableFor.includes('letter-picture'))
   return (
@@ -36,9 +40,11 @@ function subtitleFor(o, bw) {
 }
 
 /** Which way to draw each letter in a practice row. */
-function variantFor(difficulty, rowIndexInSection, i) {
+function variantFor(difficulty, rowIndexInSection, i, { drawing, rows, n }) {
   if (difficulty === 'trace') return 'trace'
   if (difficulty === 'write') return i === 0 ? 'model' : 'blank'
+  // "Trace, then write your own": a letter's only row fades too, and every fading row ends with room to write.
+  if (drawing >= 2 && (rows === 1 || rowIndexInSection > 0)) return fadeVariant(i, n)
   if (rowIndexInSection === 0) return 'trace'
   if (i < 2) return 'trace'
   if (i < 4) return 'faint'
@@ -66,7 +72,7 @@ function letterPage(L, o, { theme, colors, layout, warnings, fit }) {
   const title = `Letter ${forms.join(' ')}`
   const c = layout.content
   const bw = colors.mode === 'bw'
-  const picture = o.showPicture ? pictureFor(L, theme.id, o.assets) : null
+  const picture = o.showPicture ? pictureFor(L, theme.id, o.assets, o.drawing) : null
   const words = LETTER_WORDS[L]
   const word = picture ? picture.word : words[0]
   const els = []
@@ -90,12 +96,16 @@ function letterPage(L, o, { theme, colors, layout, warnings, fit }) {
   const guideW = leftW - 28
   const heroTop = c.y + topPad
   els.push(<GuideLines key="hg" x={guideX} y={heroTop} width={guideW} cap={heroCap} colors={colors} descender={heroDesc} />)
-  let hx = c.x + (leftW - modelW) / 2
+  const heroX = c.x + (leftW - modelW) / 2
+  const guide = []
+  let hx = heroX
   heroGlyphs.forEach((g, i) => {
     els.push(<Letter key={`hm${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} variant="model" colors={colors} weight={1.05} />)
-    if (o.showArrows) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
+    guide.push({ glyph: g, x: (hx - heroX) / hs })
+    if (o.showArrows && o.drawing < 2) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
     hx += g.width * hs + gap
   })
+  if (o.showArrows && o.drawing >= 2) els.push(<StrokeGuide key="hh" items={guide} x={heroX} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
 
   const lead = o.letterCase === 'lower' ? l : L
   if (picture) {
@@ -169,7 +179,7 @@ function letterPage(L, o, { theme, colors, layout, warnings, fit }) {
       const y = y0 + r * rowH
       els.push(<GuideLines key={`g${r}`} x={c.x} y={y} width={c.width} cap={cap} colors={colors} descender={rowsDesc} />)
       for (let i = 0; i < n; i++) {
-        const variant = variantFor(o.difficulty, k, i)
+        const variant = variantFor(o.difficulty, k, i, { drawing: o.drawing, rows: sectionSizes[fi], n })
         const x = c.x + padX + spare / 2 + i * (gw + step)
         els.push(<Letter key={`l${r}-${i}`} glyph={g} x={x} y={y} cap={cap} variant={variant} colors={colors} />)
       }

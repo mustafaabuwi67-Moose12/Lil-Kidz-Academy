@@ -5,6 +5,7 @@ import GameCard from '@/components/games/GameCard'
 import { publishedGames, toCardGame } from '@/lib/gameCatalog'
 import { pageMetadata } from '@/lib/seo'
 import { site } from '@/lib/site'
+import { DRAWING, drawingOf } from '@/lib/teacher-tools/drawing'
 import { jsonLd } from '@/lib/teacher-tools/seo-content'
 import {
   ageRangeLabel,
@@ -47,6 +48,7 @@ export default function WorksheetPage({ params }) {
   const url = `${site.domain}/worksheets/${w.slug}`
   const out = w.output
   const tool = w.toolInfo
+  const corrected = drawingOf(w.options) < DRAWING // the maker draws this page with later corrections
   const related = relatedWorksheets(w)
   // Only published games are ever linked.
   const games = publishedGames.filter((g) => tool.gameCategories.includes(g.category)).slice(0, 3).map(toCardGame)
@@ -220,7 +222,7 @@ export default function WorksheetPage({ params }) {
             <div className="card">
               <h2 className="heading-3">Make your own version</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Open this worksheet in the free {tool.shortTitle} maker. It starts exactly like the printable, then you can choose{' '}
+                Open this worksheet in the free {tool.shortTitle} maker. It starts with the settings of the printable{corrected ? ', drawn with our latest corrections' : ''}. Then you can choose{' '}
                 {CUSTOMIZE[tool.id]}, a theme and a level. It runs in your browser.
               </p>
               <Link href={`/teacher-tools/${tool.slug}#worksheet=${w.id}`} className="text-link mt-3 inline-block text-sm">

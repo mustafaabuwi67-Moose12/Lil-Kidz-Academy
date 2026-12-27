@@ -21,7 +21,7 @@ import { SETS, SIGHT_WORDS } from './content'
 function cardsFor(o, theme) {
   switch (o.set) {
     case 'letters':
-      return o.letters.map((L) => ({ key: L, kind: 'letter', letter: L, picture: pictureFor(L, theme.id, o.assets) }))
+      return o.letters.map((L) => ({ key: L, kind: 'letter', letter: L, picture: pictureFor(L, theme.id, o.assets, o.drawing) }))
     case 'uppercase':
       return o.letters.map((L) => ({ key: L, kind: 'glyphs', text: L }))
     case 'lowercase':

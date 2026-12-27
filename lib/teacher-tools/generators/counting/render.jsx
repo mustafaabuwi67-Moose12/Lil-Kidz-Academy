@@ -2,14 +2,16 @@
  * Counting & Numbers: options -> worksheet pages (+ answer keys). Pure and
  * deterministic for the same options and seed.
  */
-import { themedPictures } from '@/lib/teacher-tools/assets'
+import { countable, themedPictures } from '@/lib/teacher-tools/assets'
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
+import { countedWord } from '@/lib/teacher-tools/picture-names'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { rng, shuffle } from '@/lib/teacher-tools/random'
 import { AnswerText, GlyphChoices, handWidth, HandWord, PictureGroup, TenFrame, WriteBox } from '@/lib/teacher-tools/render/activities'
 import { colorsFor } from '@/lib/teacher-tools/render/colors'
 import { pageLayout, WorksheetPage } from '@/lib/teacher-tools/render/page'
 import { GuideLines, Letter, StrokeHints, Text } from '@/lib/teacher-tools/render/primitives'
+import { StrokeGuide } from '@/lib/teacher-tools/render/stroke-guide'
 import { FONTS, fitSize } from '@/lib/teacher-tools/render/text'
 import { getTheme } from '@/lib/teacher-tools/themes'
 import { normalize } from './config'
@@ -28,7 +30,7 @@ export function renderCounting(input) {
   const colors = colorsFor(o.mode, theme)
   const layout = pageLayout(paper, { nameLine: o.nameLine })
   const rand = rng(o.seed)
-  const pictures = shuffle(themedPictures('counting', theme.id, 3, o.assets), rand)
+  const pictures = countable(shuffle(themedPictures('counting', theme.id, 3, o.assets), rand), o.drawing)
   const warnings = []
   const pages = []
 
@@ -71,13 +73,21 @@ function activityPage(qs, { o, act, layout, colors, theme, key }) {
     const gap = 12
     const full = PER_PAGE['count-circle'][o.perPage]
     const h = (c.height - gap * (full - 1)) / full
+    // Two-digit choices need room, or "13 12 14" reads as 131214: a wider side, smaller numbers and a box around each.
+    const widest = Math.max(...qs.flatMap((q) => q.choices.map((n) => handWidth(String(n), 1, o.handwriting))))
+    const roomy = o.drawing >= 2 && qs.some((q) => q.choices.some((n) => n > 9))
+    const picW = c.width * (roomy ? 0.54 : 0.62)
+    const slot = (c.width - picW - 12) / 3
+    const cap = Math.min(44, h * 0.4, roomy ? slot / (widest + 0.8) : Infinity)
     qs.forEach((q, i) => {
       const y = c.y + i * (h + gap)
       els.push(<rect key={`r${i}`} x={c.x} y={y} width={c.width} height={h} rx={14} fill="#FFFFFF" stroke={colors.faint} strokeWidth={1.2} />)
-      const picW = c.width * 0.62
       els.push(<PictureGroup key={`g${i}`} id={q.picture.id} count={q.n} x={c.x + 14} y={y + 10} width={picW - 20} height={h - 20} mode={colors.mode} maxSize={62} />)
       els.push(<line key={`s${i}`} x1={c.x + picW} x2={c.x + picW} y1={y + 12} y2={y + h - 12} stroke={colors.faint} strokeWidth={1} />)
-      const cap = Math.min(44, h * 0.4)
+      if (roomy) {
+        const boxH = cap * 1.9
+        q.choices.forEach((_, j) => els.push(<rect key={`cb${i}-${j}`} x={c.x + picW + 6 + slot * j + 3} y={y + (h - boxH) / 2} width={slot - 6} height={boxH} rx={12} fill={colors.mode === 'bw' ? '#FFFFFF' : '#F8FAFE'} stroke={colors.line} strokeWidth={1.2} />))
+      }
       els.push(<GlyphChoices key={`c${i}`} items={q.choices.map(String)} answer={String(q.n)} showAnswer={key} x={c.x + picW + 6} top={y + (h - cap) / 2} width={c.width - picW - 12} cap={cap} colors={colors} style={o.handwriting} getGlyph={getGlyph} />)
     })
   } else {
@@ -146,13 +156,16 @@ function practicePage(n, picture, { o, layout, colors, theme }) {
   els.push(<GuideLines key="hg" x={c.x + 14} y={top} width={leftW - 28} cap={cap} colors={colors} />)
   const gx0 = c.x + (leftW - handWidth(text, cap, o.handwriting)) / 2
   const s = cap / 100
+  const guide = []
   let gx = gx0
   ;[...text].forEach((d, i) => {
     const g = getGlyph(d, o.handwriting)
     els.push(<Letter key={`hm${i}`} glyph={g} x={gx} y={top} cap={cap} variant="model" colors={colors} weight={1.05} />)
-    els.push(<StrokeHints key={`hh${i}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+    guide.push({ glyph: g, x: (gx - gx0) / s })
+    if (o.drawing < 2) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
     gx += g.width * s + 36 * s
   })
+  if (o.drawing >= 2) els.push(<StrokeGuide key="hh" items={guide} x={gx0} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
   els.push(<Text key="wl" x={rx + 14} y={c.y + 22} font={FONTS.bold} size={11} fill={colors.soft}>Trace the word:</Text>)
   const wcap = Math.min(46, ((rw - 30) / handWidth(word, 100, o.handwriting)) * 100)
   const desc = /[gjpqy]/.test(word)
@@ -171,7 +184,7 @@ function practicePage(n, picture, { o, layout, colors, theme }) {
   for (let f = 0; f < frames; f++) els.push(<TenFrame key={`tf${f}`} x={c.x + 4} y={midY + 24 + f * (cell * 2 + 6)} cell={cell} filled={0} colors={colors} />)
   const px = c.x + fw + 10
   const pw = c.width - fw - 10
-  const label2 = n === 0 ? 'Zero means none.' : `Count ${n} ${n === 1 ? picture.word : plural(picture.word)}.`
+  const label2 = n === 0 ? 'Zero means none.' : `Count ${n} ${countedWord(picture.word, n)}.`
   els.push(<Text key="pl" x={px} y={midY + 12} font={FONTS.title} size={fitSize(label2, FONTS.title, pw, 13, 9)} fill={colors.ink}>{label2}</Text>)
   els.push(<rect key="pb" x={px} y={midY + 22} width={pw} height={midH - 22} rx={12} fill="#FFFFFF" stroke={colors.faint} strokeWidth={1} />)
   if (n > 0) els.push(<PictureGroup key="pg" id={picture.id} count={n} x={px + 8} y={midY + 28} width={pw - 16} height={midH - 34} mode={colors.mode} maxSize={56} />)
@@ -200,15 +213,4 @@ function practicePage(n, picture, { o, layout, colors, theme }) {
       {els}
     </WorksheetPage>
   )
-}
-
-function plural(word) {
-  if (word === 'jellyfish' || word === 'fish') return word
-  if (word === 'mouse') return 'mice'
-  if (word === 'octopus') return 'octopuses'
-  if (/(s|x|ch|sh)$/.test(word)) return `${word}es`
-  if (/[^aeiou]y$/.test(word)) return `${word.slice(0, -1)}ies`
-  if (word === 'leaf') return 'leaves'
-  if (word === 'tomato' || word === 'volcano') return `${word}es`
-  return `${word}s`
 }

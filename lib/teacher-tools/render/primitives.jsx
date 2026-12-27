@@ -45,11 +45,11 @@ export function Letter({ glyph, x, y, cap, variant = 'trace', colors, weight = 1
     if (variant === 'start') return
     if (st.dot) {
       const fill = variant === 'model' || variant === 'model-start' ? colors.ink : variant === 'faint' ? colors.faint : colors.trace
-      parts.push(<circle key={`d${i}`} cx={st.start[0]} cy={st.start[1]} r={variant === 'model' || variant === 'model-start' ? 6.5 * weight : 5.5} fill={fill} />)
+      parts.push(<circle key={`d${i}`} cx={st.start[0]} cy={st.start[1]} r={(variant === 'model' || variant === 'model-start' ? 6.5 * weight : 5.5) * (st.mark ? 0.85 : 1)} fill={fill} />)
       return
     }
     if (variant === 'model' || variant === 'model-start') {
-      parts.push(<path key={`s${i}`} d={st.d} fill="none" stroke={colors.ink} strokeWidth={8.5 * weight} strokeLinecap="round" strokeLinejoin="round" />)
+      parts.push(<path key={`s${i}`} d={st.d} fill="none" stroke={colors.ink} strokeWidth={8.5 * weight * (st.mark ? 0.85 : 1)} strokeLinecap="round" strokeLinejoin="round" />)
     } else {
       parts.push(
         <path
@@ -57,17 +57,17 @@ export function Letter({ glyph, x, y, cap, variant = 'trace', colors, weight = 1
           d={st.d}
           fill="none"
           stroke={variant === 'faint' ? colors.faint : colors.trace}
-          strokeWidth={6.2}
+          strokeWidth={st.mark ? 5 : 6.2}
           strokeLinecap="round"
           strokeLinejoin="round"
-          strokeDasharray="0.01 11.5"
+          strokeDasharray={st.mark ? '0.01 8' : '0.01 11.5'}
         />,
       )
     }
   })
   if (variant === 'trace' || variant === 'faint' || variant === 'start' || variant === 'model-start') {
     const starts = variant === 'start' ? glyph.strokes.slice(0, 1) : glyph.strokes.filter((st) => !st.dot)
-    starts.forEach((st, i) => parts.push(<circle key={`p${i}`} cx={st.start[0]} cy={st.start[1]} r={startR} fill={colors.start} />))
+    starts.forEach((st, i) => parts.push(<circle key={`p${i}`} cx={st.start[0]} cy={st.start[1]} r={st.mark ? 4.5 : startR} fill={colors.start} />))
   }
   return <g transform={`translate(${x} ${y}) scale(${s})`}>{parts}</g>
 }
