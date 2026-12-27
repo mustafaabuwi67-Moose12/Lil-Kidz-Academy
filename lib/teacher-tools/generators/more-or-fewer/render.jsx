@@ -15,6 +15,7 @@ import { Text } from '@/lib/teacher-tools/render/primitives'
 import { FONTS } from '@/lib/teacher-tools/render/text'
 import { getTheme } from '@/lib/teacher-tools/themes'
 import { normalize } from './config'
+import { challengePairs } from './challenge'
 import { ACTIVITIES, GROUP_RANGES, NUMBER_RANGES } from './content'
 
 const GROUP_ROWS = 4
@@ -55,6 +56,8 @@ export function renderMoreOrFewer(input) {
         const options = shuffle([n, ...others], rand)
         qs.push({ picture: pictures[pic++ % pictures.length].id, n, options, answer: String(options.indexOf(n)) })
       }
+    } else if (o.numberLevel === 'challenge') {
+      for (const items of challengePairs(rand, o.activity === 'number-more')) qs.push({ items, answer: o.activity === 'number-more' ? Math.max(...items) : Math.min(...items) })
     } else {
       const r = NUMBER_RANGES[o.numberRange]
       const used = new Set() // the same two numbers appear once on a page, in either order
