@@ -3,6 +3,7 @@
  * deterministic for the same options and seed.
  */
 import { countable, themedPictures } from '@/lib/teacher-tools/assets'
+import { newStrokeNumbers } from '@/lib/teacher-tools/drawing'
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
 import { countedWord } from '@/lib/teacher-tools/picture-names'
 import { getPaper } from '@/lib/teacher-tools/paper'
@@ -162,10 +163,10 @@ function practicePage(n, picture, { o, layout, colors, theme }) {
     const g = getGlyph(d, o.handwriting)
     els.push(<Letter key={`hm${i}`} glyph={g} x={gx} y={top} cap={cap} variant="model" colors={colors} weight={1.05} />)
     guide.push({ glyph: g, x: (gx - gx0) / s })
-    if (o.drawing < 2) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+    if (!newStrokeNumbers(o.drawing)) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
     gx += g.width * s + 36 * s
   })
-  if (o.drawing >= 2) els.push(<StrokeGuide key="hh" items={guide} x={gx0} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+  if (newStrokeNumbers(o.drawing)) els.push(<StrokeGuide key="hh" items={guide} x={gx0} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
   els.push(<Text key="wl" x={rx + 14} y={c.y + 22} font={FONTS.bold} size={11} fill={colors.soft}>Trace the word:</Text>)
   const wcap = Math.min(46, ((rw - 30) / handWidth(word, 100, o.handwriting)) * 100)
   const desc = /[gjpqy]/.test(word)

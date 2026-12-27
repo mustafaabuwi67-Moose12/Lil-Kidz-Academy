@@ -3,7 +3,7 @@
  * same function serves the preview, the PDF, printing and future batch tools.
  */
 import { assetsAt } from '@/lib/teacher-tools/assets'
-import { DRAWING } from '@/lib/teacher-tools/drawing'
+import { DRAWING, newStrokeNumbers } from '@/lib/teacher-tools/drawing'
 import { getGlyph, layoutWord, SPACE } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { fadeVariant } from '@/lib/teacher-tools/render/activities'
@@ -102,10 +102,10 @@ function letterPage(L, o, { theme, colors, layout, warnings, fit }) {
   heroGlyphs.forEach((g, i) => {
     els.push(<Letter key={`hm${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} variant="model" colors={colors} weight={1.05} />)
     guide.push({ glyph: g, x: (hx - heroX) / hs })
-    if (o.showArrows && o.drawing < 2) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
+    if (o.showArrows && !newStrokeNumbers(o.drawing)) els.push(<StrokeHints key={`hh${i}`} glyph={g} x={hx} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
     hx += g.width * hs + gap
   })
-  if (o.showArrows && o.drawing >= 2) els.push(<StrokeGuide key="hh" items={guide} x={heroX} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
+  if (o.showArrows && newStrokeNumbers(o.drawing)) els.push(<StrokeGuide key="hh" items={guide} x={heroX} y={heroTop} cap={heroCap} colors={colors} titleFont={FONTS.title} />)
 
   const lead = o.letterCase === 'lower' ? l : L
   if (picture) {

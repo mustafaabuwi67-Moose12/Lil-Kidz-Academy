@@ -94,12 +94,14 @@ test('the same check fails the first edition of the numbers (a, g, q, I, T, m an
   assert.equal(bad.join(''), 'AEFHIKMQRTabdefghmnpqrtx')
 })
 
-test('the pages use the checked numbers, and a published record without options.drawing keeps the old ones', () => {
+test('the new stroke numbers wait for a teacher: no page uses them yet, in the tools or on a record', () => {
   const types = (tool, options) => draw(tool, options).pages.flatMap((p) => p.leaves.map((l) => l.type))
+  assert.equal(e.newStrokeNumbers(e.DRAWING), false)
   for (const [tool, options] of [['alphabet-tracing', { letters: ['A'] }], ['counting', { numbers: ['14'] }], ['number-tracing', {}]]) {
-    assert.ok(types(tool, options).includes('StrokeGuide') && !types(tool, options).includes('StrokeHints'), tool)
-    assert.ok(types(tool, { ...options, assets: '0.6.0' }).includes('StrokeHints'), `${tool} record`)
-    assert.ok(types(tool, { ...options, assets: '0.6.0', drawing: 2 }).includes('StrokeGuide'), `${tool} reissued`)
+    for (const more of [{}, { assets: '0.6.0' }, { assets: '0.6.0', drawing: 2 }]) {
+      const t = types(tool, { ...options, ...more })
+      assert.ok(t.includes('StrokeHints') && !t.includes('StrokeGuide'), `${tool} ${JSON.stringify(more)}`)
+    }
   }
   const [w] = loadLibrary().worksheets
   assert.match(validate({ worksheets: [{ ...w, options: { ...w.options, drawing: 99 } }] }).join(), /options.drawing/)

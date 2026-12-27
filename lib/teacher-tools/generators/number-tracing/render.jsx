@@ -6,6 +6,7 @@
  * where each number sits (q<i>-s<j> shown, q<i>-b<j> blank, q<i>-a<j> answer),
  * so the Worksheet Factory can check that every run counts up by one.
  */
+import { newStrokeNumbers } from '@/lib/teacher-tools/drawing'
 import { getGlyph } from '@/lib/teacher-tools/handwriting'
 import { getPaper } from '@/lib/teacher-tools/paper'
 import { chunk, rng, shuffle } from '@/lib/teacher-tools/random'
@@ -105,10 +106,10 @@ function tracePage(nums, ctx) {
       const g = getGlyph(d, o.handwriting)
       els.push(<Letter key={`r${i}-m${k}`} glyph={g} x={gx} y={top} cap={cap} variant="model" colors={colors} weight={1.05} />)
       guide.push({ glyph: g, x: (gx - c.x - 10) / s })
-      if (o.drawing < 2) els.push(<StrokeHints key={`r${i}-h${k}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+      if (!newStrokeNumbers(o.drawing)) els.push(<StrokeHints key={`r${i}-h${k}`} glyph={g} x={gx} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
       gx += g.width * s + 36 * s
     })
-    if (o.drawing >= 2) els.push(<StrokeGuide key={`r${i}-h`} items={guide} x={c.x + 10} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
+    if (newStrokeNumbers(o.drawing)) els.push(<StrokeGuide key={`r${i}-h`} items={guide} x={c.x + 10} y={top} cap={cap} colors={colors} titleFont={FONTS.title} />)
     const nw = handWidth(text, cap, o.handwriting)
     const startX = c.x + 10 + nw + 30
     els.push(<line key={`sep${i}`} x1={startX - 15} x2={startX - 15} y1={top - 6} y2={top + cap + 6} stroke={colors.faint} strokeWidth={1.2} />)
