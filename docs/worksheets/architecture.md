@@ -25,6 +25,7 @@ in the private `lka-worksheet-factory` repository (Stage 3b).
 
 - Permanent ids `LKW-000123`; unique ids, slugs, titles, file names and recipes.
 - No name worksheets and no names in options (names are only ever typed into the Name Tracing tool, on the family's device).
+- Only makers in `LIBRARY_TOOLS` (`lib/worksheets/taxonomy.js`) are accepted; `npm run worksheets:test` checks that each one is live and complete.
 - Taxonomy values must exist; theme must match the recipe.
 - Real page content: summary 80–320 characters, objective, 3+ steps, 2+ tips, SEO title ≤ 70, description 70–160.
 - Duplicate wording: any two pages sharing more than 35% of their 4-word phrases fail.
