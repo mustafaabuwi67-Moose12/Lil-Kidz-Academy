@@ -57,12 +57,14 @@ export function renderMoreOrFewer(input) {
       }
     } else {
       const r = NUMBER_RANGES[o.numberRange]
+      const used = new Set() // the same two numbers appear once on a page, in either order
       for (let i = 0; i < NUMBER_PAIRS; i++) {
         let a, b
         do {
           a = between(r.min, r.max)
           b = between(r.min, r.max)
-        } while (a === b)
+        } while (a === b || used.has(`${Math.min(a, b)}-${Math.max(a, b)}`))
+        used.add(`${Math.min(a, b)}-${Math.max(a, b)}`)
         qs.push({ items: [a, b], answer: o.activity === 'number-more' ? Math.max(a, b) : Math.min(a, b) })
       }
     }

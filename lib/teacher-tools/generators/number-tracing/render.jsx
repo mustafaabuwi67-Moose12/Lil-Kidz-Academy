@@ -42,22 +42,32 @@ export function renderNumberTracing(input) {
   const sheets = []
   for (let p = 0; p < o.pages; p++) {
     const qs = []
+    // No question appears twice on a page: blanks that would repeat one are drawn again.
+    const used = new Set()
+    const freshBlanks = (start, places, count) => {
+      let blanks
+      for (let k = 0; k < 40; k++) {
+        blanks = shuffle(places, rand).slice(0, count).sort((a, b) => a - b)
+        if (!used.has(`${start}:${blanks}`)) break
+      }
+      used.add(`${start}:${blanks}`)
+      return blanks
+    }
     const n = PER_PAGE[o.activity]
     if (o.activity === 'missing-numbers') {
       const starts = shuffle(Array.from({ length: r.max - 5 - r.min + 1 }, (_, k) => r.min + k), rand)
       for (let i = 0; i < n; i++) {
         const start = starts[i % starts.length]
-        const blanks = shuffle([0, 1, 2, 3, 4, 5], rand).slice(0, 2).sort((a, b) => a - b)
-        qs.push({ start, length: 6, blanks })
+        qs.push({ start, length: 6, blanks: freshBlanks(start, [0, 1, 2, 3, 4, 5], 2) })
       }
     } else if (o.activity === 'before-after') {
       const mids = shuffle(Array.from({ length: r.max - r.min - 1 }, (_, k) => r.min + 1 + k), rand)
-      for (let i = 0; i < n; i++) qs.push({ start: mids[i % mids.length] - 1, length: 3, blanks: [0, 2] })
+      // To 10 there are only nine such questions, so that page has eight larger rows of two.
+      for (let i = 0; i < Math.min(n, mids.length - (mids.length % 2)); i++) qs.push({ start: mids[i] - 1, length: 3, blanks: [0, 2] })
     } else {
       for (let i = 0; i < n; i++) {
         const start = r.max === 10 ? 0 : between(0, 10)
-        const blanks = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], rand).slice(0, 3).sort((a, b) => a - b)
-        qs.push({ start, length: 11, blanks })
+        qs.push({ start, length: 11, blanks: freshBlanks(start, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 3) })
       }
     }
     sheets.push(qs)
@@ -142,7 +152,7 @@ function beforeAfterPage(qs, ctx) {
   const { layout, colors } = ctx
   const c = layout.content
   const cols = 2
-  const rows = PER_PAGE['before-after'] / cols
+  const rows = Math.ceil(qs.length / cols)
   const gap = 10
   const w = (c.width - 16) / cols
   const h = (c.height - gap * (rows - 1)) / rows
