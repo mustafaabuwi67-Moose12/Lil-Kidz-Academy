@@ -77,6 +77,43 @@ const teacherToolsCsp = [
   "frame-ancestors 'self'",
 ].join('; ')
 
+/** A website module without imports, loaded in this file's format. */
+const loadModule = (rel) => import(`data:text/javascript,${encodeURIComponent(fs.readFileSync(path.join(__dirname, rel), 'utf8'))}`)
+const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
+
+/**
+ * Coloring Pages and Learn to Draw (docs/creative/architecture.md).
+ *
+ * Their page files end in .coloring.js and .lessons.js. A closed section's ending is not
+ * registered, so its pages are not in the build at all: a real 404. The same goes for the
+ * route that shows private preview files (.preview.js) and the picture sitemap (.creative.js).
+ */
+async function creativeSetup() {
+  const { MIN_SECTION, previewDir, sectionOpen, SECTIONS } = await loadModule('lib/creative/rules.js')
+  const library = readJson(path.join(__dirname, 'content', 'creative', 'library.json'))
+  const dir = previewDir(process.env)
+  if (process.env.LKA_CREATIVE_PREVIEW_DIR && !dir) console.warn('[creative] Preview artwork is ignored here: it is only for a private computer.')
+  if (dir && !process.env.NEXT_DIST_DIR) throw new Error('A private preview must not be built into .next. Use: npm run creative:preview')
+  const drafts = dir ? readJson(path.join(dir, 'library.json')) : null
+  const all = Object.values(SECTIONS)
+  const open = all.filter((s) => sectionOpen(library, s.id))
+  const shown = all.filter((s) => open.includes(s) || (drafts && sectionOpen(drafts, s.id, { preview: true })))
+  if (dir) console.warn(`[creative] PRIVATE PREVIEW of ${dir}. The public website opens a section at ${MIN_SECTION} approved resources.`)
+  return {
+    // For middleware.js: which published resources may have files. A closed library has none.
+    slugs: Object.fromEntries(open.map((s) => [s.path.slice(1), library[s.key].map((r) => r.slug)])),
+    pageExtensions: ['js', 'jsx', ...shown.map((s) => s.pageExtension), ...(open.length ? ['creative.js'] : []), ...(dir ? ['preview.js'] : [])],
+    headers: open.flatMap((s) => [
+      { source: `${s.path}/files/:file*`, headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
+      // A printable's main address is its page.
+      {
+        source: `${s.path}/files/:slug([a-z0-9-]+)-${s.id === 'coloring' ? 'coloring-page' : 'practice-sheet'}-:paper(us-letter|a4).pdf`,
+        headers: [{ key: 'Link', value: `<https://littlekidzacademy.com${s.path}/:slug>; rel="canonical"` }],
+      },
+    ]),
+  }
+}
+
 /** Slugs of published games, read from the catalog (lib/games.js). */
 async function publishedGameSlugs() {
   const source = fs.readFileSync(path.join(__dirname, 'lib', 'games.js'), 'utf8')
@@ -87,6 +124,7 @@ async function publishedGameSlugs() {
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 let publishedSlugs = []
+let creative = { pageExtensions: undefined, headers: [], slugs: {} }
 
 const nextConfig = {
   poweredByHeader: false,
@@ -108,6 +146,7 @@ const nextConfig = {
       { source: '/teacher-tools/fonts/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }] },
       // Worksheet files are rebuilt under the same name only when a worksheet is corrected, so a week of caching is safe.
       { source: '/worksheets/files/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }] },
+      ...creative.headers,
       {
         source: '/games/:slug/:file+',
         headers: [
@@ -117,7 +156,9 @@ const nextConfig = {
       },
     ]
   },
-  webpack(config, { isServer, dev, webpack }) {
+  webpack(config, { isServer, dev, nextRuntime, webpack }) {
+    if (nextRuntime === 'edge') config.plugins.push(new webpack.DefinePlugin({ __LKA_CREATIVE_SLUGS__: JSON.stringify(creative.slugs) }))
+
     // Lets a game import its own sounds, 3D models and texture files from its
     // folder in games/<slug>/ (images are handled by Next.js already). Each file
     // gets a fingerprinted URL and downloads only when that game asks for it.
@@ -146,5 +187,6 @@ const nextConfig = {
 
 module.exports = async () => {
   publishedSlugs = await publishedGameSlugs()
-  return nextConfig
+  creative = await creativeSetup()
+  return { ...nextConfig, pageExtensions: creative.pageExtensions }
 }

@@ -4,6 +4,7 @@ dist/
 build/
 .next/
 .next-dev/
+.next-creative-preview/
 coverage/
 .env*.local
 
@@ -13,3 +14,7 @@ docs/legal-review-notes.md
 songs/
 .vercel
 .env*
+
+# Coloring and drawing artwork that is not approved lives outside this repository
+creative-preview/
+!app/creative-preview/

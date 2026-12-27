@@ -21,7 +21,9 @@ function FooterLinks({ title, links }) {
   )
 }
 
-export default function Footer() {
+/** `extra`: open creative sections, listed after Worksheets. */
+export default function Footer({ extra = [] }) {
+  const explore = nav.flatMap((item) => (item.href === '/worksheets' ? [item, ...extra] : [item]))
   const year = new Date().getFullYear()
 
   return (
@@ -45,7 +47,7 @@ export default function Footer() {
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-3">
-          <FooterLinks title="Explore" links={nav} />
+          <FooterLinks title="Explore" links={explore} />
           <FooterLinks title="Work With Us" links={partnerNav} />
           {visibleSocialLinks.length > 0 && (
             <div>

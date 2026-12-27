@@ -8,10 +8,15 @@
     "start": "next start",
     "lint": "next lint",
     "check:game": "node scripts/check-game.mjs",
-    "prebuild": "node --no-warnings scripts/worksheets/check.mjs",
+    "prebuild": "node --no-warnings scripts/worksheets/check.mjs && node --no-warnings scripts/creative/check.mjs",
     "worksheets:build": "node --no-warnings scripts/worksheets/build.mjs",
     "worksheets:check": "node --no-warnings scripts/worksheets/check.mjs",
-    "worksheets:test": "node --test scripts/worksheets/chrome.test.mjs scripts/worksheets/library-tools.test.mjs scripts/worksheets/accuracy.test.mjs"
+    "worksheets:test": "node --test scripts/worksheets/chrome.test.mjs scripts/worksheets/library-tools.test.mjs scripts/worksheets/accuracy.test.mjs",
+    "creative:build": "node --no-warnings scripts/creative/build.mjs",
+    "creative:check": "node --no-warnings scripts/creative/check.mjs",
+    "creative:preview": "node --no-warnings scripts/creative/preview.mjs",
+    "creative:pins": "node --no-warnings scripts/creative/pins.mjs",
+    "creative:test": "node --no-warnings --test scripts/creative/creative.test.mjs"
   },
   "dependencies": {
     "jspdf": "^3.0.4",

@@ -1,3 +1,5 @@
+import { publicSections } from '@/lib/creative/library'
+import { creativeSitemapPages } from '@/lib/creative/seo'
 import { publishedGames } from '@/lib/gameCatalog'
 import { site } from '@/lib/site'
 import { liveTools } from '@/lib/teacher-tools/registry'
@@ -51,5 +53,6 @@ export default function sitemap() {
         })),
       ]
     : []
-  return [...pages, ...gamePages, ...toolPages, ...worksheetPages]
+  // Coloring pages and drawing lessons: approved ones only, and only once their section is open.
+  return [...pages, ...gamePages, ...toolPages, ...worksheetPages, ...creativeSitemapPages(publicSections())]
 }
