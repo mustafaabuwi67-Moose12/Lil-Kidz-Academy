@@ -94,7 +94,7 @@ test('invalid records are refused, and so is anything private in them', async ()
 test('no private material in the website: no library, no recording files, no approval notes', () => {
   const names = spawnSync('git', ['ls-files'], { cwd: root, encoding: 'utf8' }).stdout.split('\n')
   assert.deepEqual(names.filter((f) => /voice-library|VOX-\d|approvals\.json|narration\.json|\.(mp3|wav|m4a|flac|ogg)$|(^|\/)\.env/i.test(f)), [])
-  assert.doesNotMatch(fs.readFileSync(path.join(root, 'content/games/audio.json'), 'utf8'), /note|rights|VOX-|token|@/i)
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'content/games/audio.json'), 'utf8'), /"(note|rights|token|voice)"|VOX-|@|https?:/i)
 })
 test('a device voice is refused even with a full record, and anywhere else on the website', async () => {
   const s = site(undefined, 'window.speechSynthesis.speak(x)'); s.save({ 'new-game': s.record() })
