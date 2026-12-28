@@ -15,6 +15,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
+import { check as checkAudio } from './games/audio.mjs'
 
 const root = process.cwd()
 const slug = process.argv[2]
@@ -172,6 +173,15 @@ for (const [key, where] of findings) {
   ;(level === 'error' ? error : review)(`Found ${msg}:\n           ${where.join('\n           ')}`)
 }
 if (!findings.size) ok('No tracking, storage, device access, outside addresses or text input found in the code.')
+
+// ---------------------------------------------------------------------------
+// Narration (docs/game-audio.md): the same check that runs before every build
+// ---------------------------------------------------------------------------
+const audio = await checkAudio({ base: root, only: slug })
+audio.errors.forEach((e) => error(`Audio: ${e}`))
+if (audio.waiting.includes(slug)) review('Audio: this version was live before the audio rule. Its next version needs approved recordings.')
+else if (audio.approved.includes(slug)) ok('Audio: exactly the approved version, with every recording.')
+else if (!audio.errors.length) review('Audio: private preview only. Approvals are still needed.')
 
 // ---------------------------------------------------------------------------
 // Report
