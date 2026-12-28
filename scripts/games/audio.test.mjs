@@ -13,6 +13,7 @@ const clip = (seed) => Buffer.concat([Buffer.from('ID3'), Buffer.alloc(900, seed
 const A = clip(1), B = clip(2), C = clip(3)
 const js = (clips, more = '') => `var V={${Object.entries(clips).map(([k, v]) => `${k}:"${v.toString('base64')}"`).join(',')}};${more}`
 const TODAY = new Date().toISOString().slice(0, 10)
+const ap = (fingerprint) => ({ status: 'approved', date: TODAY, fingerprint })
 
 function site(clips = { pop_it: A, great_job: B }, more = '') {
   const base = fs.mkdtempSync(path.join(os.tmpdir(), 'lka-audio-'))
@@ -24,7 +25,7 @@ function site(clips = { pop_it: A, great_job: B }, more = '') {
   fs.writeFileSync(path.join(base, 'lib/games.js'), "export const games = [{ slug: 'new-game', status: 'published' }]\n")
   const save = (r) => fs.writeFileSync(path.join(base, 'content/games/audio.json'), JSON.stringify({ version: 1, releases: r }))
   save({})
-  const record = (over = {}) => ({ folder: folderHash(dir), method: 'ai-owner-voice', approvals: { gameplay: TODAY, narration: TODAY, publishing: TODAY }, recordings: { pop_it: sha(A), great_job: sha(B) }, ...over })
+  const record = (over = {}) => ({ folder: folderHash(dir), method: 'ai-owner-voice', version: '1.0.0', approvals: { gameplay: ap(sha('g')), narration: ap(sha('n')), publishing: ap(folderHash(dir)) }, recordings: { pop_it: sha(A), great_job: sha(B) }, ...over })
   const run = (o = {}) => check({ base, env: {}, live: {}, ...o }).then((r) => r.errors.join('\n'))
   return { base, dir, save, record, run }
 }
@@ -67,11 +68,33 @@ test('any file added or changed after approval is refused', async () => {
 })
 test('every one of the three approvals is needed', async () => {
   for (const stage of ['gameplay', 'narration', 'publishing']) {
-    for (const value of [undefined, '', 'yes', '2999-01-01']) {
+    for (const value of [undefined, '', 'yes', TODAY, { ...ap(sha('x')), date: '2999-01-01' }, { ...ap(sha('x')), status: 'withdrawn' }, { ...ap(sha('x')), status: 'waiting' }, { ...ap(sha('x')), fingerprint: 'x' }]) {
       const s = site(); const r = s.record(); r.approvals[stage] = value; s.save({ 'new-game': r })
       assert.match(await s.run(), new RegExp(`no valid ${stage} approval`))
     }
   }
+})
+test('substituted recordings are refused: swapped with each other, or another one under the same name', async () => {
+  const s = site({ pop_it: B, great_job: A }); s.save({ 'new-game': s.record() })
+  assert.match(await s.run(), /2 recording\(s\) changed since approval/)
+})
+test('an outdated record, for an earlier version of the game, is refused', async () => {
+  const s = site(); const old = s.record(); fs.appendFileSync(path.join(s.dir, 'js/game.js'), '//2'); s.save({ 'new-game': old })
+  assert.match(await s.run(), /is not the approved version/)
+  s.save({ 'new-game': { ...old, folder: folderHash(s.dir) } })
+  assert.match(await s.run(), /publishing approval for another version/)
+})
+test('invalid records are refused, and so is anything private in them', async () => {
+  const s = site()
+  for (const [bad, re] of [[null, /no release record/], [[], /invalid release record/], ['x', /invalid release record/], [{}, /no valid version/], [s.record({ recordings: [] }), /no list of recordings/], [s.record({ recordings: { pop_it: 'x' } }), /invalid list/], [s.record({ method: 'device' }), /how its recordings were made/], [s.record({ note: 'private words' }), /doesn't belong in a public file/], [s.record({ approvals: { ...s.record().approvals, narration: { ...ap(sha('n')), note: 'x' } } }), /doesn't belong in a public file/]]) {
+    s.save({ 'new-game': bad }); const e = await s.run(); assert.match(e, re); assert.doesNotMatch(e, /private words/)
+  }
+  s.save({ 'new-game': s.record(), ghost: s.record() }); assert.match(await s.run(), /ghost has a release record but no game folder/)
+})
+test('no private material in the website: no library, no recording files, no approval notes', () => {
+  const names = spawnSync('git', ['ls-files'], { cwd: root, encoding: 'utf8' }).stdout.split('\n')
+  assert.deepEqual(names.filter((f) => /voice-library|VOX-\d|approvals\.json|narration\.json|\.(mp3|wav|m4a|flac|ogg)$|(^|\/)\.env/i.test(f)), [])
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'content/games/audio.json'), 'utf8'), /note|rights|VOX-|token|@/i)
 })
 test('a device voice is refused even with a full record, and anywhere else on the website', async () => {
   const s = site(undefined, 'window.speechSynthesis.speak(x)'); s.save({ 'new-game': s.record() })

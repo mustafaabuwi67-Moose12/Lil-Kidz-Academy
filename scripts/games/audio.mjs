@@ -75,6 +75,28 @@ export function previewSlug(env = process.env) {
   return slug
 }
 
+const HASH = /^[0-9a-f]{64}$/
+/** Only these fields, in these forms. Anything else is refused, so notes, names or keys can't slip into this public file. */
+export function recordProblems(r) {
+  if (!r || typeof r !== 'object' || Array.isArray(r)) return ['has an invalid release record']
+  const out = []
+  const only = (o, keys, what) => Object.keys(o || {}).filter((k) => !keys.includes(k)).forEach(() => out.push(`has a field in its ${what} that doesn't belong in a public file`))
+  only(r, ['version', 'folder', 'method', 'approvals', 'recordings'], 'release record')
+  only(r.approvals, STAGES, 'approvals')
+  if (!/^\d+\.\d+\.\d+$/.test(r.version || '')) out.push('has no valid version in its release record')
+  if (!HASH.test(r.folder || '')) out.push('has no valid fingerprint in its release record')
+  for (const s of STAGES) {
+    const a = r.approvals?.[s]
+    if (!a || typeof a !== 'object' || a.status !== 'approved' || !isDate(a.date) || !HASH.test(a.fingerprint || '')) out.push(`has no valid ${s} approval`)
+    else only(a, ['status', 'date', 'fingerprint'], `${s} approval`)
+  }
+  if (r.approvals?.publishing?.fingerprint !== r.folder) out.push('has a publishing approval for another version')
+  if (!METHODS.includes(r.method)) out.push('does not say how its recordings were made')
+  if (!r.recordings || typeof r.recordings !== 'object' || Array.isArray(r.recordings)) out.push('has no list of recordings')
+  else if (Object.entries(r.recordings).some(([k, v]) => !/^[a-z0-9_]{1,120}$/.test(k) || !HASH.test(v))) out.push('has an invalid list of recordings')
+  return out
+}
+
 const isDate = (d) => typeof d === 'string' && /^\d{4}-\d\d-\d\d/.test(d) && Date.parse(d) <= Date.now() + 864e5
 
 /** Problems with one game folder. An empty list means it may be on the website. */
@@ -87,10 +109,9 @@ export function checkFolder(slug, dir, release, { live = LIVE_BEFORE_RULE, previ
   if (preview === slug) return out
   if (!release) return [...out, live[slug] ? 'was changed after the audio rule and has no release record' : 'is new and has no release record']
   if (release.folder !== hash) out.push('is not the approved version: a file was added, removed or changed after approval')
-  for (const s of STAGES) if (!isDate(release.approvals?.[s])) out.push(`has no valid ${s} approval`)
-  if (!METHODS.includes(release.method)) out.push('does not say how its recordings were made')
+  const wrong = recordProblems(release)
+  if (wrong.length) return [...out, ...wrong]
   const need = release.recordings
-  if (!need || typeof need !== 'object' || Array.isArray(need)) return [...out, 'has no list of recordings']
   const clips = embeddedClips(code)
   const names = Object.keys(need)
   if (!names.length && (release.method !== 'none' || clips.size)) out.push('lists no recordings')
@@ -132,6 +153,8 @@ export async function check({ base = root, env = process.env, live = LIVE_BEFORE
     }
   }
   if (!only) {
+    // A record without its game is left over from something else: refuse it instead of keeping it around.
+    for (const slug of Object.keys(releases)) if (!['public/games', 'games'].some((p) => fs.existsSync(path.join(base, p, slug)))) errors.push(`${slug} has a release record but no game folder`)
     // A game can't hide outside its folder, and the site itself never uses a device voice either.
     for (const d of ['public', 'app', 'components', 'lib', 'games', 'content']) {
       for (const f of walk(path.join(base, d))) {
