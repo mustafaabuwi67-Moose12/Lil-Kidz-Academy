@@ -39,6 +39,7 @@ Copy this checklist for **every** game before publishing it. Keep the completed 
 - [ ] Age-appropriate: nothing scary, violent or suggestive, and no rewards that pressure children to keep playing.
 - [ ] No links or buttons that leave the game or open new tabs or windows.
 - [ ] The words and voice-overs in the game have been proofread and listened to.
+- [ ] Speech is recordings only. The owner approved gameplay, narration and publishing for this exact version, and its release record is in `content/games/audio.json` (see [game-audio.md](game-audio.md)).
 
 ## F. Comfort, safety and accessibility
 - [ ] Calmer motion when the device has `prefers-reduced-motion` set.
