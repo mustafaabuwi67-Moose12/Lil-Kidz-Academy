@@ -16,7 +16,7 @@ import { normalize } from './config'
 import { ACTIVITIES, splitSentence } from './content'
 
 const FIND = { rows: 3, cols: 5 }
-const CAPITAL = 'Write the missing word. Start a sentence with a capital letter.'
+const CAPITAL = 'Write the missing word. Use each word once. Start with a capital letter if needed.'
 const hasDescender = (w) => /[gjpqy]/.test(w)
 
 export function renderSightWords(input) {
