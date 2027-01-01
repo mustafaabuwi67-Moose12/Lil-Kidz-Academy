@@ -3702,6 +3702,594 @@
       "created": "2026-12-22",
       "published": "2027-01-01",
       "status": "published"
+    },
+    {
+      "id": "LKW-000062",
+      "slug": "short-vowel-words-hut-yak-log",
+      "title": "Short Vowel Words: Hut, Yak, Log and More",
+      "summary": "Six three-letter words with picture clues: hut, yak, log, cub, pup and fan. The middle vowel of each word is missing, and children choose a, e, i, o or u from the vowel strip at the top to fill the empty box. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 562,
+        "theme": "jungle",
+        "assets": "0.6.0",
+        "drawing": 2
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders hear the short vowel in the middle of a CVC word and write it to complete hut, yak, log, cub, pup and fan.",
+        "instructions": [
+          "Name the six pictures before starting: box 1 is a hut with a straw roof, box 2 is a yak and box 4 is a bear cub.",
+          "Say the word in box 1 sound by sound, /h/ /u/ /t/, and find the middle sound on the vowel strip.",
+          "Write that vowel in the empty box and read the finished word aloud.",
+          "Work through boxes 2 to 6 the same way, then check the six vowels against page 2."
+        ],
+        "tips": [
+          "Hut, cub and pup all use short u, yak and fan use short a, and log is the only short o. No word needs e or i, so a written e or i is a sign to say the word again slowly.",
+          "The cub picture looks like a teddy bear, and the yak may be a new animal. Say both names first; the letters c and b around the box also show that box 4 is cub."
+        ]
+      },
+      "seoTitle": "Short Vowel CVC Worksheet: Hut, Yak, Log, Cub, Pup, Fan",
+      "seoDescription": "Free first grade worksheet: write the missing short vowel in hut, yak, log, cub, pup and fan, using picture clues. Answer key included.",
+      "created": "2026-12-22",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000063",
+      "slug": "letter-z-handwriting-practice-zipper",
+      "title": "Letter Z Handwriting Practice: Zipper",
+      "summary": "Handwriting practice for capital Z and lowercase z. Large model letters show where the single stroke starts, then two lines of Z, two lines of z and the word zipper on the last line, with a zipper picture.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-5-6",
+        "letterCase": "both",
+        "difficulty": "write",
+        "size": "md",
+        "wordRow": true,
+        "letters": [
+          "Z"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "transportation",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "confident",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children form capital Z and lowercase z in one zigzag stroke and write them on their own between the lines.",
+        "instructions": [
+          "Look at the big Z and z at the top and run a finger along each one from the number 1: across, slant down to the left, across again.",
+          "On the first two lines, copy capital Z after the model letter, starting each one at the top line.",
+          "On the next two lines, write lowercase z, starting at the dashed middle line.",
+          "Read the word zipper on the last line, point to the z at the start and copy the word in the space after it."
+        ],
+        "tips": [
+          "Z is written without lifting the pencil. Saying \"across, slide down, across\" helps keep the slant going toward the left so the letter does not turn into an S shape.",
+          "Capital Z and lowercase z have the same shape; capital Z fills the space from the top line to the bottom line, and lowercase z only from the middle line down."
+        ]
+      },
+      "seoTitle": "Letter Z Handwriting Worksheet: Zipper (Kindergarten)",
+      "seoDescription": "Free letter Z handwriting worksheet for kindergarten: write capital Z and lowercase z in one stroke, then the word zipper. Color and black & white.",
+      "created": "2026-12-22",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000065",
+      "slug": "count-the-ten-frames-3-to-19",
+      "title": "Count the Ten Frames: 3, 5, 8, 9, 18 and 19",
+      "summary": "Six boxes of dots in frames to count and write: 5, 8, 9, 18, 19 and 3. Boxes 4 and 5 use two ten frames for teen numbers, and box 6 is one ten frame with only 3 dots in its top row. Children write each total in the How many? box. Answer key on page 2.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "ten-frames",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 366,
+        "perPage": "more",
+        "range": "1-20",
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "ten-frames",
+        "count-objects"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children count dots in ten frames, count on from 10 for teen numbers, and write totals up to 19.",
+        "instructions": [
+          "Begin with box 1 and point to every dot once while counting out loud.",
+          "Put that total in the How many? box under the frame, then count boxes 2 and 3 the same way.",
+          "In boxes 4 and 5, say 10 for the full top frame and keep counting the dots in the lower frame.",
+          "When all six boxes have a number, check them with the key on page 2."
+        ],
+        "tips": [
+          "Box 1 fills one row of the frame exactly, so it is 5. Box 2 is that full row plus 3 more, and box 3 has only one empty square, so it is one less than 10.",
+          "Boxes 4 and 5 differ by one dot: 18 leaves two squares empty and 19 leaves one. Ask your child which number is bigger and how they can tell without counting again."
+        ]
+      },
+      "seoTitle": "Ten Frames to 20 Worksheet: Count and Write (Kindergarten)",
+      "seoDescription": "Free kindergarten ten frame worksheet: count the dots, count on from 10 for 18 and 19, and write each number. Answer key included.",
+      "created": "2026-12-22",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000066",
+      "slug": "short-vowel-words-van-bun-sun-fig",
+      "title": "Short Vowel Words: Van, Bun, Sun, Fig and More",
+      "summary": "Eight pictures with the middle letter missing: van, bun, sun, fig, cup, mug, nut and web. Children say each word, listen for the short vowel in the middle and write a, e, i, o or u in the empty box. Five of the eight words use short u. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 563,
+        "theme": "ocean",
+        "assets": "0.6.0",
+        "drawing": 2
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "ocean",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children hear the middle sound of three-letter words and write the short vowel, mostly short u with one short a, i and e each.",
+        "instructions": [
+          "Name the eight pictures in order before writing: van, bun, sun, fig, cup, mug, nut, web. Box 2 is a bread bun and box 5 is a teacup.",
+          "Stretch each word so the middle sound lasts longer, like \"f-iii-g\", and point to the matching letter on the vowel strip.",
+          "Write that vowel in the empty box between the two printed letters, then read the whole word back.",
+          "Check all eight boxes against the answer key on page 2."
+        ],
+        "tips": [
+          "Bun, sun, cup, mug and nut all share the short u sound. Read them as a list once they are done so the repeated /u/ stands out.",
+          "Web is the only word with short e and fig the only one with short i. If the two get mixed up, say \"web\" and \"fig\" slowly and notice the mouth: wider for /e/, a smile for /i/.",
+          "Bun and sun rhyme. Ask your child to change the first letter again to make run or fun."
+        ]
+      },
+      "seoTitle": "Missing Short Vowels: Van, Bun, Sun, Fig and More (Grade 1)",
+      "seoDescription": "Printable CVC worksheet: write the missing short vowel in van, bun, sun, fig, cup, mug, nut and web. Eight pictures, vowel strip and answer key.",
+      "created": "2026-12-23",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000068",
+      "slug": "trace-capital-letter-y-yarn",
+      "title": "Trace Capital Letter Y: Y Is for Yarn",
+      "summary": "A one-page tracing sheet for capital letter Y with a large stroke-order model and a picture of yarn labeled \"Y is for yarn\". Four rows of five dotted Y letters, each with start dots, give twenty letters to trace.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-3-4",
+        "letterCase": "upper",
+        "difficulty": "trace",
+        "size": "xl",
+        "wordRow": false,
+        "letters": [
+          "Y"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "jungle",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "jungle",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children practice forming capital Y in two strokes: two slanted lines that meet in the middle and a straight line down to the bottom line.",
+        "instructions": [
+          "Trace the big model Y with a finger: stroke 1 slants down from the top left to the middle; stroke 2 starts at the top right, slants to the same point and goes straight down.",
+          "Point to the ball of yarn and say \"Y is for yarn\", stretching the /y/ at the start.",
+          "Trace the dotted letters one row at a time, always starting at a dot on the top line.",
+          "After each row, check that both slants meet in the middle before the straight line goes down."
+        ],
+        "tips": [
+          "If the two slants meet too low, the letter looks like a V on a stick. Say \"slant, slant, meet in the middle, straight down\" while tracing.",
+          "Make a Y with your arms up over your head and your legs together, then trace one more row.",
+          "Tracing is enough at this age; stop when the hand gets tired and finish the other rows another day."
+        ]
+      },
+      "seoTitle": "Trace Capital Letter Y: Y Is for Yarn (Preschool)",
+      "seoDescription": "Printable capital Y tracing page for ages 3-4: a numbered stroke-order model, a picture of yarn and twenty dotted Y letters to trace with start dots.",
+      "created": "2026-12-23",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000069",
+      "slug": "trace-and-write-number-20",
+      "title": "Trace and Write the Number 20",
+      "summary": "A one-page number 20 sheet: a stroke-order model of 20, the word twenty to trace, two ten frames to color, a group of twenty jets to count, two rows of dotted 20s to trace and two rows with start dots for writing 20 alone.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "number-practice",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 359,
+        "perPage": "more",
+        "numbers": [
+          "20"
+        ],
+        "theme": "transportation",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "number-formation",
+        "number-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children practice writing 20, reading the word twenty and showing twenty as two full ten frames and as a counted group of jets.",
+        "instructions": [
+          "Trace the big model 20 with a finger: write the 2 first, then the 0 next to it, starting each digit at its numbered dot.",
+          "Trace the dotted word twenty and read it together.",
+          "Color every box in both ten frames, then count the jets by touching each one; both make 20.",
+          "Trace the dotted 20s in the first two rows, then write your own 20s on the last two rows, starting at the dots."
+        ],
+        "tips": [
+          "Two full ten frames show that 20 is two tens and no ones. Point to the 2 and the 0 and say \"two tens, zero ones\".",
+          "The jets sit in rows of seven, seven and six. Counting row by row and keeping a finger on the last jet stops double counting.",
+          "Keep the 0 the same height as the 2 and leave a small gap between them, so the number does not look like a 2 and an O stuck together."
+        ]
+      },
+      "seoTitle": "Trace and Write the Number 20: Ten Frames and Jets",
+      "seoDescription": "Kindergarten number 20 worksheet: trace 20 and the word twenty, color two ten frames, count twenty jets and write 20 on your own. Printable PDF.",
+      "created": "2026-12-23",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000070",
+      "slug": "farm-picture-flashcards-cow-goat-pig",
+      "title": "Farm Picture Flashcards: Cow, Goat, Pig and More",
+      "summary": "Seventeen picture word cards: carrot, pumpkin, bee, cow, duck, egg, goat, horse, nest, pig, tomato, hen, jug, pup, ram, turkey and rabbit. Three sheets of pictures each have a matching sheet with the words, to print back to back and cut apart.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "pictures",
+        "perPage": 6,
+        "backs": true,
+        "theme": "farm",
+        "assets": "0.6.0"
+      },
+      "subject": "reading",
+      "objectives": [
+        "beginning-sounds"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "farm",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children name everyday farm pictures, connect each one to its printed word and listen for the first sound in words like pig, pup and pumpkin.",
+        "instructions": [
+          "Print the six pages double-sided, turning on the long edge, so every word lands behind its own picture.",
+          "Cut along the dashed lines: the first two sheets give six cards each and the last sheet gives five.",
+          "Show a picture, let your child name it, then turn the card to look at the word and run a finger under it.",
+          "Start with six cards and add more once those are easy."
+        ],
+        "tips": [
+          "Pig, pup and pumpkin start with /p/, and horse and hen start with /h/. Sort the cards into a p pile and an h pile.",
+          "Play animal or not: put the farm animals in one row and the carrot, pumpkin, tomato, egg, nest and jug in another.",
+          "Pup and ram may be new words. Explain that a pup is a young dog and a ram is a male sheep."
+        ]
+      },
+      "seoTitle": "Farm Picture Word Cards: Cow, Goat, Pig and 14 More",
+      "seoDescription": "Printable two-sided picture word cards for ages 4-5: seventeen farm pictures, from cow and goat to pumpkin and jug, with the word on the back of each card.",
+      "created": "2026-12-23",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000072",
+      "slug": "write-the-beginning-sound-b-d-p",
+      "title": "Write the Beginning Sound: B, D, P",
+      "summary": "Eight picture boxes, each with a word missing its first letter: dinosaur, banana, pumpkin, bird, boat, duck, bus and ball. Children say the picture name and write b, d or p in the empty box. Page 2 is the answer key.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "B",
+          "D",
+          "P"
+        ],
+        "letterCase": "lower",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 358,
+        "theme": "dinosaurs",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "dinosaurs",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children listen for the first sound of a spoken word and write the matching lowercase letter, telling apart the look-alike letters b, d and p.",
+        "instructions": [
+          "Look at box 1 together, name the dinosaur, and say only its first sound: /d/.",
+          "Write the lowercase letter for that sound in the small empty box, then read the full word, dinosaur.",
+          "Work through boxes 2 to 8 the same way: banana, pumpkin, bird, boat, duck, bus and ball.",
+          "Check the eight letters with the answer key on page 2: five words start with b, two with d and one with p."
+        ],
+        "tips": [
+          "Bus, ball, boat, bird and banana all begin with /b/, while duck and dinosaur begin with /d/. Say a b word and a d word side by side and notice that /b/ starts with closed lips.",
+          "Lowercase b and d are easy to mix up. Write b as a tall line first, then the circle; write d as the circle first, then the tall line.",
+          "Pumpkin is the only p word. Hold a hand in front of the mouth to feel the puff of air on /p/."
+        ]
+      },
+      "seoTitle": "Write the Beginning Sound: B, D, P Picture Worksheet (Kindergarten)",
+      "seoDescription": "Printable beginning sounds page for ages 5-6: write b, d or p to finish eight words like dinosaur, banana, pumpkin and bus. Answer key included.",
+      "created": "2026-12-24",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000073",
+      "slug": "trace-capital-letter-u-umbrella",
+      "title": "Trace Capital Letter U: U Is for Umbrella",
+      "summary": "A one-page tracing sheet for capital letter U with a large stroke-order model and a picture of an umbrella labeled \"U is for umbrella\". Four rows of five dotted U letters, each with a start dot on the top line, give twenty letters to trace.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-3-4",
+        "letterCase": "upper",
+        "difficulty": "trace",
+        "size": "xl",
+        "wordRow": false,
+        "letters": [
+          "U"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "space",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children practice forming capital U in one stroke: straight down from the top line, curving around the bottom and back up to the top line.",
+        "instructions": [
+          "Trace the big model U with a finger, starting at the number 1: down, around the bottom and up again without lifting.",
+          "Point to the umbrella and say \"U is for umbrella\", stretching the short /u/ sound at the start.",
+          "Trace the dotted letters row by row, beginning each U at the dot on the top line.",
+          "After each row, check that both sides of every U reach back up to the top line."
+        ],
+        "tips": [
+          "If the bottom comes out pointed like a V, say \"down, scoop, up\" while tracing so the bottom stays round.",
+          "Open an umbrella and turn it upside down: the curved shape looks like a big U to trace in the air.",
+          "One row at a time is plenty for three-year-olds; come back to the other rows later in the day."
+        ]
+      },
+      "seoTitle": "Trace Capital Letter U: U Is for Umbrella (Preschool)",
+      "seoDescription": "Printable capital U tracing page for ages 3-4: a numbered stroke-order model, an umbrella picture and twenty dotted U letters to trace from start dots.",
+      "created": "2026-12-24",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000074",
+      "slug": "trace-and-write-the-number-1",
+      "title": "Trace and Write the Number 1",
+      "summary": "A one-page practice sheet for the number 1: a large stroke-order model, the dotted word one to trace, an empty ten frame to color one box, and one lemon to count. Below are two rows of dotted 1s (the second row fades) and two rows with only start dots.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "number-practice",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 360,
+        "perPage": "more",
+        "numbers": [
+          "1"
+        ],
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "number-formation",
+        "number-recognition"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Children learn to write the numeral 1 as one straight line from top to bottom, read the word one and match the numeral to a single object.",
+        "instructions": [
+          "Trace the big model 1 with a finger, starting at the number 1 marker on the top line and pulling straight down.",
+          "Trace the dotted word one in the box beside it and read it aloud together.",
+          "Point to the lemon and count it, then color exactly one box in the ten frame.",
+          "Trace the dotted 1s in the top writing rows, then write your own 1s on the last two rows, starting at each dot."
+        ],
+        "tips": [
+          "Keep each line straight and tall: it should touch the top line and stop right on the bottom line.",
+          "Hunt for single things around the room, such as one nose, one door or one clock, and say \"one\" for each.",
+          "If the line wobbles, practice pulling a finger straight down a door frame before tracing again."
+        ]
+      },
+      "seoTitle": "Trace and Write the Number 1: Ten Frame and Counting (Pre-K)",
+      "seoDescription": "Printable number 1 practice page for ages 4-5: stroke-order model, trace the word one, color one ten frame box, count one lemon and write rows of 1s.",
+      "created": "2026-12-24",
+      "published": "2027-01-01",
+      "status": "published"
     }
   ]
 }

@@ -1199,5 +1199,187 @@
       "theme": "farm",
       "assets": "0.6.0"
     }
+  },
+  "LKW-000062": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Hut, Yak, Log and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 562,
+      "theme": "jungle",
+      "assets": "0.6.0",
+      "drawing": 2
+    }
+  },
+  "LKW-000063": {
+    "tool": "alphabet-tracing",
+    "title": "Letter Z Handwriting Practice: Zipper",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "letterCase": "both",
+      "difficulty": "write",
+      "size": "md",
+      "wordRow": true,
+      "letters": [
+        "Z"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "transportation",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000065": {
+    "tool": "counting",
+    "title": "Count the Ten Frames: 3, 5, 8, 9, 18 and 19",
+    "version": 1,
+    "options": {
+      "activity": "ten-frames",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 366,
+      "perPage": "more",
+      "range": "1-20",
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000066": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Van, Bun, Sun, Fig and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 563,
+      "theme": "ocean",
+      "assets": "0.6.0",
+      "drawing": 2
+    }
+  },
+  "LKW-000068": {
+    "tool": "alphabet-tracing",
+    "title": "Trace Capital Letter Y: Y Is for Yarn",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "wordRow": false,
+      "letters": [
+        "Y"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "jungle",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000069": {
+    "tool": "counting",
+    "title": "Trace and Write the Number 20",
+    "version": 1,
+    "options": {
+      "activity": "number-practice",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 359,
+      "perPage": "more",
+      "numbers": [
+        "20"
+      ],
+      "theme": "transportation",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000070": {
+    "tool": "flashcards",
+    "title": "Farm Picture Flashcards: Cow, Goat, Pig and More",
+    "version": 1,
+    "options": {
+      "set": "pictures",
+      "perPage": 6,
+      "backs": true,
+      "theme": "farm",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000072": {
+    "tool": "phonics",
+    "title": "Write the Beginning Sound: B, D, P",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "B",
+        "D",
+        "P"
+      ],
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 358,
+      "theme": "dinosaurs",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000073": {
+    "tool": "alphabet-tracing",
+    "title": "Trace Capital Letter U: U Is for Umbrella",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "wordRow": false,
+      "letters": [
+        "U"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "space",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000074": {
+    "tool": "counting",
+    "title": "Trace and Write the Number 1",
+    "version": 1,
+    "options": {
+      "activity": "number-practice",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 360,
+      "perPage": "more",
+      "numbers": [
+        "1"
+      ],
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0"
+    }
   }
 }

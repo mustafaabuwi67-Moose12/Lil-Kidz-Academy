@@ -1584,5 +1584,265 @@
       "height": 932,
       "bytes": 43090
     }
+  },
+  "LKW-000062": {
+    "recipeHash": "7fd26832356a4a5e",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "d3f60ebcb057d2f2",
+      "bw": "8165c13401f46519"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-hut-yak-log.pdf",
+        "bytes": 44201
+      },
+      "bw": {
+        "file": "short-vowel-words-hut-yak-log-black-and-white.pdf",
+        "bytes": 42575
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-hut-yak-log.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 32760
+    }
+  },
+  "LKW-000063": {
+    "recipeHash": "6677ab29cfa89bb4",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "2f25c91be11b575d",
+      "bw": "6c168e9dc654ffa9"
+    },
+    "files": {
+      "color": {
+        "file": "letter-z-handwriting-practice-zipper.pdf",
+        "bytes": 26479
+      },
+      "bw": {
+        "file": "letter-z-handwriting-practice-zipper-black-and-white.pdf",
+        "bytes": 26644
+      }
+    },
+    "preview": {
+      "file": "letter-z-handwriting-practice-zipper.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 26100
+    }
+  },
+  "LKW-000065": {
+    "recipeHash": "220ccfbeed8f187b",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "f8d79c7cf849bcb4",
+      "bw": "487af9258f47182b"
+    },
+    "files": {
+      "color": {
+        "file": "count-the-ten-frames-3-to-19.pdf",
+        "bytes": 43379
+      },
+      "bw": {
+        "file": "count-the-ten-frames-3-to-19-black-and-white.pdf",
+        "bytes": 43088
+      }
+    },
+    "preview": {
+      "file": "count-the-ten-frames-3-to-19.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 37206
+    }
+  },
+  "LKW-000066": {
+    "recipeHash": "3937528eeb71359c",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "3c42c8601054936b",
+      "bw": "4b0ad223c919fe13"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-van-bun-sun-fig.pdf",
+        "bytes": 49918
+      },
+      "bw": {
+        "file": "short-vowel-words-van-bun-sun-fig-black-and-white.pdf",
+        "bytes": 46836
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-van-bun-sun-fig.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 33174
+    }
+  },
+  "LKW-000068": {
+    "recipeHash": "b8aa55cecc826177",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "23e75ebd94948cce",
+      "bw": "fe41fe34e15f2cf9"
+    },
+    "files": {
+      "color": {
+        "file": "trace-capital-letter-y-yarn.pdf",
+        "bytes": 24483
+      },
+      "bw": {
+        "file": "trace-capital-letter-y-yarn-black-and-white.pdf",
+        "bytes": 24148
+      }
+    },
+    "preview": {
+      "file": "trace-capital-letter-y-yarn.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 32446
+    }
+  },
+  "LKW-000069": {
+    "recipeHash": "e97bc1b0d0f58add",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "4b67c441e70cf24b",
+      "bw": "d5eaaab496abb91b"
+    },
+    "files": {
+      "color": {
+        "file": "trace-and-write-number-20.pdf",
+        "bytes": 29937
+      },
+      "bw": {
+        "file": "trace-and-write-number-20-black-and-white.pdf",
+        "bytes": 29468
+      }
+    },
+    "preview": {
+      "file": "trace-and-write-number-20.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 39458
+    }
+  },
+  "LKW-000070": {
+    "recipeHash": "f8bb5c7b0052675d",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 6,
+    "markupHash": {
+      "color": "4c6ec21598cb7ebe",
+      "bw": "fc700afa71d006c8"
+    },
+    "files": {
+      "color": {
+        "file": "farm-picture-flashcards-cow-goat-pig.pdf",
+        "bytes": 56294
+      },
+      "bw": {
+        "file": "farm-picture-flashcards-cow-goat-pig-black-and-white.pdf",
+        "bytes": 52393
+      }
+    },
+    "preview": {
+      "file": "farm-picture-flashcards-cow-goat-pig.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 43052
+    }
+  },
+  "LKW-000072": {
+    "recipeHash": "82df9491f8897c6a",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "b152256b8ba1fa22",
+      "bw": "66876ad923e4ed62"
+    },
+    "files": {
+      "color": {
+        "file": "write-the-beginning-sound-b-d-p.pdf",
+        "bytes": 47105
+      },
+      "bw": {
+        "file": "write-the-beginning-sound-b-d-p-black-and-white.pdf",
+        "bytes": 44122
+      }
+    },
+    "preview": {
+      "file": "write-the-beginning-sound-b-d-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36080
+    }
+  },
+  "LKW-000073": {
+    "recipeHash": "7385b36d1a2fc097",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "eac3154409442a36",
+      "bw": "082b54b71947fb64"
+    },
+    "files": {
+      "color": {
+        "file": "trace-capital-letter-u-umbrella.pdf",
+        "bytes": 23711
+      },
+      "bw": {
+        "file": "trace-capital-letter-u-umbrella-black-and-white.pdf",
+        "bytes": 23518
+      }
+    },
+    "preview": {
+      "file": "trace-capital-letter-u-umbrella.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 34630
+    }
+  },
+  "LKW-000074": {
+    "recipeHash": "954a122f7f476f2a",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "7d48b7da1f2bbdb8",
+      "bw": "2cb5e71efb94045b"
+    },
+    "files": {
+      "color": {
+        "file": "trace-and-write-the-number-1.pdf",
+        "bytes": 25986
+      },
+      "bw": {
+        "file": "trace-and-write-the-number-1-black-and-white.pdf",
+        "bytes": 25459
+      }
+    },
+    "preview": {
+      "file": "trace-and-write-the-number-1.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 25930
+    }
   }
 }
