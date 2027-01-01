@@ -1324,5 +1324,265 @@
       "height": 932,
       "bytes": 46266
     }
+  },
+  "LKW-000052": {
+    "recipeHash": "c6d9ba5746b67ec1",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "2066ced7d2b81173",
+      "bw": "7d7ac38e0eb2a977"
+    },
+    "files": {
+      "color": {
+        "file": "write-beginning-sounds-m-n-r-s.pdf",
+        "bytes": 41792
+      },
+      "bw": {
+        "file": "write-beginning-sounds-m-n-r-s-black-and-white.pdf",
+        "bytes": 39195
+      }
+    },
+    "preview": {
+      "file": "write-beginning-sounds-m-n-r-s.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 34976
+    }
+  },
+  "LKW-000053": {
+    "recipeHash": "ed6d5aa41d659ac7",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "634a87f1d79ca733",
+      "bw": "15bc7cd368bb0086"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-pot-pen-bib.pdf",
+        "bytes": 41253
+      },
+      "bw": {
+        "file": "short-vowel-words-pot-pen-bib-black-and-white.pdf",
+        "bytes": 38923
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-pot-pen-bib.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29832
+    }
+  },
+  "LKW-000054": {
+    "recipeHash": "4dd2bab4e1270350",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "d0200c67955dcbd6",
+      "bw": "04d3b83c1ec705d1"
+    },
+    "files": {
+      "color": {
+        "file": "letter-w-handwriting-practice-watermelon.pdf",
+        "bytes": 25096
+      },
+      "bw": {
+        "file": "letter-w-handwriting-practice-watermelon-black-and-white.pdf",
+        "bytes": 24918
+      }
+    },
+    "preview": {
+      "file": "letter-w-handwriting-practice-watermelon.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 29446
+    }
+  },
+  "LKW-000055": {
+    "recipeHash": "4370b9d759b3493f",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "a8b31fab3f35845a",
+      "bw": "7c4870133a420822"
+    },
+    "files": {
+      "color": {
+        "file": "count-and-write-to-10-carrots-pigs.pdf",
+        "bytes": 39457
+      },
+      "bw": {
+        "file": "count-and-write-to-10-carrots-pigs-black-and-white.pdf",
+        "bytes": 36450
+      }
+    },
+    "preview": {
+      "file": "count-and-write-to-10-carrots-pigs.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 45876
+    }
+  },
+  "LKW-000056": {
+    "recipeHash": "fa80f8afb96c46c4",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 7,
+    "markupHash": {
+      "color": "f2c27bf108d16453",
+      "bw": "4792cbd763350a6c"
+    },
+    "files": {
+      "color": {
+        "file": "primer-sight-word-flashcards.pdf",
+        "bytes": 43443
+      },
+      "bw": {
+        "file": "primer-sight-word-flashcards-black-and-white.pdf",
+        "bytes": 42590
+      }
+    },
+    "preview": {
+      "file": "primer-sight-word-flashcards.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 36044
+    }
+  },
+  "LKW-000057": {
+    "recipeHash": "96b7ba048a98183d",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "109a3b1e278eb754",
+      "bw": "913695a32cf3f9b4"
+    },
+    "files": {
+      "color": {
+        "file": "short-vowel-words-jet-sun-fig.pdf",
+        "bytes": 50201
+      },
+      "bw": {
+        "file": "short-vowel-words-jet-sun-fig-black-and-white.pdf",
+        "bytes": 47169
+      }
+    },
+    "preview": {
+      "file": "short-vowel-words-jet-sun-fig.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 31866
+    }
+  },
+  "LKW-000058": {
+    "recipeHash": "c5a7922d818f9e8f",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 1,
+    "markupHash": {
+      "color": "8c52b521c0be168b",
+      "bw": "7a7c5b2a2b4dade0"
+    },
+    "files": {
+      "color": {
+        "file": "trace-capital-t-tomato.pdf",
+        "bytes": 23493
+      },
+      "bw": {
+        "file": "trace-capital-t-tomato-black-and-white.pdf",
+        "bytes": 23167
+      }
+    },
+    "preview": {
+      "file": "trace-capital-t-tomato.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 31428
+    }
+  },
+  "LKW-000059": {
+    "recipeHash": "da494a854c363c98",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "d27176ee67898cd8",
+      "bw": "b75a2ca8c8d8fa4a"
+    },
+    "files": {
+      "color": {
+        "file": "count-and-write-jets-boats-buses-rockets.pdf",
+        "bytes": 39151
+      },
+      "bw": {
+        "file": "count-and-write-jets-boats-buses-rockets-black-and-white.pdf",
+        "bytes": 36372
+      }
+    },
+    "preview": {
+      "file": "count-and-write-jets-boats-buses-rockets.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 45874
+    }
+  },
+  "LKW-000060": {
+    "recipeHash": "bf4afa271df7e1c4",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "aab4f18665655644",
+      "bw": "9cca8120f0382f5e"
+    },
+    "files": {
+      "color": {
+        "file": "letter-flashcards-s-to-x.pdf",
+        "bytes": 25195
+      },
+      "bw": {
+        "file": "letter-flashcards-s-to-x-black-and-white.pdf",
+        "bytes": 23915
+      }
+    },
+    "preview": {
+      "file": "letter-flashcards-s-to-x.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 33754
+    }
+  },
+  "LKW-000061": {
+    "recipeHash": "562a031775a8bc22",
+    "renderVersion": 1,
+    "version": 1,
+    "pages": 2,
+    "markupHash": {
+      "color": "6f78042839c34f53",
+      "bw": "47b1ab4e069e7b4f"
+    },
+    "files": {
+      "color": {
+        "file": "circle-the-beginning-sound-b-d-p.pdf",
+        "bytes": 46939
+      },
+      "bw": {
+        "file": "circle-the-beginning-sound-b-d-p-black-and-white.pdf",
+        "bytes": 44266
+      }
+    },
+    "preview": {
+      "file": "circle-the-beginning-sound-b-d-p.webp",
+      "width": 720,
+      "height": 932,
+      "bytes": 43090
+    }
   }
 }

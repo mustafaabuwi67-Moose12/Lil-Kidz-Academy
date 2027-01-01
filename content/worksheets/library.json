@@ -3119,6 +3119,589 @@
       "created": "2026-12-19",
       "published": "2026-12-19",
       "status": "published"
+    },
+    {
+      "id": "LKW-000052",
+      "slug": "write-beginning-sounds-m-n-r-s",
+      "title": "Write the First Sound: M, N, R, S",
+      "summary": "Six pictures to name: moon, sun, rocket, map, nest and rainbow. Each word is printed without its first letter, and children write the missing lowercase m, n, r or s in the empty box. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "write-beginning",
+        "letters": [
+          "M",
+          "N",
+          "R",
+          "S"
+        ],
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 354,
+        "theme": "space",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children hear the first sound of a spoken word and write the lowercase letter for /m/, /n/, /r/ or /s/.",
+        "instructions": [
+          "Name the six pictures together, from the moon in box 1 to the rainbow in box 6.",
+          "For each picture, say the word and hold its first sound, such as \"mmm\" for moon or \"sss\" for sun.",
+          "Write the lowercase letter that makes that sound in the empty box, then read the finished word aloud.",
+          "Check all six answers against the key on page 2."
+        ],
+        "tips": [
+          "Moon and map both begin with m, and rocket and rainbow both begin with r. Say each pair and ask what the two words share at the start.",
+          "M and n can sound alike. Hum /m/ with the lips pressed together, then say /n/ with the lips open and the tongue behind the top teeth; nest needs the open-lips sound."
+        ]
+      },
+      "seoTitle": "Write the Beginning Sound Worksheet: M, N, R, S (Kindergarten)",
+      "seoDescription": "Free kindergarten phonics worksheet: name the moon, sun, rocket, map, nest and rainbow, then write the first letter: m, n, r or s.",
+      "created": "2026-12-20",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000053",
+      "slug": "short-vowel-words-pot-pen-bib",
+      "title": "Short Vowel Words: Pot, Pen, Bib and More",
+      "summary": "Six short vowel CVC words with pictures: pot, pen, bib, gum, bat and nut. Each word is missing its middle vowel, and children choose from the a, e, i, o, u strip at the top to complete it. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "fewer",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 460,
+        "theme": "ocean",
+        "assets": "0.6.0",
+        "drawing": 2
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "ocean",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders listen for the short vowel in the middle of a three-letter word and write a, e, i, o or u to spell it.",
+        "instructions": [
+          "Point to the vowel strip at the top and say each short vowel sound: /a/, /e/, /i/, /o/, /u/.",
+          "Name the picture in box 1, pot, and stretch the word slowly: p-o-t.",
+          "Write the vowel you hear in the middle box, then read the whole word.",
+          "Finish pen, bib, gum, bat and nut the same way, and compare with the answer key on page 2."
+        ],
+        "tips": [
+          "Gum and nut share the same middle sound, /u/. Ask your child to find the two boxes that use the same vowel.",
+          "Short e and short i are easy to mix up: pen and bib are a good pair to compare. Smile wide for /i/ in bib and drop the jaw a little for /e/ in pen."
+        ]
+      },
+      "seoTitle": "Short Vowel CVC Words Worksheet: Pot, Pen, Bib, Gum (Grade 1)",
+      "seoDescription": "Free first grade phonics worksheet: write the missing short vowel in pot, pen, bib, gum, bat and nut. Picture clues and answer key included.",
+      "created": "2026-12-20",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000054",
+      "slug": "letter-w-handwriting-practice-watermelon",
+      "title": "Letter W Handwriting Practice: Watermelon",
+      "summary": "Handwriting practice for capital W and lowercase w. Large model letters show the stroke start, followed by three rows of W, three rows of w and the word watermelon on the last line, with a watermelon picture.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-5-6",
+        "letterCase": "both",
+        "difficulty": "write",
+        "size": "md",
+        "wordRow": true,
+        "letters": [
+          "W"
+        ],
+        "rows": "auto",
+        "showArrows": true,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0"
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "confident",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children form capital W and lowercase w in one continuous zigzag stroke and write them neatly between the lines.",
+        "instructions": [
+          "Look at the model W and w at the top and follow the path with a finger from the number 1: down, up, down, up.",
+          "On the first three lines, copy capital W after the model letter, starting each one at the top line.",
+          "On the next three lines, write lowercase w, starting at the dashed middle line.",
+          "Read the word watermelon on the last line, point to its w, and copy the word on the back of the sheet."
+        ],
+        "tips": [
+          "W is made without lifting the pencil: two valleys joined in the middle. Saying \"down, up, down, up\" while writing keeps the four lines connected.",
+          "Lowercase w is the same shape as capital W but only half as tall; check that its points touch the middle line and the bottom line."
+        ]
+      },
+      "seoTitle": "Letter W Handwriting Worksheet: Watermelon (Kindergarten)",
+      "seoDescription": "Free letter W handwriting worksheet for kindergarten: write capital W and lowercase w, then the word watermelon. Color and black & white.",
+      "created": "2026-12-20",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000055",
+      "slug": "count-and-write-to-10-carrots-pigs",
+      "title": "Count and Write to 10: Carrots, Pigs and More",
+      "summary": "Four farm groups to count: 7 carrots, 6 pigs, 5 pumpkins and 10 hens. Children touch and count every picture in a box, then write that total beside it. Answer key on page 2.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 356,
+        "perPage": "fewer",
+        "range": "1-10",
+        "theme": "farm",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "farm",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children count a group of up to 10 pictures one by one and write the matching number from 5 to 10.",
+        "instructions": [
+          "Count the carrots in box 1 together, touching each one, and write the number in the How many? box.",
+          "Count and write the pigs, pumpkins and hens in boxes 2 to 4 the same way.",
+          "Make a small dot on each picture as you count it so none is counted twice.",
+          "Compare the four numbers with the answer key on page 2."
+        ],
+        "tips": [
+          "The hens in box 4 sit in rows of 4, 4 and 2. Count the first row, then keep counting on: 5, 6, 7, 8, then 9, 10.",
+          "The pigs in box 2 are two rows of 3. Count the top row, then ask how many there are when the bottom row is added."
+        ]
+      },
+      "seoTitle": "Count and Write to 10 Worksheet: Farm Pictures (Pre-K)",
+      "seoDescription": "Free pre-K counting worksheet: count carrots, pigs, pumpkins and hens, then write each number up to 10. Answer key included.",
+      "created": "2026-12-20",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000056",
+      "slug": "primer-sight-word-flashcards",
+      "title": "Primer Sight Word Flashcards: 52 Words",
+      "summary": "All 52 Dolch primer sight words on printable cards, eight to a page, from all, am and are to will, with and yes. The cards fill seven pages; the last page has four cards.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "sight-words",
+        "wordList": "primer",
+        "perPage": 8,
+        "theme": "classic",
+        "assets": "0.6.0"
+      },
+      "subject": "sight-words",
+      "objectives": [
+        "sight-word-recognition"
+      ],
+      "ages": [
+        "5-6"
+      ],
+      "grades": [
+        "kindergarten"
+      ],
+      "difficulty": "developing",
+      "theme": "classic",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Kindergarten children learn to read the 52 Dolch primer sight words on sight, including words such as they, there and what that are hard to sound out.",
+        "instructions": [
+          "Cut out the cards along the dashed lines; card stock makes them last longer.",
+          "Choose six cards, such as she, he, saw, was, no and on, and read them together.",
+          "Make each word in a short spoken sentence, for example \"She saw a dog\".",
+          "Add the next cards only when the first six are read without help."
+        ],
+        "tips": [
+          "Saw and was use the same three letters in a different order, and so do no and on. Lay each pair side by side so your child looks at the first letter before reading.",
+          "Play Word Snap: deal two piles, turn one card from each, and the first to read both words aloud keeps them."
+        ]
+      },
+      "seoTitle": "Dolch Primer Sight Word Flashcards: All 52 Words (PDF)",
+      "seoDescription": "Free printable Dolch primer sight word flashcards for kindergarten: all 52 words, 8 cards per page. Color and black & white versions.",
+      "created": "2026-12-20",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000057",
+      "slug": "short-vowel-words-jet-sun-fig",
+      "title": "Short Vowel Words: Jet, Sun, Fig and More",
+      "summary": "Eight short vowel CVC words with picture clues: jet, sun, bat, pen, hen, bun, hat and fig. Each word is missing its middle letter, and children pick a, e, i, o or u from the vowel strip at the top to finish it. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "cvc-vowel",
+        "letterCase": "lower",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 361,
+        "theme": "space",
+        "assets": "0.6.0",
+        "drawing": 2
+      },
+      "subject": "phonics",
+      "objectives": [
+        "short-vowels",
+        "read-cvc-words"
+      ],
+      "ages": [
+        "6-7"
+      ],
+      "grades": [
+        "grade-1"
+      ],
+      "difficulty": "confident",
+      "theme": "space",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "First graders hear the short vowel in the middle of a three-letter word and write the matching letter to spell jet, sun, fig and five more words.",
+        "instructions": [
+          "Name all eight pictures together before writing; box 1 is a jet plane and box 6 is a bun.",
+          "Say the word in box 1 in three separate sounds, /j/ /e/ /t/, and point to the strip letter that matches the middle one.",
+          "Write that letter in the empty box, then run the three sounds together to read jet.",
+          "Do boxes 2 to 8 the same way and check each letter against page 2."
+        ],
+        "tips": [
+          "Bat and hat both end in -at, and hen and pen both end in -en. After finishing, ask your child to find the two rhyming pairs.",
+          "Fig is the only short i word and no word uses short o. If a word gets an o, say it again slowly with a hand under the chin to feel the mouth shape."
+        ]
+      },
+      "seoTitle": "Missing Short Vowel Worksheet: Jet, Sun, Fig, Hen (Grade 1)",
+      "seoDescription": "Free first grade phonics worksheet: write the missing short vowel in jet, sun, bat, pen, hen, bun, hat and fig. Picture clues and answer key.",
+      "created": "2026-12-21",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000058",
+      "slug": "trace-capital-t-tomato",
+      "title": "Trace Capital T: Tomato",
+      "summary": "Capital T tracing page for preschoolers: a large model T, a tomato picture with T is for tomato, and four rows of six dotted capital T letters to trace, with green dots showing where each line starts.",
+      "access": "free",
+      "tool": "alphabet-tracing",
+      "options": {
+        "age": "age-3-4",
+        "letterCase": "upper",
+        "difficulty": "trace",
+        "size": "xl",
+        "wordRow": false,
+        "letters": [
+          "T"
+        ],
+        "rows": "auto",
+        "showArrows": false,
+        "showPicture": true,
+        "nameLine": true,
+        "theme": "fruits-vegetables",
+        "assets": "0.6.0",
+        "drawing": 2
+      },
+      "subject": "handwriting",
+      "objectives": [
+        "letter-formation",
+        "letter-recognition"
+      ],
+      "ages": [
+        "3-4"
+      ],
+      "grades": [
+        "preschool"
+      ],
+      "difficulty": "beginner",
+      "theme": "fruits-vegetables",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Three- and four-year-olds practice writing capital T with two straight lines, one across the top and one down from its middle, and link T with tomato.",
+        "instructions": [
+          "Look at the model T in the top box and find its two lines: one across the top, and one that goes straight down from the middle.",
+          "Point to the tomato and say \"T is for tomato\", tapping your tongue for the /t/ sound.",
+          "Trace the dotted T letters row by row, starting each line at a green dot.",
+          "After each row, check that every long line reaches the bottom line."
+        ],
+        "tips": [
+          "If your child's school teaches one line of the T first, use that same order here. Both lines have their own green dot.",
+          "Before using a crayon, make a T with two fingers on the table: one lying across, one standing straight down from its middle."
+        ]
+      },
+      "seoTitle": "Trace Capital Letter T Worksheet: T Is for Tomato (Preschool)",
+      "seoDescription": "Free preschool handwriting page: trace capital T with a tomato picture, a large model letter and four rows of dotted letters with green starting dots.",
+      "created": "2026-12-21",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000059",
+      "slug": "count-and-write-jets-boats-buses-rockets",
+      "title": "Count and Write: Jets, Boats, Buses and Rockets",
+      "summary": "Count and write worksheet with four boxes of transportation pictures: 8 jets, 9 sailboats, 6 school buses and 4 rockets. Children count each group and write the number in the How many? box. Answer key on page 2.",
+      "access": "free",
+      "tool": "counting",
+      "options": {
+        "activity": "count-write",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 357,
+        "perPage": "fewer",
+        "range": "1-10",
+        "theme": "transportation",
+        "assets": "0.6.0"
+      },
+      "subject": "counting",
+      "objectives": [
+        "count-objects",
+        "number-formation"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "transportation",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children count groups of up to 9 pictures one by one and write the total as a numeral.",
+        "instructions": [
+          "In box 1, touch each jet once while counting aloud; the jets are in two rows of three and one row of two.",
+          "Put the number of jets in the empty box beside How many?, using the dashed line as a guide.",
+          "Count the sailboats in box 2, the buses in box 3 and the rockets in box 4 the same way, writing each number.",
+          "Turn to page 2 and compare the four numbers; recount any box that is different."
+        ],
+        "tips": [
+          "The buses sit in two rows of three and the rockets in two rows of two, so try counting a row, then counting on for the next row.",
+          "The sailboats in box 2 make a square of three rows of three, which is 9. Put a small tick on each boat as it is counted so no boat is counted twice."
+        ]
+      },
+      "seoTitle": "Count and Write to 10: Jets, Boats, Buses, Rockets (Pre-K)",
+      "seoDescription": "Free pre-K counting worksheet: count 8 jets, 9 sailboats, 6 buses and 4 rockets and write each number. Answer key included.",
+      "created": "2026-12-21",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000060",
+      "slug": "letter-flashcards-s-to-x",
+      "title": "Letter Flashcards: S, T, U, V, W, X",
+      "summary": "Six letter flashcards for S, T, U, V, W and X, each showing the capital and lowercase letter. The backs show sock, turtle, umbrella, volcano and watermelon with the word written underneath; the X card back shows the letter X.",
+      "access": "free",
+      "tool": "flashcards",
+      "options": {
+        "set": "letters",
+        "letters": [
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X"
+        ],
+        "perPage": 6,
+        "backs": true,
+        "theme": "classic",
+        "assets": "0.6.0"
+      },
+      "subject": "alphabet",
+      "objectives": [
+        "letter-recognition",
+        "beginning-sounds"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "beginner",
+      "theme": "classic",
+      "seasons": [],
+      "format": "flashcards",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children name the letters S to X in capital and lowercase form and match S, T, U, V and W to a picture word that begins with that sound.",
+        "instructions": [
+          "Print page 1 and page 2 back to back so each picture lands behind its letter, then cut along the dashed lines.",
+          "Hold up the S card, say \"S, /s/\", and turn it over to find the sock.",
+          "Go through T, U, V and W the same way: turtle, umbrella, volcano and watermelon.",
+          "Spread the six cards picture side up and ask your child to say the first sound of each word, then flip to check the letter."
+        ],
+        "tips": [
+          "Umbrella starts with the short u sound, /u/, like in up, not the letter name; say \"u-u-umbrella\" together.",
+          "The X card back shows only the letter, with no picture word. Use it for a letter game instead: hide it among the others and ask your child to find the X."
+        ]
+      },
+      "seoTitle": "Letter Flashcards S to X with Pictures: Sock, Turtle, Umbrella",
+      "seoDescription": "Free printable alphabet flashcards for S, T, U, V, W and X, with capital and lowercase letters and picture backs: sock, turtle, umbrella and more.",
+      "created": "2026-12-21",
+      "published": "2027-01-01",
+      "status": "published"
+    },
+    {
+      "id": "LKW-000061",
+      "slug": "circle-the-beginning-sound-b-d-p",
+      "title": "Circle the Beginning Sound: B, D, P",
+      "summary": "Eight pictures to sort by first sound: pig, duck, pumpkin, bee, penguin, bus, banana and bear. Beside each picture are the capital letters B, D and P in mixed order, and children circle the letter the picture name starts with. Answer key on page 2.",
+      "access": "free",
+      "tool": "phonics",
+      "options": {
+        "activity": "circle-beginning",
+        "letters": [
+          "B",
+          "D",
+          "P"
+        ],
+        "letterCase": "upper",
+        "perPage": "more",
+        "pages": 1,
+        "answerKey": true,
+        "nameLine": true,
+        "seed": 356,
+        "theme": "farm",
+        "assets": "0.6.0"
+      },
+      "subject": "phonics",
+      "objectives": [
+        "beginning-sounds",
+        "letter-sound-match"
+      ],
+      "ages": [
+        "4-5"
+      ],
+      "grades": [
+        "pre-k"
+      ],
+      "difficulty": "developing",
+      "theme": "farm",
+      "seasons": [],
+      "format": "worksheet",
+      "printModes": [
+        "color",
+        "bw"
+      ],
+      "content": {
+        "objective": "Pre-K children listen for the first sound in a spoken word and match it to the capital letter B, D or P.",
+        "instructions": [
+          "Point to each picture and say its name together, from the pig in box 1 to the bear in box 8.",
+          "Repeat the word and hold the first sound: /p/ for pig, /d/ for duck, /b/ for bee.",
+          "Draw a circle around the one capital letter in the box that spells that sound.",
+          "Compare all eight circled letters with the key on page 2 and say any missed word again together."
+        ],
+        "tips": [
+          "B and P are made with the lips in the same way; P is a puff with no voice, B has voice. Put a hand on your throat for bus and then pig to feel the difference.",
+          "Duck is the only D word on the page, while bee, bus, banana and bear all start with B and pig, pumpkin and penguin with P. After circling, sort the pictures into those three groups."
+        ]
+      },
+      "seoTitle": "Beginning Sounds B, D, P Worksheet: Circle the Letter (Pre-K)",
+      "seoDescription": "Free pre-K phonics worksheet: say pig, duck, bee, bus, bear and more, then circle the first letter, B, D or P. Includes an answer key.",
+      "created": "2026-12-22",
+      "published": "2027-01-01",
+      "status": "published"
     }
   ]
 }

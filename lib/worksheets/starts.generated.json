@@ -1015,5 +1015,189 @@
       "theme": "ocean",
       "assets": "0.6.0"
     }
+  },
+  "LKW-000052": {
+    "tool": "phonics",
+    "title": "Write the First Sound: M, N, R, S",
+    "version": 1,
+    "options": {
+      "activity": "write-beginning",
+      "letters": [
+        "M",
+        "N",
+        "R",
+        "S"
+      ],
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 354,
+      "theme": "space",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000053": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Pot, Pen, Bib and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "fewer",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 460,
+      "theme": "ocean",
+      "assets": "0.6.0",
+      "drawing": 2
+    }
+  },
+  "LKW-000054": {
+    "tool": "alphabet-tracing",
+    "title": "Letter W Handwriting Practice: Watermelon",
+    "version": 1,
+    "options": {
+      "age": "age-5-6",
+      "letterCase": "both",
+      "difficulty": "write",
+      "size": "md",
+      "wordRow": true,
+      "letters": [
+        "W"
+      ],
+      "rows": "auto",
+      "showArrows": true,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000055": {
+    "tool": "counting",
+    "title": "Count and Write to 10: Carrots, Pigs and More",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 356,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "farm",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000056": {
+    "tool": "flashcards",
+    "title": "Primer Sight Word Flashcards: 52 Words",
+    "version": 1,
+    "options": {
+      "set": "sight-words",
+      "wordList": "primer",
+      "perPage": 8,
+      "theme": "classic",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000057": {
+    "tool": "phonics",
+    "title": "Short Vowel Words: Jet, Sun, Fig and More",
+    "version": 1,
+    "options": {
+      "activity": "cvc-vowel",
+      "letterCase": "lower",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 361,
+      "theme": "space",
+      "assets": "0.6.0",
+      "drawing": 2
+    }
+  },
+  "LKW-000058": {
+    "tool": "alphabet-tracing",
+    "title": "Trace Capital T: Tomato",
+    "version": 1,
+    "options": {
+      "age": "age-3-4",
+      "letterCase": "upper",
+      "difficulty": "trace",
+      "size": "xl",
+      "wordRow": false,
+      "letters": [
+        "T"
+      ],
+      "rows": "auto",
+      "showArrows": false,
+      "showPicture": true,
+      "nameLine": true,
+      "theme": "fruits-vegetables",
+      "assets": "0.6.0",
+      "drawing": 2
+    }
+  },
+  "LKW-000059": {
+    "tool": "counting",
+    "title": "Count and Write: Jets, Boats, Buses and Rockets",
+    "version": 1,
+    "options": {
+      "activity": "count-write",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 357,
+      "perPage": "fewer",
+      "range": "1-10",
+      "theme": "transportation",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000060": {
+    "tool": "flashcards",
+    "title": "Letter Flashcards: S, T, U, V, W, X",
+    "version": 1,
+    "options": {
+      "set": "letters",
+      "letters": [
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X"
+      ],
+      "perPage": 6,
+      "backs": true,
+      "theme": "classic",
+      "assets": "0.6.0"
+    }
+  },
+  "LKW-000061": {
+    "tool": "phonics",
+    "title": "Circle the Beginning Sound: B, D, P",
+    "version": 1,
+    "options": {
+      "activity": "circle-beginning",
+      "letters": [
+        "B",
+        "D",
+        "P"
+      ],
+      "letterCase": "upper",
+      "perPage": "more",
+      "pages": 1,
+      "answerKey": true,
+      "nameLine": true,
+      "seed": 356,
+      "theme": "farm",
+      "assets": "0.6.0"
+    }
   }
 }
