@@ -19,6 +19,7 @@ const toc = [
   { id: 'intellectual-property', title: 'Intellectual property' },
   { id: 'permitted-use', title: 'Permitted use' },
   { id: 'kids-games', title: 'Kids Games' },
+  { id: 'printables', title: 'Free printables' },
   { id: 'submissions', title: 'Ideas and submissions' },
   { id: 'books', title: 'Books and Amazon' },
   { id: 'external-links', title: 'External links' },
@@ -62,7 +63,7 @@ export default function TermsPage() {
             Little Kidz Academy is a personally owned educational entertainment brand for young
             children. This website provides information about the brand, our books and our social
             media channels, and includes a Kids Games section of original learning games for young
-            children. Content on the website is provided for general information and family
+            children, and free printables for families and teachers. Content on the website is provided for general information and family
             entertainment purposes. Little Kidz Academy is not a school, daycare or accredited
             educational program, and nothing on this website is professional educational, medical,
             developmental or legal advice.
@@ -86,14 +87,16 @@ export default function TermsPage() {
             The website and its content, including the Little Kidz Academy name and logo, characters,
             illustrations, artwork, text, designs, games, videos, music, songs and books, are owned by
             Little Kidz Academy or used with permission. This content is protected by copyright and
-            other intellectual property laws. The Little Kidz Academy name, logo and characters are
+            other intellectual property laws to the extent those laws apply. Some pictures were made
+            with the help of artificial intelligence tools, and the law may protect those pictures
+            less. The Little Kidz Academy name, logo and characters are
             brand identifiers of Little Kidz Academy, and we reserve all rights in them.
           </p>
           <p>
             These Terms do not transfer any ownership rights to you or grant you any license, except
-            the limited permission described below. You may not copy, reproduce, distribute, modify,
-            publicly display, sell or create derivative works from our content or brand assets
-            without our prior written permission. Licensing requests are welcome at{' '}
+            the limited permissions described in Permitted use, Kids Games and Free printables. You may
+            not copy, reproduce, distribute, modify, publicly display, sell or create derivative works
+            from our content or brand assets without our prior written permission. Licensing requests are welcome at{' '}
             <a href={mailto('Content Licensing Inquiry')}>{site.email}</a>.
           </p>
         </section>
@@ -102,7 +105,8 @@ export default function TermsPage() {
           <h2>5. Permitted use</h2>
           <p>
             You may view the website and share links to its pages for personal, non-commercial
-            purposes. When using the website, you agree not to:
+            purposes, and download and print Printables as described in Free printables. When using the
+            website, you agree not to:
           </p>
           <ul>
             <li>use the website for any unlawful purpose or in violation of these Terms;</li>
@@ -129,8 +133,43 @@ export default function TermsPage() {
           </p>
         </section>
 
+        <section id="printables">
+          <h2>7. Free printables</h2>
+          <p>
+            Some pages offer free printables, such as worksheets, coloring pages, drawing lessons and
+            practice sheets (&ldquo;Printables&rdquo;). We give you a limited, non-exclusive,
+            non-transferable permission, which we may withdraw, to download and print them for:
+          </p>
+          <ul>
+            <li>your own family, at home; and</li>
+            <li>the children you teach or care for, in a classroom, homeschool, library, childcare, therapy or similar educational setting.</li>
+          </ul>
+          <p>
+            You may be paid for your teaching or care, but please do not charge for the Printables
+            themselves, apart from the cost of printing.
+          </p>
+          <p>
+            You may make as many paper copies as those children need, show a Printable on a screen
+            during a lesson, put it in your own class&rsquo;s password-protected learning system for
+            that class only, and share a link to the page where we offer it. Please do not:
+          </p>
+          <ul>
+            <li>sell Printables, or include them in anything sold, such as books, bundles, courses or products;</li>
+            <li>post or host the files anywhere else, including websites, public folders, file-sharing services and teaching marketplaces;</li>
+            <li>remove our name, website address or any notice on them;</li>
+            <li>change the artwork or use it to make new artwork, logos or products (coloring in and completing a page is of course fine); or</li>
+            <li>use the artwork to train or build artificial intelligence systems.</li>
+          </ul>
+          <p>
+            A child&rsquo;s finished work belongs to the child&rsquo;s family. You may share photos of
+            it, as long as the blank Printable cannot be downloaded from them. Little Kidz Academy
+            keeps all rights it has in the Printables. Printing or downloading one does not make you
+            its owner. To ask about any other use, please write to us.
+          </p>
+        </section>
+
         <section id="submissions">
-          <h2>7. Ideas and submissions</h2>
+          <h2>8. Ideas and submissions</h2>
           <p>
             We welcome messages from families, educators and businesses. To avoid
             misunderstandings, please do not send confidential information, or detailed creative
@@ -148,7 +187,7 @@ export default function TermsPage() {
         </section>
 
         <section id="books">
-          <h2>8. Books and Amazon</h2>
+          <h2>9. Books and Amazon</h2>
           <p>
             The website describes Little Kidz Academy books and links to their product pages on
             Amazon. All purchases are made on Amazon and are governed by Amazon&rsquo;s applicable
@@ -159,7 +198,7 @@ export default function TermsPage() {
         </section>
 
         <section id="external-links">
-          <h2>9. External links</h2>
+          <h2>10. External links</h2>
           <p>
             The website links to third-party websites and services, including Amazon and social
             media platforms. We provide these links for convenience. We do not control these
@@ -169,7 +208,7 @@ export default function TermsPage() {
         </section>
 
         <section id="disclaimers">
-          <h2>10. Disclaimers</h2>
+          <h2>11. Disclaimers</h2>
           <p>
             The website and its content are provided &ldquo;as is&rdquo; and &ldquo;as
             available.&rdquo; To the fullest extent permitted by law, we make no warranties of any
@@ -180,7 +219,7 @@ export default function TermsPage() {
         </section>
 
         <section id="liability">
-          <h2>11. Limitation of liability</h2>
+          <h2>12. Limitation of liability</h2>
           <p>
             To the fullest extent permitted by law, Little Kidz Academy will not be liable for any
             indirect, incidental, special, consequential or punitive damages, or for any loss of
@@ -196,7 +235,7 @@ export default function TermsPage() {
         </section>
 
         <section id="indemnification">
-          <h2>12. Indemnification</h2>
+          <h2>13. Indemnification</h2>
           <p>
             To the extent permitted by law, you agree to indemnify and hold harmless Little Kidz
             Academy from reasonable claims, losses and expenses, including reasonable legal fees,
@@ -207,7 +246,7 @@ export default function TermsPage() {
         </section>
 
         <section id="governing-law">
-          <h2>13. Governing law and disputes</h2>
+          <h2>14. Governing law and disputes</h2>
           <p>
             These Terms are governed by the laws of the State of Georgia, United States, without
             regard to its conflict-of-law rules. Subject to applicable law, any dispute arising from
@@ -222,7 +261,7 @@ export default function TermsPage() {
         </section>
 
         <section id="changes">
-          <h2>14. Changes to the website and these Terms</h2>
+          <h2>15. Changes to the website and these Terms</h2>
           <p>
             We may update, change or discontinue any part of the website at any time. We may also
             revise these Terms from time to time. When we do, we will post the updated Terms on this
@@ -232,7 +271,7 @@ export default function TermsPage() {
         </section>
 
         <section id="general">
-          <h2>15. General</h2>
+          <h2>16. General</h2>
           <p>
             If any part of these Terms is found to be unenforceable, the rest will remain in effect.
             Our failure to enforce any part of these Terms is not a waiver of our right to do so
@@ -242,7 +281,7 @@ export default function TermsPage() {
         </section>
 
         <section id="contact">
-          <h2>16. Contact us</h2>
+          <h2>17. Contact us</h2>
           <p>
             Questions about these Terms? Email us at{' '}
             <a href={mailto('Terms of Use Question')}>{site.email}</a>.
