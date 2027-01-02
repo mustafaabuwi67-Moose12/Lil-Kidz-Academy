@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import { creativePair } from '@/lib/creative/library'
+import ColorAndDraw from '@/components/creative/ColorAndDraw'
 import { notFound } from 'next/navigation'
 import Icon from '@/components/Icon'
 import PageHero from '@/components/PageHero'
@@ -164,6 +166,8 @@ export default function TeacherToolPage({ params }) {
           </div>
         </section>
       ) : null}
+
+      <ColorAndDraw items={creativePair(`${tool.title} ${tool.description || ''}`, tool.slug)} />
     </>
   )
 }

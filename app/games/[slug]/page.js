@@ -2,10 +2,19 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import CategoryIcon from '@/components/CategoryIcon'
 import Icon from '@/components/Icon'
+import ColorAndDraw from '@/components/creative/ColorAndDraw'
 import GameCard from '@/components/games/GameCard'
 import GamePlayer from '@/components/games/GamePlayer'
 import { getGame, getGameCategory, pageGames, relatedGames, toCardGame, toPlayerGame } from '@/lib/gameCatalog'
+import { creativePair } from '@/lib/creative/library'
+import { GAME_SEARCH } from '@/lib/gameSeo'
+import { gameSearchText, makerForGame, worksheetsForGame } from '@/lib/links'
 import { pageMetadata } from '@/lib/seo'
+import { site } from '@/lib/site'
+import { liveTools } from '@/lib/teacher-tools/registry'
+import { jsonLd } from '@/lib/teacher-tools/seo-content'
+import { publishedWorksheets, toCard } from '@/lib/worksheets/library'
+import WorksheetCards from '@/components/worksheets/WorksheetCards'
 
 /**
  * One static page per game in lib/games.js that passed its checks: published
@@ -24,7 +33,7 @@ export function generateMetadata({ params }) {
   const meta = pageMetadata({
     title: `${game.title}: ${category?.title} Game for Kids`,
     path: `/games/${game.slug}`,
-    description: `${game.description} A free Little Kidz Academy learning game for ${game.ageRange.toLowerCase()}. No sign-up, no ads.`,
+    description: gameSearchText(game, GAME_SEARCH[game.slug]),
     image: { url: game.thumbnail, width: 1200, height: 750, alt: `${game.title} game` },
   })
   if (game.status === 'draft') meta.robots = { index: false, follow: false }
@@ -42,9 +51,45 @@ export default function GamePage({ params }) {
   if (!game) notFound()
   const category = getGameCategory(game.category)
   const related = relatedGames(game)
+  const worksheets = worksheetsForGame(game, publishedWorksheets)
+  const maker = worksheets.length < 2 ? makerForGame(game, liveTools) : null
+  const url = `${site.domain}/games/${game.slug}`
+  // Only facts this page shows. No ratings or prices: we have none.
+  const structured = [
+    {
+      '@context': 'https://schema.org',
+      '@type': ['LearningResource', 'Game'],
+      '@id': url,
+      name: game.title,
+      description: gameSearchText(game, GAME_SEARCH[game.slug]),
+      url,
+      image: `${site.domain}${game.thumbnail}`,
+      learningResourceType: 'Learning game',
+      typicalAgeRange: game.ageRange.replace(/^Ages /, '').replace('–', '-'),
+      teaches: game.learningObjectives,
+      about: category?.title,
+      isAccessibleForFree: true,
+      inLanguage: 'en-US',
+      ...(game.publishedDate ? { datePublished: game.publishedDate } : {}),
+      audience: { '@type': 'EducationalAudience', educationalRole: ['parent', 'teacher'] },
+      publisher: { '@type': 'Organization', name: site.name, url: site.domain },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: site.domain },
+        { '@type': 'ListItem', position: 2, name: 'Kids Games', item: `${site.domain}/games` },
+        { '@type': 'ListItem', position: 3, name: game.title, item: url },
+      ],
+    },
+  ]
 
   return (
     <>
+      {structured.map((data, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(data) }} />
+      ))}
       <section className="border-b border-slate-100 bg-gradient-to-b from-sky-50 to-white">
         <div className="shell py-6 sm:py-8">
           <nav aria-label="Breadcrumb" className="text-sm font-bold text-slate-500">
@@ -125,6 +170,17 @@ export default function GamePage({ params }) {
         </div>
       </section>
 
+      {worksheets.length || maker ? (
+        <section className="section !pt-0" aria-labelledby="print-heading">
+          <div className="shell">
+            <h2 id="print-heading" className="heading-2">Print and practice</h2>
+            <p className="lead mt-2 max-w-2xl">Free worksheets that go with this game.</p>
+            {worksheets.length ? <WorksheetCards cards={worksheets.map(toCard)} className="mt-6 grid max-w-xl grid-cols-2 gap-3 sm:gap-5" /> : null}
+            {maker ? <Link href={`/teacher-tools/${maker.slug}`} className="btn-secondary mt-6">Make your own: {maker.title}</Link> : null}
+          </div>
+        </section>
+      ) : null}
+
       {related.length > 0 && (
         <section className="section !pt-0" aria-labelledby="related-heading">
           <div className="shell">
@@ -142,6 +198,7 @@ export default function GamePage({ params }) {
           </div>
         </section>
       )}
+      <ColorAndDraw items={creativePair(`${game.title} ${game.description}`, game.slug)} />
     </>
   )
 }

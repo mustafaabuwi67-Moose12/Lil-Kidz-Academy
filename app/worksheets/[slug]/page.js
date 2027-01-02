@@ -1,8 +1,10 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import Icon from '@/components/Icon'
+import ColorAndDraw from '@/components/creative/ColorAndDraw'
 import GameCard from '@/components/games/GameCard'
 import { publishedGames, toCardGame } from '@/lib/gameCatalog'
+import { creativePair } from '@/lib/creative/library'
 import { pageMetadata } from '@/lib/seo'
 import { site } from '@/lib/site'
 import { DRAWING, drawingOf } from '@/lib/teacher-tools/drawing'
@@ -283,6 +285,7 @@ export default function WorksheetPage({ params }) {
           </div>
         </section>
       ) : null}
+      <ColorAndDraw items={creativePair(`${w.title} ${w.summary}`, w.slug)} />
     </>
   )
 }

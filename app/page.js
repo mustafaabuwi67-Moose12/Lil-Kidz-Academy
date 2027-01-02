@@ -5,8 +5,13 @@ import CategoryIcon from '@/components/CategoryIcon'
 import Icon from '@/components/Icon'
 import SectionHeading from '@/components/SectionHeading'
 import GameCard from '@/components/games/GameCard'
+import ResourceCard, { cardGrid } from '@/components/creative/ResourceCard'
+import WorksheetCards from '@/components/worksheets/WorksheetCards'
 import { SocialStrip } from '@/components/SocialLinks'
 import { gameCategories, homepageGames, toCardGame } from '@/lib/gameCatalog'
+import { resources, toCard as toCreativeCard } from '@/lib/creative/library'
+import { newestMix } from '@/lib/links'
+import { publishedWorksheets, toCard } from '@/lib/worksheets/library'
 import { amazonRel, featuredBooks } from '@/lib/products'
 import { pageMetadata } from '@/lib/seo'
 import {
@@ -61,6 +66,9 @@ const audienceLinks = [
 
 export default function HomePage() {
   const games = homepageGames(3)
+  const worksheets = newestMix(publishedWorksheets).map(toCard)
+  // Both lists are empty until their section opens.
+  const creative = [...resources('coloring').slice(0, 2), ...resources('lessons').slice(-2)].map(toCreativeCard)
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: organizationJsonLd() }} />
@@ -260,6 +268,36 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      {worksheets.length ? (
+        <section className="section !pt-0" aria-labelledby="worksheets-heading">
+          <div className="shell">
+            <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+              <SectionHeading id="worksheets-heading" color="sky" eyebrow="Free printables" title="New Worksheets">
+                <p>Fresh pages to print for letters, sounds and numbers. Free, with no sign-up.</p>
+              </SectionHeading>
+              <Link href="/worksheets" className="btn-secondary shrink-0 self-start lg:self-auto">
+                View All Worksheets
+                <Icon name="arrowRight" className="h-5 w-5" />
+              </Link>
+            </div>
+            <WorksheetCards cards={worksheets} className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4" />
+          </div>
+        </section>
+      ) : null}
+
+      {creative.length ? (
+        <section className="section !pt-0" aria-labelledby="creative-heading">
+          <div className="shell">
+            <SectionHeading id="creative-heading" color="rose" eyebrow="Crayons and pencils" title="Color and Draw">
+              <p>Cute pictures to color and easy drawings to try, step by step.</p>
+            </SectionHeading>
+            <ul className={`mt-8 ${cardGrid}`}>
+              {creative.map((c, i) => <li key={c.path}><ResourceCard card={c} index={i} /></li>)}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       {/* Follow (shown only when at least one profile is confirmed) */}
       {visibleSocialLinks.length > 0 && (

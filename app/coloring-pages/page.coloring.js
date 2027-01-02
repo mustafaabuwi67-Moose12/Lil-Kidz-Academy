@@ -5,12 +5,12 @@ import { Data, Eyebrow, GrownUpBook, PreviewBanner } from '@/components/creative
 import Picture from '@/components/creative/Picture'
 import { categoryFilters, isOpen, openCategories, resources, toCard } from '@/lib/creative/library'
 import { breadcrumbData, collectionData, creativeMetadata } from '@/lib/creative/seo'
-import { featuredBooks } from '@/lib/products'
+import { visibleBooks } from '@/lib/products'
 
 const copy = {
-  title: 'Free Coloring Pages for Kids',
+  title: 'Free Cute Coloring Pages for Kids',
   path: '/coloring-pages',
-  description: 'Free printable coloring pages for ages 3 to 7 with thick lines and big, friendly pictures. One page each, ready for US Letter or A4. No sign-up.',
+  description: 'Free printable cute coloring pages for ages 3 to 7 with thick lines and big, friendly pictures. One page each, ready for US Letter or A4. No sign-up.',
 }
 
 export const metadata = creativeMetadata(copy)
@@ -100,7 +100,7 @@ export default function ColoringPages() {
         ) : null}
       </section>
 
-      <GrownUpBook book={featuredBooks[0]} />
+      <GrownUpBook book={visibleBooks.find((b) => b.id === 'fruit-dance-coloring-book') || visibleBooks[0]} />
     </>
   )
 }
