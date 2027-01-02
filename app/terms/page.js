@@ -85,11 +85,11 @@ export default function TermsPage() {
           <h2>4. Intellectual property</h2>
           <p>
             The website and its content, including the Little Kidz Academy name and logo, characters,
-            illustrations, artwork, text, designs, games, videos, music, songs and books, are owned by
-            Little Kidz Academy or used with permission. This content is protected by copyright and
-            other intellectual property laws to the extent those laws apply. Some pictures were made
-            with the help of artificial intelligence tools, and the law may protect those pictures
-            less. The Little Kidz Academy name, logo and characters are
+            illustrations, artwork, text, designs, games, videos, music, songs and books, belong to
+            Little Kidz Academy or are used with permission. They are protected by copyright and other
+            intellectual property laws to the extent those laws apply. Some pictures were made with the
+            help of artificial intelligence tools. Copyright may not protect those pictures, or may
+            protect only parts of them, and we claim only the rights the law gives us in them. The Little Kidz Academy name, logo and characters are
             brand identifiers of Little Kidz Academy, and we reserve all rights in them.
           </p>
           <p>
@@ -138,15 +138,16 @@ export default function TermsPage() {
           <p>
             Some pages offer free printables, such as worksheets, coloring pages, drawing lessons and
             practice sheets (&ldquo;Printables&rdquo;). We give you a limited, non-exclusive,
-            non-transferable permission, which we may withdraw, to download and print them for:
+            non-transferable permission, which we may withdraw, to download and print them for personal and
+            educational activities with:
           </p>
           <ul>
             <li>your own family, at home; and</li>
-            <li>the children you teach or care for, in a classroom, homeschool, library, childcare, therapy or similar educational setting.</li>
+            <li>the children you teach, tutor, treat or care for, in a classroom, homeschool, library, childcare, tutoring, therapy or similar setting.</li>
           </ul>
           <p>
-            You may be paid for your teaching or care, but please do not charge for the Printables
-            themselves, apart from the cost of printing.
+            This includes teachers, tutors and therapists who are paid for their work. Please do not charge
+            for the Printables themselves, apart from the cost of printing.
           </p>
           <p>
             You may make as many paper copies as those children need, show a Printable on a screen
@@ -154,8 +155,9 @@ export default function TermsPage() {
             that class only, and share a link to the page where we offer it. Please do not:
           </p>
           <ul>
-            <li>sell Printables, or include them in anything sold, such as books, bundles, courses or products;</li>
-            <li>post or host the files anywhere else, including websites, public folders, file-sharing services and teaching marketplaces;</li>
+            <li>sell or resell Printables, or include them in anything sold, such as books, bundles, courses or products;</li>
+            <li>give them out to promote or advertise a business, product or service;</li>
+            <li>republish, post or host the files anywhere else, including websites, public folders, file-sharing services and teaching marketplaces;</li>
             <li>remove our name, website address or any notice on them;</li>
             <li>change the artwork or use it to make new artwork, logos or products (coloring in and completing a page is of course fine); or</li>
             <li>use the artwork to train or build artificial intelligence systems.</li>
@@ -163,8 +165,9 @@ export default function TermsPage() {
           <p>
             A child&rsquo;s finished work belongs to the child&rsquo;s family. You may share photos of
             it, as long as the blank Printable cannot be downloaded from them. Little Kidz Academy
-            keeps all rights it has in the Printables. Printing or downloading one does not make you
-            its owner. To ask about any other use, please write to us.
+            keeps whatever rights it has in the Printables. Printing or downloading one does not give you
+            those rights. These rules apply to your use of our website and files, and do not limit
+            anything the law allows you to do. To ask about any other use, please write to us.
           </p>
         </section>
 
