@@ -1,4 +1,3 @@
-import { Fredoka, Nunito } from 'next/font/google'
 import AnalyticsProvider from '@/components/AnalyticsProvider'
 import Footer from '@/components/Footer'
 import GoogleAnalyticsScripts from '@/components/GoogleAnalyticsScripts'
@@ -6,21 +5,8 @@ import Header from '@/components/Header'
 import { openSections } from '@/lib/creative/library'
 import { ogImage } from '@/lib/seo'
 import { site } from '@/lib/site'
+import { fredoka, nunito } from './fonts'
 import './globals.css'
-
-// Fonts are downloaded at build time and self-hosted by Next.js (no runtime Google Fonts request).
-const fredoka = Fredoka({
-  subsets: ['latin'],
-  variable: '--font-fredoka',
-  display: 'swap',
-})
-
-const nunito = Nunito({
-  subsets: ['latin'],
-  weight: ['400', '600', '700', '800'],
-  variable: '--font-nunito',
-  display: 'swap',
-})
 
 export const metadata = {
   metadataBase: new URL(site.domain),
