@@ -1,5 +1,2804 @@
 {
   "version": 1,
-  "coloringPages": [],
-  "lessons": []
+  "coloringPages": [
+    {
+      "kind": "coloring-page",
+      "slug": "cute-baby-dinosaur",
+      "subject": "dinosaur",
+      "topics": [
+        "baby dinosaur",
+        "egg",
+        "prehistoric"
+      ],
+      "search": "baby dinosaur coloring page",
+      "title": "Baby Dinosaur Coloring Page",
+      "seoTitle": "Baby Dinosaur Coloring Page: Free Printable for Kids",
+      "seoDescription": "Print a free baby dinosaur coloring page for ages 3 to 6: a smiling dino hatching from a spotted egg, with thick lines. US Letter and A4 PDF.",
+      "categories": [
+        "animals",
+        "dinosaurs"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A smiling baby dinosaur peeks out of a cracked, spotted egg on a sunny day.",
+      "intro": "This little dinosaur has just hatched! It rests both hands on the zigzag edge of its egg and looks around at the ferns, the cloud and the sun. The head and the shell are big, open spaces for first crayons. The spots on the egg are small enough to be a gentle challenge for children who already like to stay inside the lines.",
+      "skillNote": "The five pointed plates on the head and the zigzag shell give practice in slowing down at corners. Count the spots on the egg together before you color them.",
+      "images": {
+        "line": {
+          "file": "cute-baby-dinosaur-coloring-page.webp",
+          "bytes": 55646,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a smiling baby dinosaur sitting in a cracked egg with round spots.",
+          "small": {
+            "file": "cute-baby-dinosaur-coloring-page-480.webp",
+            "bytes": 27050,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-baby-dinosaur-colored-example.webp",
+          "bytes": 53094,
+          "width": 800,
+          "height": 1035,
+          "alt": "Green baby dinosaur with orange spikes hatching from a cream egg with pink, blue and yellow spots.",
+          "small": {
+            "file": "cute-baby-dinosaur-colored-example-480.webp",
+            "bytes": 31280,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-baby-dinosaur-coloring-page-share.jpg",
+          "bytes": 67089,
+          "width": 1200,
+          "height": 630,
+          "alt": "Baby Dinosaur Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-baby-dinosaur-coloring-page-us-letter.pdf",
+          "bytes": 26361
+        },
+        "a4": {
+          "file": "cute-baby-dinosaur-coloring-page-a4.pdf",
+          "bytes": 26378
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "Dinosaurs hatched from eggs. Scientists have found fossil dinosaur eggs and even whole nests.",
+        "Nobody knows the exact color of most dinosaurs, so purple, orange or rainbow is a perfectly good guess.",
+        "Try a color pattern on the egg: pink spot, blue spot, yellow spot, then start again."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Forest dino",
+          "colors": [
+            "#8BD37B",
+            "#F4F7C5",
+            "#FFB65C"
+          ]
+        },
+        {
+          "name": "Berry dino",
+          "colors": [
+            "#B79BEB",
+            "#FCE4F2",
+            "#F7819F"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-kitten",
+      "subject": "cat",
+      "topics": [
+        "kitten",
+        "pet"
+      ],
+      "search": "kitten coloring page",
+      "title": "Kitten Coloring Page",
+      "seoTitle": "Kitten Coloring Page: Free Cute Printable for Kids",
+      "seoDescription": "A free kitten coloring page for ages 3 to 6: a striped kitten with a bow, a ball of yarn and a round rug. Big shapes to color. US Letter and A4 PDF.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A kitten with a big bow sits on a round rug next to a ball of yarn.",
+      "intro": "Meet a kitten that is dressed up and ready to play. It has three stripes on its forehead, a bow under its chin and a ball of yarn close by. Little ones can fill the large face and body with one crayon. Older children can give the stripes, the paws and the tip of the tail their own colors.",
+      "skillNote": "The curved bands on the yarn invite long strokes from one side to the other. Ask your child to pick a different color for each band and to name them.",
+      "images": {
+        "line": {
+          "file": "cute-kitten-coloring-page.webp",
+          "bytes": 52430,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a sitting kitten with a bow, a striped forehead and a ball of yarn.",
+          "small": {
+            "file": "cute-kitten-coloring-page-480.webp",
+            "bytes": 25132,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-kitten-colored-example.webp",
+          "bytes": 52326,
+          "width": 800,
+          "height": 1035,
+          "alt": "Orange kitten with a blue bow sitting on a pink rug beside a purple ball of yarn.",
+          "small": {
+            "file": "cute-kitten-colored-example-480.webp",
+            "bytes": 30188,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-kitten-coloring-page-share.jpg",
+          "bytes": 62012,
+          "width": 1200,
+          "height": 630,
+          "alt": "Kitten Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-kitten-coloring-page-us-letter.pdf",
+          "bytes": 25978
+        },
+        "a4": {
+          "file": "cute-kitten-coloring-page-a4.pdf",
+          "bytes": 26002
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "Kittens are born with their eyes closed. They start to open them when they are about one to two weeks old.",
+        "A cat uses its whiskers to feel what is close by, which helps it move around in the dark.",
+        "Real cats can be orange, gray, black, white or a mix. Which one would you take home?"
+      ],
+      "colorIdeas": [
+        {
+          "name": "Orange tabby",
+          "colors": [
+            "#FFB562",
+            "#F0924A",
+            "#FFF1DC"
+          ]
+        },
+        {
+          "name": "Gray kitten",
+          "colors": [
+            "#B8C0CC",
+            "#7E8896",
+            "#FF9DB0"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-unicorn",
+      "subject": "unicorn",
+      "topics": [
+        "rainbow",
+        "fantasy",
+        "horse"
+      ],
+      "search": "unicorn coloring page",
+      "title": "Unicorn Coloring Page",
+      "seoTitle": "Unicorn Coloring Page: Free Rainbow Printable for Kids",
+      "seoDescription": "Free unicorn coloring page for ages 3 to 6: a friendly unicorn on a cloud with a rainbow, stars and a flowing mane. Print it in US Letter or A4.",
+      "categories": [
+        "fantasy"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A friendly unicorn sits on a soft cloud in front of a rainbow, with stars all around.",
+      "intro": "This unicorn has found the best seat in the sky: a fluffy cloud with a rainbow behind it. There is a twisty horn, a mane made of soft locks and a curly tail, so every part can have its own color. Children who want something quick can color only the mane and the rainbow and leave the unicorn white.",
+      "skillNote": "The rainbow bands and the locks of the mane are good for planning ahead. Let your child choose the colors first and line up the crayons in order.",
+      "images": {
+        "line": {
+          "file": "cute-unicorn-coloring-page.webp",
+          "bytes": 60682,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a unicorn with a flowing mane sitting on a cloud in front of a rainbow.",
+          "small": {
+            "file": "cute-unicorn-coloring-page-480.webp",
+            "bytes": 29540,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-unicorn-colored-example.webp",
+          "bytes": 54400,
+          "width": 800,
+          "height": 1035,
+          "alt": "White unicorn with a gold horn and a rainbow-colored mane sitting on a cloud with stars.",
+          "small": {
+            "file": "cute-unicorn-colored-example-480.webp",
+            "bytes": 32918,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-unicorn-coloring-page-share.jpg",
+          "bytes": 66911,
+          "width": 1200,
+          "height": 630,
+          "alt": "Unicorn Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-unicorn-coloring-page-us-letter.pdf",
+          "bytes": 23018
+        },
+        "a4": {
+          "file": "cute-unicorn-coloring-page-a4.pdf",
+          "bytes": 23038
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "Unicorns live in stories, not in zoos. People have been telling tales about them for a very long time.",
+        "The unicorn is the national animal of Scotland.",
+        "Rainbow colors go in the same order every time: red, orange, yellow, green, blue, indigo and violet."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Rainbow mane",
+          "colors": [
+            "#FF9DB8",
+            "#FFD166",
+            "#8FD9C4",
+            "#8EC5F5"
+          ]
+        },
+        {
+          "name": "Night sky",
+          "colors": [
+            "#5B6BB5",
+            "#C4A1F0",
+            "#FFE08A"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-puppy",
+      "subject": "dog",
+      "topics": [
+        "puppy",
+        "pet"
+      ],
+      "search": "puppy coloring page",
+      "title": "Puppy Coloring Page",
+      "seoTitle": "Puppy Coloring Page: Free Easy Printable for Kids",
+      "seoDescription": "Free puppy coloring page for ages 3 to 6: a floppy-eared puppy with a heart tag, a bone, a ball and a butterfly. US Letter and A4 PDF to print.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A floppy-eared puppy with its tongue out sits on the grass with a bone and a ball.",
+      "intro": "Somebody is hoping you will throw the ball! This happy puppy tilts its head, wags its tail and waits on the grass. The two long ears are the easiest place to begin. Then there is a patch around one eye, a collar with a heart tag, and a butterfly that needs bright wings.",
+      "skillNote": "Talk about pairs while you color: two ears, two eyes, four paws. Matching the color of both ears is an early step in noticing symmetry.",
+      "images": {
+        "line": {
+          "file": "cute-puppy-coloring-page.webp",
+          "bytes": 55512,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a sitting puppy with floppy ears, a heart tag, a bone, a ball and a butterfly.",
+          "small": {
+            "file": "cute-puppy-coloring-page-480.webp",
+            "bytes": 26932,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-puppy-colored-example.webp",
+          "bytes": 52050,
+          "width": 800,
+          "height": 1035,
+          "alt": "Cream puppy with brown ears and a red collar on green grass beside a white bone and a blue ball.",
+          "small": {
+            "file": "cute-puppy-colored-example-480.webp",
+            "bytes": 30736,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-puppy-coloring-page-share.jpg",
+          "bytes": 62949,
+          "width": 1200,
+          "height": 630,
+          "alt": "Puppy Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-puppy-coloring-page-us-letter.pdf",
+          "bytes": 23147
+        },
+        "a4": {
+          "file": "cute-puppy-coloring-page-a4.pdf",
+          "bytes": 23168
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "A puppy is a baby dog. Puppies are born with their eyes closed and open them after about two weeks.",
+        "Dogs have a much stronger sense of smell than people do.",
+        "Give the puppy a name, then color the heart on its tag in your favorite color."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Brown and cream",
+          "colors": [
+            "#B9794A",
+            "#F7DDB5",
+            "#F26D6D"
+          ]
+        },
+        {
+          "name": "Black and white",
+          "colors": [
+            "#5B6270",
+            "#FFFFFF",
+            "#6EC1F0"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-baby-elephant",
+      "subject": "elephant",
+      "topics": [
+        "baby elephant",
+        "zoo",
+        "safari"
+      ],
+      "search": "baby elephant coloring page",
+      "title": "Baby Elephant Coloring Page",
+      "seoTitle": "Baby Elephant Coloring Page: Free Printable for Kids",
+      "seoDescription": "Free baby elephant coloring page for ages 3 to 6: a little elephant holds a flower in its trunk. Large, simple areas. US Letter and A4 PDF.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A baby elephant sits on the grass and holds up a flower with its trunk.",
+      "intro": "This baby elephant picked a flower, and it might be for you. It sits with the round soles of its feet facing forward, just like a teddy bear. The big ears, head and tummy leave plenty of room for wide strokes, which makes this one of our simplest pictures for a first try with crayons or markers.",
+      "skillNote": "With few small details, this page suits children who are just learning to hold a crayon. Encourage big arm movements on the ears and tummy.",
+      "images": {
+        "line": {
+          "file": "cute-baby-elephant-coloring-page.webp",
+          "bytes": 61386,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a sitting baby elephant with big ears holding a flower in its trunk.",
+          "small": {
+            "file": "cute-baby-elephant-coloring-page-480.webp",
+            "bytes": 29950,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-baby-elephant-colored-example.webp",
+          "bytes": 57056,
+          "width": 800,
+          "height": 1035,
+          "alt": "Blue-gray baby elephant with pink ears holding a yellow flower in its trunk on green grass.",
+          "small": {
+            "file": "cute-baby-elephant-colored-example-480.webp",
+            "bytes": 33712,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-baby-elephant-coloring-page-share.jpg",
+          "bytes": 70139,
+          "width": 1200,
+          "height": 630,
+          "alt": "Baby Elephant Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-baby-elephant-coloring-page-us-letter.pdf",
+          "bytes": 35699
+        },
+        "a4": {
+          "file": "cute-baby-elephant-coloring-page-a4.pdf",
+          "bytes": 35728
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "A baby elephant is called a calf.",
+        "Elephants use their trunks to breathe, smell, drink and pick things up.",
+        "Elephants flap their big ears to help them stay cool on hot days."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Soft blue",
+          "colors": [
+            "#A9C3E6",
+            "#FFB6C9",
+            "#FFE08A"
+          ]
+        },
+        {
+          "name": "Real elephant gray",
+          "colors": [
+            "#A7A9AE",
+            "#D9C7C0",
+            "#8FD08A"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-bunny",
+      "subject": "rabbit",
+      "topics": [
+        "bunny",
+        "carrot",
+        "pet"
+      ],
+      "search": "bunny coloring page",
+      "title": "Bunny Coloring Page",
+      "seoTitle": "Bunny Coloring Page: Free Carrot Printable for Kids",
+      "seoDescription": "Free bunny coloring page for ages 3 to 6: a sweet rabbit with one folded ear holds a giant carrot. Bold outlines. Print in US Letter or A4.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A bunny with one folded ear sits on the grass with one arm around a giant carrot.",
+      "intro": "What a carrot! It is almost as tall as the bunny, so one arm has to hold it steady. One ear stands straight up and the other flops over at the top, so you see the inside of the ear and the back of it at the same time. Two front teeth peek out under the nose. Start with the carrot if you want a bright splash of color right away.",
+      "skillNote": "Use this picture for position words. Which ear is up? Which one is folded down? Is the carrot next to the bunny or behind it? Then find the three hearts.",
+      "images": {
+        "line": {
+          "file": "cute-bunny-coloring-page.webp",
+          "bytes": 54170,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a sitting bunny with one folded ear and one arm around a giant carrot, with three hearts around it.",
+          "small": {
+            "file": "cute-bunny-coloring-page-480.webp",
+            "bytes": 26168,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-bunny-colored-example.webp",
+          "bytes": 49960,
+          "width": 800,
+          "height": 1035,
+          "alt": "Light purple bunny with pink inner ears and one arm around a giant orange carrot with green leaves, on a patch of grass.",
+          "small": {
+            "file": "cute-bunny-colored-example-480.webp",
+            "bytes": 29690,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-bunny-coloring-page-share.jpg",
+          "bytes": 62678,
+          "width": 1200,
+          "height": 630,
+          "alt": "Bunny Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-bunny-coloring-page-us-letter.pdf",
+          "bytes": 17126
+        },
+        "a4": {
+          "file": "cute-bunny-coloring-page-a4.pdf",
+          "bytes": 17162
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "A baby rabbit is called a kit.",
+        "The front teeth of a rabbit never stop growing. Chewing hay and grass keeps them short.",
+        "Carrots are a small treat for pet rabbits. Most of the time they munch on hay."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Lavender bunny",
+          "colors": [
+            "#D9C2EE",
+            "#FFB3C8",
+            "#FF9F4D"
+          ]
+        },
+        {
+          "name": "Wild rabbit",
+          "colors": [
+            "#B08D6A",
+            "#F3E6D3",
+            "#7CCB72"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-frog",
+      "subject": "frog",
+      "topics": [
+        "rain",
+        "weather",
+        "pond"
+      ],
+      "search": "frog coloring page",
+      "title": "Frog Coloring Page",
+      "seoTitle": "Frog Coloring Page: Free Rainy Day Printable for Kids",
+      "seoDescription": "Free frog coloring page for a rainy day: a grinning frog in rain boots stands in a puddle under a leaf umbrella. Ages 3 to 6, US Letter and A4.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A grinning frog in rain boots stands in a puddle and holds a huge leaf as an umbrella.",
+      "intro": "Drip, drop! The rain does not bother this frog. It found a leaf that works as an umbrella and put on a pair of boots for splashing. The wide face is the largest space on the page, and the puddle is a good spot for long blue strokes. Five raindrops are waiting for their color too.",
+      "skillNote": "Touch each raindrop and count aloud from one to five. Children who like letters can write an F for frog on the back of the page.",
+      "images": {
+        "line": {
+          "file": "cute-frog-coloring-page.webp",
+          "bytes": 54896,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a smiling frog in boots standing in a puddle under a big leaf, with five raindrops.",
+          "small": {
+            "file": "cute-frog-coloring-page-480.webp",
+            "bytes": 26662,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-frog-colored-example.webp",
+          "bytes": 52894,
+          "width": 800,
+          "height": 1035,
+          "alt": "Green frog in yellow rain boots holding a dark green leaf over its head in a blue puddle.",
+          "small": {
+            "file": "cute-frog-colored-example-480.webp",
+            "bytes": 31034,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-frog-coloring-page-share.jpg",
+          "bytes": 63343,
+          "width": 1200,
+          "height": 630,
+          "alt": "Frog Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-frog-coloring-page-us-letter.pdf",
+          "bytes": 19929
+        },
+        "a4": {
+          "file": "cute-frog-coloring-page-a4.pdf",
+          "bytes": 19958
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "Most frogs begin life as tadpoles, which swim with a tail and have no legs at first.",
+        "Frogs do not need to sip water. They soak it up through their skin.",
+        "Listen to the rain, then tap the table with your fingertips to make the same sound."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Rainy day",
+          "colors": [
+            "#9ADB74",
+            "#FFD65C",
+            "#8FD0F5"
+          ]
+        },
+        {
+          "name": "Tropical frog",
+          "colors": [
+            "#4C9EE0",
+            "#F26D6D",
+            "#FFE08A"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-ice-cream",
+      "subject": "ice cream",
+      "topics": [
+        "dessert",
+        "summer",
+        "strawberry"
+      ],
+      "search": "ice cream coloring page",
+      "title": "Ice Cream Coloring Page",
+      "seoTitle": "Ice Cream Coloring Page: Free Summer Printable for Kids",
+      "seoDescription": "Free ice cream coloring page for ages 3 to 6: a smiling two-scoop cone with a cherry, an ice pop and a strawberry. Print in US Letter or A4.",
+      "categories": [
+        "food"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A smiling two-scoop ice cream cone stands between a happy ice pop and a juicy strawberry.",
+      "intro": "Two scoops, one cherry and a very big smile. The lower scoop has the face and drips over the edge of the cone, while the upper scoop wears five sprinkles and a crunchy wafer. You are the ice cream maker today, so decide on the flavors first. Is it mint, lemon, blueberry or something nobody has tasted yet?",
+      "skillNote": "The sprinkles and strawberry seeds are tiny, so they ask for a careful pencil grip. Younger children can skip them and enjoy filling the scoops and the cone.",
+      "images": {
+        "line": {
+          "file": "cute-ice-cream-coloring-page.webp",
+          "bytes": 45252,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a two-scoop ice cream cone with a smiling face, a cherry, a wafer, an ice pop and a strawberry.",
+          "small": {
+            "file": "cute-ice-cream-coloring-page-480.webp",
+            "bytes": 21876,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-ice-cream-colored-example.webp",
+          "bytes": 42880,
+          "width": 800,
+          "height": 1035,
+          "alt": "Pink and mint green ice cream in a golden cone with a red cherry, beside a blue ice pop and a red strawberry.",
+          "small": {
+            "file": "cute-ice-cream-colored-example-480.webp",
+            "bytes": 25046,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-ice-cream-coloring-page-share.jpg",
+          "bytes": 59151,
+          "width": 1200,
+          "height": 630,
+          "alt": "Ice Cream Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-ice-cream-coloring-page-us-letter.pdf",
+          "bytes": 20680
+        },
+        "a4": {
+          "file": "cute-ice-cream-coloring-page-a4.pdf",
+          "bytes": 20691
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "Ice cream is usually made from milk, cream and sugar, stirred while it freezes.",
+        "An ice cream cone is part of the treat. You can eat it, so there is no cup to throw away.",
+        "Ice melts when it gets warm. That is why a cone starts to drip on a sunny day."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Strawberry and mint",
+          "colors": [
+            "#FFB3CB",
+            "#A8E6CF",
+            "#F5B869"
+          ]
+        },
+        {
+          "name": "Chocolate and vanilla",
+          "colors": [
+            "#8A5A3C",
+            "#FFF1C9",
+            "#F2616B"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-butterfly",
+      "subject": "butterfly",
+      "topics": [
+        "insect",
+        "spring",
+        "symmetry"
+      ],
+      "search": "butterfly coloring page",
+      "title": "Butterfly Coloring Page",
+      "seoTitle": "Butterfly Coloring Page: Free Big-Wing Printable",
+      "seoDescription": "Free butterfly coloring page for ages 3 to 6: a smiling butterfly with four wide wings holds a heart above the clouds. US Letter and A4 PDF.",
+      "categories": [
+        "animals",
+        "bugs"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A smiling butterfly spreads four wide wings above the clouds and holds a heart.",
+      "intro": "High above two fluffy clouds, a butterfly is on its way to deliver a heart. Who should get it? Each wing has a border and a large middle, and the top wings carry round spots. Pick one color for the borders and another for the middles, or make every single part different. Butterflies never mind a surprise.",
+      "skillNote": "The left half mirrors the right half. Color a spot on one wing, then ask your child to find its partner on the other side and make it match.",
+      "images": {
+        "line": {
+          "file": "cute-butterfly-coloring-page.webp",
+          "bytes": 55868,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a smiling butterfly with four large wings holding a heart above two clouds.",
+          "small": {
+            "file": "cute-butterfly-coloring-page-480.webp",
+            "bytes": 27032,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-butterfly-colored-example.webp",
+          "bytes": 52580,
+          "width": 800,
+          "height": 1035,
+          "alt": "Butterfly with pink, yellow, purple and light blue wings and a blue body holding a red heart.",
+          "small": {
+            "file": "cute-butterfly-colored-example-480.webp",
+            "bytes": 31340,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-butterfly-coloring-page-share.jpg",
+          "bytes": 65029,
+          "width": 1200,
+          "height": 630,
+          "alt": "Butterfly Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-butterfly-coloring-page-us-letter.pdf",
+          "bytes": 21821
+        },
+        "a4": {
+          "file": "cute-butterfly-coloring-page-a4.pdf",
+          "bytes": 21095
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "A butterfly has four wings, two on each side of its body.",
+        "Butterflies taste with their feet when they land on a plant.",
+        "Before it could fly, every butterfly was a caterpillar."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Candy wings",
+          "colors": [
+            "#FF9DB8",
+            "#FFD98A",
+            "#C4A1F0",
+            "#8FD9E8"
+          ]
+        },
+        {
+          "name": "Monarch style",
+          "colors": [
+            "#F28C28",
+            "#3B3B3B",
+            "#FFFFFF"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "coloring-page",
+      "slug": "cute-turtle",
+      "subject": "turtle",
+      "topics": [
+        "snail",
+        "reptile",
+        "friendship"
+      ],
+      "search": "turtle coloring page",
+      "title": "Turtle Coloring Page",
+      "seoTitle": "Turtle Coloring Page: Free Printable with a Snail",
+      "seoDescription": "Free turtle coloring page for ages 3 to 6: a kind turtle gives a little snail a ride on its shell. Wide shapes to fill. US Letter and A4 PDF.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "3-4",
+        "4-5",
+        "5-6"
+      ],
+      "summary": "A kind turtle walks through the sunshine with a little snail riding on top of its shell.",
+      "intro": "Nobody is in a hurry here. A turtle strolls across the grass, and a tiny snail has hopped on for the ride. Both friends carry a shell, but the shells look very different: one is a tall dome with flat plates, the other is a curl. Give the two shells special colors and let the sun shine as bright as you like.",
+      "skillNote": "Trace the curl on the snail with one finger, from the outside to the middle. Then look for straight lines on the turtle and compare the two.",
+      "images": {
+        "line": {
+          "file": "cute-turtle-coloring-page.webp",
+          "bytes": 42112,
+          "width": 1000,
+          "height": 1294,
+          "alt": "Line drawing of a smiling turtle carrying a snail on its shell, with a sun, a cloud and a flower.",
+          "small": {
+            "file": "cute-turtle-coloring-page-480.webp",
+            "bytes": 20534,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "color": {
+          "file": "cute-turtle-colored-example.webp",
+          "bytes": 40154,
+          "width": 800,
+          "height": 1035,
+          "alt": "Green turtle with a brown shell giving a ride to a snail with a pink shell under a yellow sun.",
+          "small": {
+            "file": "cute-turtle-colored-example-480.webp",
+            "bytes": 23988,
+            "width": 480,
+            "height": 621
+          }
+        },
+        "share": {
+          "file": "cute-turtle-coloring-page-share.jpg",
+          "bytes": 57040,
+          "width": 1200,
+          "height": 630,
+          "alt": "Turtle Coloring Page from Little Kidz Academy, shown as a printable sheet"
+        }
+      },
+      "files": {
+        "letter": {
+          "file": "cute-turtle-coloring-page-us-letter.pdf",
+          "bytes": 24409
+        },
+        "a4": {
+          "file": "cute-turtle-coloring-page-a4.pdf",
+          "bytes": 24453
+        }
+      },
+      "created": "2026-12-27",
+      "facts": [
+        "The shell is part of the body of a turtle. It cannot climb out of it.",
+        "Turtles have no teeth. They bite their food with a hard beak.",
+        "All turtles hatch from eggs, and the mothers lay those eggs on land."
+      ],
+      "colorIdeas": [
+        {
+          "name": "Sunny walk",
+          "colors": [
+            "#A6DD8B",
+            "#D9A066",
+            "#FFB3C8",
+            "#FFD65C"
+          ]
+        },
+        {
+          "name": "Sea colors",
+          "colors": [
+            "#6EC1C9",
+            "#2F7F9E",
+            "#F6E7B4"
+          ]
+        }
+      ],
+      "published": "2027-01-02"
+    }
+  ],
+  "lessons": [
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-bunny",
+      "subject": "bunny",
+      "topics": [
+        "bunny",
+        "rabbit",
+        "garden"
+      ],
+      "search": "how to draw a bunny",
+      "title": "How to Draw a Bunny",
+      "seoTitle": "How to Draw a Bunny in 6 Easy Steps",
+      "seoDescription": "Tall ears, two front teeth and a cotton tail: draw a bunny in six easy steps. Every step has its own picture, plus a practice sheet you can print.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Tall ears, two front teeth and big back feet. A bunny that sits up to say hello.",
+      "intro": "Leave plenty of space at the top of the page, because these ears need it. A real rabbit can turn each ear by itself to listen in two directions, so one ear up and one ear folded is perfectly correct too.",
+      "skillNote": "Planning space before drawing is a thinking skill. Ask, \"What needs room at the top?\" before the first line.",
+      "related": {
+        "coloring": "cute-bunny"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-bunny.webp",
+          "bytes": 25504,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a cream bunny sitting up with pink inner ears",
+          "small": {
+            "file": "how-to-draw-a-bunny-450.webp",
+            "bytes": 12952,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-bunny-share.jpg",
+          "bytes": 46533,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Bunny: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-bunny-practice-sheet.webp",
+          "bytes": 33368,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-bunny-practice-sheet-408.webp",
+            "bytes": 13772,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a wide oval head. Leave empty space above it for the ears.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-1.webp",
+            "bytes": 7558,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a wide oval head with empty space left above it",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-1-400.webp",
+              "bytes": 3634,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Stretch two tall ears upward, each with a thin shape inside.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-2.webp",
+            "bytes": 13506,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: two tall ears with inner shapes reach to the top",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-2-400.webp",
+              "bytes": 6402,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add big eyes, a small nose, a curvy mouth and two front teeth.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-3.webp",
+            "bytes": 13798,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: a face with big eyes, small nose, curvy mouth and front teeth",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-3-400.webp",
+              "bytes": 6810,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Hang two little paws under the chin. Draw a curved line on each side for the body.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-4.webp",
+            "bytes": 17424,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: two small paws under the chin and a curved side on the left and right",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-4-400.webp",
+              "bytes": 8368,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Close the bottom with two large oval feet and put a soft pad on each.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-5.webp",
+            "bytes": 22342,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: two large oval feet with pads close the bottom of the body",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-5-400.webp",
+              "bytes": 10766,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw the edges of a tummy patch and peek a round tail out at the side.",
+          "image": {
+            "file": "how-to-draw-a-bunny-step-6.webp",
+            "bytes": 22468,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished bunny with a tummy patch and a round tail",
+            "small": {
+              "file": "how-to-draw-a-bunny-step-6-400.webp",
+              "bytes": 10896,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The ears run off the top of the paper.",
+        "fix": "Before you start, mark the ear tips with two dots, then draw the head well below them. The head can always be a little smaller."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-bunny-practice-sheet-us-letter.pdf",
+          "bytes": 228448
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-bunny-practice-sheet-a4.pdf",
+          "bytes": 160160
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-butterfly",
+      "subject": "butterfly",
+      "topics": [
+        "butterfly",
+        "garden",
+        "flower"
+      ],
+      "search": "how to draw a butterfly",
+      "title": "How to Draw a Butterfly",
+      "seoTitle": "How to Draw a Butterfly Step by Step for Kids",
+      "seoDescription": "Learn to draw a butterfly with matching wings in six steps. Picture for every step, a mirror trick for even wings and a practice page to print.",
+      "categories": [
+        "animals",
+        "bugs"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Two big wings, two small wings and a pattern that matches on both sides like a mirror.",
+      "intro": "A butterfly is really a game of copying: whatever happens on the left also happens on the right. Fold the paper down the middle first and open it again. The crease shows exactly where the body belongs.",
+      "skillNote": "Working across the middle of the page with the same hand helps both sides of the body cooperate, a skill used for reading and writing.",
+      "related": {
+        "game": "color-splash-garden",
+        "coloring": "cute-butterfly"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-butterfly.webp",
+          "bytes": 31120,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a butterfly with pink upper wings and blue lower wings",
+          "small": {
+            "file": "how-to-draw-a-butterfly-450.webp",
+            "bytes": 15202,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-butterfly-share.jpg",
+          "bytes": 51156,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Butterfly: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-butterfly-practice-sheet.webp",
+          "bytes": 35436,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-butterfly-practice-sheet-408.webp",
+            "bytes": 15102,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a round head with a long, slim body under it.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-1.webp",
+            "bytes": 6860,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a round head on a long slim body",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-1-400.webp",
+              "bytes": 3262,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Open two large wings, one on each side of the body.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-2.webp",
+            "bytes": 13564,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: a pair of large upper wings spreads out",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-2-400.webp",
+              "bytes": 6584,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add two smaller wings underneath.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-3.webp",
+            "bytes": 16536,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: two smaller lower wings sit below the big ones",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-3-400.webp",
+              "bytes": 8090,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Curl two feelers up from the head, with a small circle at each end.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-4.webp",
+            "bytes": 17132,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: two curved feelers with round tips",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-4-400.webp",
+              "bytes": 8460,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Give the butterfly two shiny eyes and a tiny smile.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-5.webp",
+            "bytes": 17466,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a tiny smiling face on the round head",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-5-400.webp",
+              "bytes": 8816,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Put circles on the wings, the same on both sides, and stripes on the body.",
+          "image": {
+            "file": "how-to-draw-a-butterfly-step-6.webp",
+            "bytes": 27628,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished butterfly with matching circles on its wings",
+            "small": {
+              "file": "how-to-draw-a-butterfly-step-6-400.webp",
+              "bytes": 13262,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The wings do not match.",
+        "fix": "Finish one part on the left, then copy it straight away on the right, instead of drawing one whole side first."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-butterfly-practice-sheet-us-letter.pdf",
+          "bytes": 261928
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-butterfly-practice-sheet-a4.pdf",
+          "bytes": 165276
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-cat",
+      "subject": "cat",
+      "topics": [
+        "cat",
+        "kitten"
+      ],
+      "search": "how to draw a cat",
+      "title": "How to Draw a Cat",
+      "seoTitle": "How to Draw a Cat: 6 Easy Steps for Kids",
+      "seoDescription": "Draw a sitting cat in six easy steps, from one round head to a curly tail. Clear pictures, a fix for uneven ears and a practice sheet to print.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "One round head, two pointy ears and a tail that curls. This sitting cat takes six short steps.",
+      "intro": "This cat sits still, which makes it a friendly first animal to draw. The big head comes first and everything else joins on to it. Nothing has to be rubbed out, so a first try can already be the one for the fridge.",
+      "skillNote": "Matching the left ear to the right one is early symmetry work. Ask your child to point to both sides and say what is the same.",
+      "related": {
+        "coloring": "cute-kitten"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-cat.webp",
+          "bytes": 27702,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of an orange cat sitting with its tail curled up",
+          "small": {
+            "file": "how-to-draw-a-cat-450.webp",
+            "bytes": 13476,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-cat-share.jpg",
+          "bytes": 44895,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Cat: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-cat-practice-sheet.webp",
+          "bytes": 30922,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-cat-practice-sheet-408.webp",
+            "bytes": 12904,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a wide oval near the top of the page. This is the head.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-1.webp",
+            "bytes": 8034,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: one wide oval near the top of an empty page",
+            "small": {
+              "file": "how-to-draw-a-cat-step-1-400.webp",
+              "bytes": 3830,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add two pointed ears, each with a smaller ear shape inside.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-2.webp",
+            "bytes": 10774,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: two pointed ears with inner shapes sit on the oval head",
+            "small": {
+              "file": "how-to-draw-a-cat-step-2-400.webp",
+              "bytes": 5192,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Give the cat big eyes, a tiny nose, a smiling mouth and four whiskers.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-3.webp",
+            "bytes": 13206,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: big eyes, nose, smile and whiskers on the cat's face",
+            "small": {
+              "file": "how-to-draw-a-cat-step-3-400.webp",
+              "bytes": 6380,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw a round body under the chin, like a pear with a flat bottom.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-4.webp",
+            "bytes": 15836,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: a pear-shaped body appears under the cat's head",
+            "small": {
+              "file": "how-to-draw-a-cat-step-4-400.webp",
+              "bytes": 7678,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Make two little bumps at the bottom for paws and add toe lines. Curve a back leg on each side.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-5.webp",
+            "bytes": 17852,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: two front paws with toes and a curved back leg on each side",
+            "small": {
+              "file": "how-to-draw-a-cat-step-5-400.webp",
+              "bytes": 8802,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Finish with a curly tail on one side and three stripes on the forehead.",
+          "image": {
+            "file": "how-to-draw-a-cat-step-6.webp",
+            "bytes": 20524,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished sitting cat with a curled tail and three forehead stripes",
+            "small": {
+              "file": "how-to-draw-a-cat-step-6-400.webp",
+              "bytes": 10072,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "One ear ends up much bigger than the other.",
+        "fix": "Put two small dots where the tips will go before drawing any lines, then join each dot to the head."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-cat-practice-sheet-us-letter.pdf",
+          "bytes": 203997
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-cat-practice-sheet-a4.pdf",
+          "bytes": 133764
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-dinosaur",
+      "subject": "dinosaur",
+      "topics": [
+        "dino",
+        "dinosaur"
+      ],
+      "search": "how to draw a dinosaur",
+      "title": "How to Draw a Dinosaur",
+      "seoTitle": "How to Draw a Cute Dinosaur: Easy for Kids",
+      "seoDescription": "One oval and two long lines make a friendly dinosaur. Six kid-sized steps with pictures, a fix for thin necks and a printable practice sheet.",
+      "categories": [
+        "animals",
+        "dinosaurs"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Two long lines turn a round head into a gentle dinosaur with a row of plates along its back.",
+      "intro": "Nobody has ever seen a living dinosaur, so the colors are entirely up to the artist. This made-up one has the small legs and big smile of a cartoon. The secret is the long line in step two: it makes the neck, the back and the tail in one go.",
+      "skillNote": "One long line without lifting the pencil takes control and a little courage. Let your child follow it with a finger once before drawing it.",
+      "related": {
+        "game": "dino-snack-sounds",
+        "coloring": "cute-baby-dinosaur"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-dinosaur.webp",
+          "bytes": 21400,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a smiling green dinosaur with orange plates",
+          "small": {
+            "file": "how-to-draw-a-dinosaur-450.webp",
+            "bytes": 10378,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-dinosaur-share.jpg",
+          "bytes": 43323,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Dinosaur: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-dinosaur-practice-sheet.webp",
+          "bytes": 27650,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-dinosaur-practice-sheet-408.webp",
+            "bytes": 11896,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a big oval near the top right corner. This is the head.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-1.webp",
+            "bytes": 6620,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a big oval near the top right of the page",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-1-400.webp",
+              "bytes": 3168,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "From the left side of the head, draw one long wavy line down to the tip of the tail.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-2.webp",
+            "bytes": 8268,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: one long line runs from the head over the back to the tail tip",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-2-400.webp",
+              "bytes": 4050,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Start under the head again. Draw the chest and the tummy, and join the line at the tail.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-3.webp",
+            "bytes": 10714,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: the chest and tummy line closes the body at the tail",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-3-400.webp",
+              "bytes": 5184,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Put two sturdy legs under the tummy and add toe lines.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-4.webp",
+            "bytes": 11458,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: two thick legs with toes stand under the tummy",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-4-400.webp",
+              "bytes": 5772,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw two big eyes, two tiny nostrils and a smile.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-5.webp",
+            "bytes": 12910,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: big eyes, nostrils and a smile on the dinosaur's face",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-5-400.webp",
+              "bytes": 6498,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Stand four pointed plates along the back and scatter a few spots.",
+          "image": {
+            "file": "how-to-draw-a-dinosaur-step-6.webp",
+            "bytes": 18174,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished dinosaur with four pointed plates and round spots",
+            "small": {
+              "file": "how-to-draw-a-dinosaur-step-6-400.webp",
+              "bytes": 9006,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The neck is so thin that the head looks ready to fall off.",
+        "fix": "Start the two neck lines far apart, close to the two sides of the head. A thick neck holds up a big head."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-dinosaur-practice-sheet-us-letter.pdf",
+          "bytes": 187617
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-dinosaur-practice-sheet-a4.pdf",
+          "bytes": 124244
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-dog",
+      "subject": "dog",
+      "topics": [
+        "puppy",
+        "dog"
+      ],
+      "search": "how to draw a dog",
+      "title": "How to Draw a Dog",
+      "seoTitle": "How to Draw a Dog: Floppy Ears, Easy Steps",
+      "seoDescription": "A floppy-eared dog in six simple drawing steps for young children, with a collar, a wagging tail, a helpful tip and a free printable practice sheet.",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Floppy ears, a happy tongue and a collar with a round tag. Draw a loyal friend from the head down.",
+      "intro": "Dogs come in hundreds of shapes, so there is no wrong dog. This one has long ears that hang over the sides of the head. Once the drawing works, change the ears or the spots and it turns into the dog next door.",
+      "skillNote": "Long curved lines for the ears ask the whole arm to move, not just the fingers. Standing up to draw can make them easier.",
+      "related": {
+        "game": "puppy-hop-spots",
+        "coloring": "cute-puppy"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-dog.webp",
+          "bytes": 28212,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a tan dog with brown floppy ears and a red collar",
+          "small": {
+            "file": "how-to-draw-a-dog-450.webp",
+            "bytes": 13734,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-dog-share.jpg",
+          "bytes": 45837,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Dog: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-dog-practice-sheet.webp",
+          "bytes": 32982,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-dog-practice-sheet-408.webp",
+            "bytes": 13858,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a round head that is a little wider at the bottom.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-1.webp",
+            "bytes": 7618,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a round head, slightly wider at the bottom",
+            "small": {
+              "file": "how-to-draw-a-dog-step-1-400.webp",
+              "bytes": 3578,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Hang one long floppy ear on each side of the head.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-2.webp",
+            "bytes": 11430,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: two long floppy ears hang beside the dog's head",
+            "small": {
+              "file": "how-to-draw-a-dog-step-2-400.webp",
+              "bytes": 5532,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw an oval muzzle with a big nose, a grin and a tongue. Add two eyes above it.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-3.webp",
+            "bytes": 15372,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: an oval muzzle, big dark nose, tongue and two eyes make the face",
+            "small": {
+              "file": "how-to-draw-a-dog-step-3-400.webp",
+              "bytes": 7514,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Put a collar under the chin and hang a round tag on it.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-4.webp",
+            "bytes": 15844,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: a collar with a round tag under the chin",
+            "small": {
+              "file": "how-to-draw-a-dog-step-4-400.webp",
+              "bytes": 7768,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Start at the collar and draw a round body with a flat bottom.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-5.webp",
+            "bytes": 18840,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a round body grows down from the collar",
+            "small": {
+              "file": "how-to-draw-a-dog-step-5-400.webp",
+              "bytes": 9310,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add two paws with toes, a curved back leg on each side and a happy tail.",
+          "image": {
+            "file": "how-to-draw-a-dog-step-6.webp",
+            "bytes": 23518,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished sitting dog with paws, back legs and a lifted tail",
+            "small": {
+              "file": "how-to-draw-a-dog-step-6-400.webp",
+              "bytes": 11546,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The nose sits too high and the face looks squashed.",
+        "fix": "Keep the nose below the middle of the head. There should be room for a whole eye between the nose and the top of the head."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-dog-practice-sheet-us-letter.pdf",
+          "bytes": 235238
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-dog-practice-sheet-a4.pdf",
+          "bytes": 144264
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-frog",
+      "subject": "frog",
+      "topics": [
+        "frog",
+        "lily pad"
+      ],
+      "search": "how to draw a frog",
+      "title": "How to Draw a Frog",
+      "seoTitle": "How to Draw a Frog: Easy Lesson for Beginners",
+      "seoDescription": "Draw a wide-mouthed frog ready to jump. Six beginner steps with pictures, a trick for the bulging eyes and a trace-and-draw sheet to print.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Bulging eyes on top, a very wide smile and folded legs that are ready to jump.",
+      "intro": "Frogs wear their eyes on top of the head so they can peek out of the water while the rest stays hidden. That is the secret of this drawing: place the eyes high, and even a wobbly frog looks right.",
+      "skillNote": "Left and right are easy to practice here. Ask for the left foot, then the right eye, and let your child choose the next part.",
+      "related": {
+        "coloring": "cute-frog",
+        "game": "lily-pad-hops"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-frog.webp",
+          "bytes": 27428,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a green frog sitting with a wide smile",
+          "small": {
+            "file": "how-to-draw-a-frog-450.webp",
+            "bytes": 13766,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-frog-share.jpg",
+          "bytes": 46129,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Frog: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-frog-practice-sheet.webp",
+          "bytes": 33126,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-frog-practice-sheet-408.webp",
+            "bytes": 13762,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a wide oval, like a squashed ball.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-1.webp",
+            "bytes": 8026,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a wide squashed oval for the frog's head",
+            "small": {
+              "file": "how-to-draw-a-frog-step-1-400.webp",
+              "bytes": 3826,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Set two round bumps on top and a circle inside each one.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-2.webp",
+            "bytes": 12204,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: two round eye bumps rise from the top of the head",
+            "small": {
+              "file": "how-to-draw-a-frog-step-2-400.webp",
+              "bytes": 5802,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Fill in the eyes, dot two nostrils and draw a smile from side to side.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-3.webp",
+            "bytes": 13854,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: dark shiny eyes, tiny nostrils and a very wide smile",
+            "small": {
+              "file": "how-to-draw-a-frog-step-3-400.webp",
+              "bytes": 6762,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add a tummy with a flat bottom under the chin.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-4.webp",
+            "bytes": 15214,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: a body with a flat bottom sits under the wide head",
+            "small": {
+              "file": "how-to-draw-a-frog-step-4-400.webp",
+              "bytes": 7510,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw a folded back leg like a big bump on each side.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-5.webp",
+            "bytes": 18038,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a big folded back leg on each side of the body",
+            "small": {
+              "file": "how-to-draw-a-frog-step-5-400.webp",
+              "bytes": 8884,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add a long flat foot on each side and two front legs in the middle.",
+          "image": {
+            "file": "how-to-draw-a-frog-step-6.webp",
+            "bytes": 22598,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished frog sitting on long feet, ready to hop",
+            "small": {
+              "file": "how-to-draw-a-frog-step-6-400.webp",
+              "bytes": 11230,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The frog looks like a bear.",
+        "fix": "Move the eyes up until half of each bump sticks out above the head, and make the mouth almost as wide as the face."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-frog-practice-sheet-us-letter.pdf",
+          "bytes": 286959
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-frog-practice-sheet-a4.pdf",
+          "bytes": 184243
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-turtle",
+      "subject": "turtle",
+      "topics": [
+        "turtle",
+        "ocean"
+      ],
+      "search": "how to draw a turtle",
+      "title": "How to Draw a Turtle",
+      "seoTitle": "How to Draw a Turtle: Easy Steps with a Shell",
+      "seoDescription": "Start with half a circle and finish with a friendly turtle. Six short steps, a shell pattern children can invent and a printable practice sheet.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Half a circle becomes a shell, and a slow, smiling friend pokes out its head.",
+      "intro": "Turtles are kind to beginners: a dome on a flat line already looks like one. The shell pattern here is a six-sided shape with lines running out to the edge, but stripes, stars or squares would suit a turtle just as well.",
+      "skillNote": "A pattern that spreads out from the middle lets children count sides, compare shapes and see where lines meet.",
+      "related": {
+        "coloring": "cute-turtle",
+        "worksheet": "count-and-write-to-20-turtles-whales"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-turtle.webp",
+          "bytes": 20994,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a green turtle walking to the right",
+          "small": {
+            "file": "how-to-draw-a-turtle-450.webp",
+            "bytes": 10190,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-turtle-share.jpg",
+          "bytes": 43141,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Turtle: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-turtle-practice-sheet.webp",
+          "bytes": 27830,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-turtle-practice-sheet-408.webp",
+            "bytes": 11870,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a big dome, like half of a ball.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-1.webp",
+            "bytes": 6496,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a big dome with a flat bottom edge",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-1-400.webp",
+              "bytes": 3116,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add a long rounded strip along the bottom for the edge of the shell.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-2.webp",
+            "bytes": 6368,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: a rounded rim runs along the bottom of the dome",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-2-400.webp",
+              "bytes": 3250,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Bring a round head out from the right side, with a short neck that joins the shell.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-3.webp",
+            "bytes": 9360,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: a round head and short neck come out at the right of the shell",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-3-400.webp",
+              "bytes": 4650,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Put two stubby legs with toes underneath and a tiny tail at the back.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-4.webp",
+            "bytes": 12278,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: two stubby legs with toes and a small pointed tail",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-4-400.webp",
+              "bytes": 6192,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw a six-sided shape on the shell and run lines out to the edge.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-5.webp",
+            "bytes": 15642,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a six-sided shell pattern with lines to the edge",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-5-400.webp",
+              "bytes": 7864,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Give the turtle two bright eyes and a calm smile.",
+          "image": {
+            "file": "how-to-draw-a-turtle-step-6.webp",
+            "bytes": 16032,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished turtle smiling, with its patterned shell",
+            "small": {
+              "file": "how-to-draw-a-turtle-step-6-400.webp",
+              "bytes": 8066,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The head sits right on the shell with no neck.",
+        "fix": "Leave a small space between the head and the edge of the shell, then join them with two short lines."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-turtle-practice-sheet-us-letter.pdf",
+          "bytes": 189452
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-turtle-practice-sheet-a4.pdf",
+          "bytes": 116916
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-a-unicorn",
+      "subject": "unicorn",
+      "topics": [
+        "unicorn",
+        "rainbow"
+      ],
+      "search": "how to draw a unicorn",
+      "title": "How to Draw a Unicorn",
+      "seoTitle": "How to Draw a Unicorn: Easy Steps with Pictures",
+      "seoDescription": "Follow six picture steps to a smiling unicorn with a striped horn and a fluffy mane. Includes a horn tip and a free practice sheet for beginners.",
+      "categories": [
+        "fantasy"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "A striped horn, a cloud of mane and gold hooves. Magic is mostly curves and one tall triangle.",
+      "intro": "A unicorn is a small horse with a big secret. This one looks straight at you, so both sides nearly match. Take extra time over the mane: soft bumps, like the edge of a cloud, look fluffier than straight lines.",
+      "skillNote": "The mane repeats one small bump over and over. Rhythm like this is good preparation for joined letters later on.",
+      "related": {
+        "coloring": "cute-unicorn"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-a-unicorn.webp",
+          "bytes": 22822,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a white unicorn with a purple mane and gold horn",
+          "small": {
+            "file": "how-to-draw-a-unicorn-450.webp",
+            "bytes": 11332,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-a-unicorn-share.jpg",
+          "bytes": 45165,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw a Unicorn: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-a-unicorn-practice-sheet.webp",
+          "bytes": 30428,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-a-unicorn-practice-sheet-408.webp",
+            "bytes": 13012,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a big head that gets narrower toward the chin.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-1.webp",
+            "bytes": 7454,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a large rounded head shape, narrower below",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-1-400.webp",
+              "bytes": 3578,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Set a tall horn in the middle with an ear on each side, then stripe the horn.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-2.webp",
+            "bytes": 10464,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: a striped horn between two ears on top of the head",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-2-400.webp",
+              "bytes": 5072,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add big eyes, two nostrils and a gentle smile.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-3.webp",
+            "bytes": 11262,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: big eyes, two nostrils and a smile on the unicorn's face",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-3-400.webp",
+              "bytes": 5642,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw a bumpy mane beside the face, like a cloud, and a small tuft under the horn.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-4.webp",
+            "bytes": 15446,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: a cloud-shaped mane beside the head and a tuft under the horn",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-4-400.webp",
+              "bytes": 7456,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Make a short body with two legs and a band for each hoof.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-5.webp",
+            "bytes": 16454,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a short body with two legs and hooves below the head",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-5-400.webp",
+              "bytes": 8166,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add a fluffy tail on the other side and one curl inside it.",
+          "image": {
+            "file": "how-to-draw-a-unicorn-step-6.webp",
+            "bytes": 19614,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished unicorn with a fluffy tail",
+            "small": {
+              "file": "how-to-draw-a-unicorn-step-6-400.webp",
+              "bytes": 9540,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The horn leans to one side.",
+        "fix": "Draw a light dot straight above the middle of the nose. Both sides of the horn should meet at that dot."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-a-unicorn-practice-sheet-us-letter.pdf",
+          "bytes": 220310
+        },
+        "sheetA4": {
+          "file": "how-to-draw-a-unicorn-practice-sheet-a4.pdf",
+          "bytes": 137251
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-an-elephant",
+      "subject": "elephant",
+      "topics": [
+        "elephant"
+      ],
+      "search": "how to draw an elephant",
+      "title": "How to Draw an Elephant",
+      "seoTitle": "How to Draw an Elephant: Simple Steps for Kids",
+      "seoDescription": "Big ears first, trunk second. Draw a gentle elephant in six simple steps with pictures, trunk advice for beginners and a printable practice sheet.",
+      "categories": [
+        "animals"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "Enormous ears, a bendy trunk and two toenails on each foot. A gentle giant in six steps.",
+      "intro": "The trunk is what makes everyone say \"elephant!\", so it gets a step all to itself. An elephant uses its trunk to smell, drink, grab and say hello. Decide what yours is doing before you draw it: this one is simply resting.",
+      "skillNote": "Big shapes placed around a center help children plan the whole page instead of starting in a corner and running out of room.",
+      "related": {
+        "coloring": "cute-baby-elephant"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-an-elephant.webp",
+          "bytes": 27376,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a blue-gray elephant with pink inner ears",
+          "small": {
+            "file": "how-to-draw-an-elephant-450.webp",
+            "bytes": 13482,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-an-elephant-share.jpg",
+          "bytes": 49231,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw an Elephant: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-an-elephant-practice-sheet.webp",
+          "bytes": 35828,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-an-elephant-practice-sheet-408.webp",
+            "bytes": 15222,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a big circle for the head, above the middle of the page.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-1.webp",
+            "bytes": 7700,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a large circle above the middle of the page",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-1-400.webp",
+              "bytes": 3650,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add an ear like a big fan on each side, with a smaller fan inside.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-2.webp",
+            "bytes": 16160,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: two huge fan-shaped ears beside the circle",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-2-400.webp",
+              "bytes": 7666,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw a long trunk from the middle of the face and bend the tip. Add two wrinkles. Erase the dotted line inside it.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-3.webp",
+            "bytes": 16426,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: a long trunk with two wrinkles; the dotted piece of the head line is erased",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-3-400.webp",
+              "bytes": 7964,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Draw an eye on each side of the trunk and a small smile under each eye.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-4.webp",
+            "bytes": 17432,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: two eyes and small smile lines beside the trunk",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-4-400.webp",
+              "bytes": 8634,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Build a wide body with two heavy legs.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-5.webp",
+            "bytes": 20568,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a wide body stands on two heavy legs",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-5-400.webp",
+              "bytes": 10190,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Finish with toenails, a thin tail with a tuft and three hairs on top.",
+          "image": {
+            "file": "how-to-draw-an-elephant-step-6.webp",
+            "bytes": 23810,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished elephant with toenails, tail tuft and three hairs",
+            "small": {
+              "file": "how-to-draw-an-elephant-step-6-400.webp",
+              "bytes": 11670,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The trunk looks like a stick.",
+        "fix": "Draw both sides of the trunk slowly and let them bend the same way at the end, like a letter J."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-an-elephant-practice-sheet-us-letter.pdf",
+          "bytes": 213884
+        },
+        "sheetA4": {
+          "file": "how-to-draw-an-elephant-practice-sheet-a4.pdf",
+          "bytes": 151653
+        }
+      },
+      "published": "2027-01-02"
+    },
+    {
+      "kind": "lesson",
+      "slug": "how-to-draw-ice-cream",
+      "subject": "ice cream",
+      "topics": [
+        "ice cream",
+        "summer"
+      ],
+      "search": "how to draw ice cream",
+      "title": "How to Draw Ice Cream",
+      "seoTitle": "How to Draw Ice Cream: Easy Cone with a Smile",
+      "seoDescription": "Draw a double-scoop ice cream cone with a smile. Six easy steps, a neat trick for the waffle lines and a printable sheet for more practice.",
+      "categories": [
+        "food"
+      ],
+      "ages": [
+        "4-5",
+        "5-6",
+        "6-7"
+      ],
+      "summary": "A pointy cone, two scoops, a cherry and a smile. The sweetest triangle there is.",
+      "intro": "This drawing starts with the big scoop, and everything else is added above and below it. The drips are meant to be uneven, so shaky lines help. Invent a flavor for each scoop before coloring: pickle and pumpkin are allowed.",
+      "skillNote": "Slanted lines are among the last strokes young children master. They appear in letters such as A, K, M, V, W and X.",
+      "related": {
+        "coloring": "cute-ice-cream"
+      },
+      "images": {
+        "finished": {
+          "file": "how-to-draw-ice-cream.webp",
+          "bytes": 21374,
+          "width": 900,
+          "height": 900,
+          "alt": "Finished drawing of a smiling pink and cream ice cream cone with a cherry",
+          "small": {
+            "file": "how-to-draw-ice-cream-450.webp",
+            "bytes": 10268,
+            "width": 450,
+            "height": 450
+          }
+        },
+        "share": {
+          "file": "how-to-draw-ice-cream-share.jpg",
+          "bytes": 42792,
+          "width": 1200,
+          "height": 630,
+          "alt": "How to Draw Ice Cream: the finished drawing from the Little Kidz Academy lesson"
+        },
+        "sheet": {
+          "file": "how-to-draw-ice-cream-practice-sheet.webp",
+          "bytes": 27386,
+          "width": 816,
+          "height": 1056,
+          "alt": "Practice sheet: 6 small steps, a dotted drawing to trace and an empty box to draw in",
+          "small": {
+            "file": "how-to-draw-ice-cream-practice-sheet-408.webp",
+            "bytes": 11440,
+            "width": 408,
+            "height": 528
+          }
+        }
+      },
+      "created": "2027-01-02",
+      "supplies": [
+        "Pencil",
+        "Eraser",
+        "Paper",
+        "Crayons or markers"
+      ],
+      "steps": [
+        {
+          "text": "Draw a big round scoop with a bumpy, drippy edge at the bottom.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-1.webp",
+            "bytes": 7780,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 1: a large round scoop with a drippy edge",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-1-400.webp",
+              "bytes": 3668,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Add a tall pointed cone under it.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-2.webp",
+            "bytes": 9676,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 2: a pointed cone hangs below the scoop",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-2-400.webp",
+              "bytes": 4766,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Cross the cone with slanted lines, first one way and then the other.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-3.webp",
+            "bytes": 13720,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 3: crossing slanted lines make a waffle pattern on the cone",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-3-400.webp",
+              "bytes": 6430,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Peek a second, smaller scoop out on top.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-4.webp",
+            "bytes": 13710,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 4: a smaller scoop shows above the first",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-4-400.webp",
+              "bytes": 6662,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Pop a cherry on the very top and shake on some sprinkles.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-5.webp",
+            "bytes": 15040,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 5: a cherry with a stem and sprinkles on the top scoop",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-5-400.webp",
+              "bytes": 7396,
+              "width": 400,
+              "height": 400
+            }
+          }
+        },
+        {
+          "text": "Give the big scoop two eyes and a smile.",
+          "image": {
+            "file": "how-to-draw-ice-cream-step-6.webp",
+            "bytes": 16326,
+            "width": 800,
+            "height": 800,
+            "alt": "Step 6: the finished ice cream cone with a happy face",
+            "small": {
+              "file": "how-to-draw-ice-cream-step-6-400.webp",
+              "bytes": 8054,
+              "width": 400,
+              "height": 400
+            }
+          }
+        }
+      ],
+      "mistake": {
+        "problem": "The waffle lines turn into a tangle.",
+        "fix": "Draw all the lines that lean right first and stop. Then draw all the lines that lean left."
+      },
+      "newLinesInBlue": true,
+      "files": {
+        "sheetLetter": {
+          "file": "how-to-draw-ice-cream-practice-sheet-us-letter.pdf",
+          "bytes": 161292
+        },
+        "sheetA4": {
+          "file": "how-to-draw-ice-cream-practice-sheet-a4.pdf",
+          "bytes": 113778
+        }
+      },
+      "published": "2027-01-02"
+    }
+  ]
 }
