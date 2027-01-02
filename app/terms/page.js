@@ -74,10 +74,10 @@ export default function TermsPage() {
           <h2>3. Who may use the website</h2>
           <p>
             Most of this website is intended for parents, caregivers, educators and business
-            partners. The Kids Games section is designed for young children, who should use it with
-            the involvement and supervision of a parent, guardian or teacher. Grown-ups are
-            responsible for deciding whether a game is suitable for their child and for managing
-            screen time.
+            partners. The Kids Games, coloring pages and drawing lessons are designed for young children,
+            who should use them with the involvement and supervision of a parent, guardian or teacher.
+            Grown-ups are responsible for deciding whether an activity is suitable for their child and
+            for managing screen time.
           </p>
         </section>
 
@@ -152,7 +152,8 @@ export default function TermsPage() {
           <p>
             You may make as many paper copies as those children need, show a Printable on a screen
             during a lesson, put it in your own class&rsquo;s password-protected learning system for
-            that class only, and share a link to the page where we offer it. Please do not:
+            that class only, and share a link to the page where we offer it. To the extent the law allows us
+            to set these limits, you may not:
           </p>
           <ul>
             <li>sell or resell Printables, or include them in anything sold, such as books, bundles, courses or products;</li>

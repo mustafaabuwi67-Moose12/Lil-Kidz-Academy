@@ -58,9 +58,10 @@ export default function PrivacyPage() {
             &ldquo;our&rdquo;), a personally owned and operated educational entertainment brand.
             The website provides information about the Little Kidz Academy brand, our books and our
             social media channels, and includes a Kids Games section of original learning games for
-            young children and a Teacher Tools section of free printable worksheets. Most of the website is written for parents, caregivers, educators and
-            business partners. The Kids Games section is designed for young children to play,
-            ideally with a grown-up nearby. The website can be visited from anywhere in the world.
+            young children, a Teacher Tools section for making printable worksheets, and free printable
+            worksheets, coloring pages and drawing lessons. Most of the website is written for parents,
+            caregivers, educators and business partners. The Kids Games, coloring pages and drawing
+            lessons are designed for young children, ideally with a grown-up nearby. The website can be visited from anywhere in the world.
           </p>
           <p>In short:</p>
           <ul>
@@ -235,8 +236,8 @@ export default function PrivacyPage() {
             </li>
           </ul>
           <p>
-            Worksheets are free for home and classroom use. Please do not sell them or redistribute
-            them commercially.
+            Worksheets are free for personal and educational use. Our{' '}
+              <Link href="/terms">Terms of Use</Link> explain what is allowed.
           </p>
           <p>
             If we add features that would change any of these points, such as saved worksheets or
@@ -248,8 +249,9 @@ export default function PrivacyPage() {
         <section id="childrens-privacy">
           <h2>7. Children&rsquo;s privacy</h2>
           <p>
-            Little Kidz Academy creates educational entertainment for young children, and our Kids
-            Games section is designed for them. We do not intentionally collect personal
+            Little Kidz Academy creates educational entertainment for young children, and our Kids Games,
+            coloring pages and drawing lessons are designed for them. Opening, printing or downloading a
+            coloring page or drawing lesson does not ask for any personal information. We do not intentionally collect personal
             information from children anywhere on this website, and it has no accounts, forms,
             chat or other features designed to collect it. As with any website, our hosting
             provider processes technical information such as IP addresses to deliver pages and
